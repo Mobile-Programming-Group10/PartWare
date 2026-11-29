@@ -10,6 +10,8 @@ interface PartsRepository {
     fun getParts(): List<Part>
     /** Async override for Room. In-memory tests retain synchronous behavior. */
     suspend fun loadParts(): List<Part> = getParts()
+    /** True when parts must be loaded with loadParts() in a coroutine (Room, Firestore). */
+    val loadsAsynchronously: Boolean get() = false
 }
 
 /** Illustrative products, prices and specifications for UI development; not a real catalog. */

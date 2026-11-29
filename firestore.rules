@@ -1,0 +1,18 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /meta/{docId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /catalog/{chunkId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    // Everything else stays closed.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

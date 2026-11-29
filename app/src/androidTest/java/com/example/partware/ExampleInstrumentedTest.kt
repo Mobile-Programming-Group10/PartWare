@@ -45,9 +45,9 @@ class TestApiRequest {
         println("Testing googleTest")
 
         val request = Request.Builder()
-            .url("https://google-search-master.p.rapidapi.com/shopping?autocorrect=true&num=10&hl=en&gl=us&q=Apple%20watch%20&page=1")
+            .url("https://google-search-master.p.rapidapi.com/search?q=Coffee&gl=us&hl=en&autocorrect=true&num=10&page=1")
             .get()
-            .addHeader("x-rapidapi-key", "e7bb9367a1mshc804b648e983d42p171eb2jsn20dde69c1efb")
+            .addHeader("x-rapidapi-key", "bc79cf15e5msh21080aafb2df4c0p114d65jsn6793e616a28a")
             .addHeader("x-rapidapi-host", "google-search-master.p.rapidapi.com")
             .build()
 

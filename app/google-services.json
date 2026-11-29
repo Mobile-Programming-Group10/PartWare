@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "340021729547",
+    "project_id": "partware-48687",
+    "storage_bucket": "partware-48687.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:340021729547:android:381b797b9df2d905496a0e",
+        "android_client_info": {
+          "package_name": "com.example.partware"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQSOay6MRle9bPdI4-moQr9GnnVZp1OlY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
