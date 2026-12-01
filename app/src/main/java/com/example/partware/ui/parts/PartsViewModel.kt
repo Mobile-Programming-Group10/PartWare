@@ -24,6 +24,7 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Job
 import com.example.partware.BuildConfig
 import com.example.partware.data.model.PcBuild
+import com.example.partware.data.model.benchmarkScore
 import com.example.partware.data.repository.DirectPriceRepository
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.coroutineScope
@@ -39,6 +40,12 @@ sealed interface PriceState {
     data class Failed(val message: String) : PriceState
 }
 
+/** How a category list is ordered. */
+enum class PartSort(val label: String) {
+    DEFAULT("Default"),
+    BENCHMARK("Benchmark score")   // highest first; parts without a score go last
+}
+
 /** Parts shown per page in a category list. Each new page costs up to this many price lookups. */
 const val PAGE_SIZE = 7
 
@@ -52,6 +59,9 @@ data class PartsUiState(
     // dropdown choices
     val filterOptions: Map<String, List<String>> = emptyMap(),
     val parts: List<Part> = emptyList(),
+    // list order; sortOptions is empty when the category has nothing to sort by
+    val sort: PartSort = PartSort.DEFAULT,
+    val sortOptions: List<PartSort> = emptyList(),
     // live price of the open part
     val priceState: PriceState = PriceState.Idle,
     // current page of the category list (0 = first)
@@ -100,9 +110,11 @@ class PartsViewModel(
                         parts = filterParts(
                             category,
                             current.query,
-                            current.filters
+                            current.filters,
+                            current.sort
                         ),
-                        filterOptions = buildFilterOptions(category)
+                        filterOptions = buildFilterOptions(category),
+                        sortOptions = sortOptions(category)
                     )
                     loadListPrices()
                 }
@@ -116,7 +128,12 @@ class PartsViewModel(
 
     /** Opens a category with its inventory and an empty search field. */
     fun openCategory(category: PartCategory) {
-        _uiState.value = PartsUiState(selectedCategory = category, parts = filterParts(category, "", emptyMap()), filterOptions = buildFilterOptions(category))
+        _uiState.value = PartsUiState(
+            selectedCategory = category,
+            parts = filterParts(category, "", emptyMap()),
+            filterOptions = buildFilterOptions(category),
+            sortOptions = sortOptions(category)
+        )
         loadListPrices()
     }
 
@@ -295,15 +312,20 @@ class PartsViewModel(
         val current = _uiState.value
         val category = _uiState.value.selectedCategory ?: return
 
-        _uiState.value = current.copy(query = query, page = 0, parts = filterParts(category, query, current.filters))
+        _uiState.value = current.copy(query = query, page = 0, parts = filterParts(category, query, current.filters, current.sort))
         loadListPrices()
     }
 
     /** Prevents matching items from unrelated categories when searching AMD, DDR5, etc. */
-    private fun filterParts(category: PartCategory, query: String, filters: Map<String, String>): List<Part> {
+    private fun filterParts(
+        category: PartCategory,
+        query: String,
+        filters: Map<String, String>,
+        sort: PartSort = PartSort.DEFAULT
+    ): List<Part> {
         val search = query.trim()
 
-        return allParts.filter { part ->
+        val matches = allParts.filter { part ->
             val matchesCategory = part.category == category
 
             val matchesSearch =
@@ -316,6 +338,28 @@ class PartsViewModel(
 
             matchesCategory && matchesSearch && matchesFilters
         }
+        return when (sort) {
+            PartSort.DEFAULT -> matches
+            // Stable sort: equal scores (and unscored parts) keep the default order.
+            PartSort.BENCHMARK -> matches.sortedByDescending { it.benchmarkScore ?: -1.0 }
+        }
+    }
+
+    /** Offers the benchmark sort only in categories where some part has a score (CPUs for now). */
+    private fun sortOptions(category: PartCategory): List<PartSort> =
+        if (allParts.any { it.category == category && it.benchmarkScore != null }) PartSort.entries
+        else emptyList()
+
+    /** Re-orders the current list and goes back to its first page. */
+    fun onSortChange(sort: PartSort) {
+        val current = _uiState.value
+        val category = current.selectedCategory ?: return
+        _uiState.value = current.copy(
+            sort = sort,
+            page = 0,
+            parts = filterParts(category, current.query, current.filters, sort)
+        )
+        loadListPrices()
     }
 
     // Filter control defs
@@ -386,7 +430,7 @@ class PartsViewModel(
         _uiState.value = current.copy(
             filters = filters,
             page = 0,
-            parts = filterParts(category, current.query, filters)
+            parts = filterParts(category, current.query, filters, current.sort)
         )
         loadListPrices()
     }

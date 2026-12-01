@@ -69,6 +69,9 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.OutlinedButton
 import com.example.partware.data.model.Severity
+import com.example.partware.data.model.Benchmark
+import com.example.partware.data.model.benchmarkResults
+import com.example.partware.data.model.benchmarkScore
 
 
 /** Connects lifecycle-aware state and user actions to the screen. */
@@ -80,6 +83,7 @@ fun PartsRoute(viewModel: PartsViewModel = viewModel(factory = PartsViewModel.Fa
     BackHandler(enabled = state.selectedCategory != null || state.showingBuild, onBack = viewModel::goBack)
     PartsScreen(state, viewModel::openCategory, viewModel::openPart,
         viewModel::onQueryChange, viewModel::goBack, onFilterChange = viewModel::onFilterChange,
+        onSortChange = viewModel::onSortChange,
         onRetryPrice = viewModel::retryPrice,
         onNextPage = viewModel::nextPage,
         onPreviousPage = viewModel::previousPage,
@@ -100,6 +104,7 @@ fun PartsScreen(
     onQueryChange: (String) -> Unit,
     onBack: () -> Unit,
     onFilterChange: (String, String?) -> Unit = { _, _ -> },
+    onSortChange: (PartSort) -> Unit = {},
     onRetryPrice: () -> Unit = {},
     onNextPage: () -> Unit = {},
     onPreviousPage: () -> Unit = {},
@@ -134,7 +139,8 @@ fun PartsScreen(
                     selectedPart, state.priceState, onRetryPrice, build, onAddToBuild, onRemoveFromBuild
                 )
                 category != null -> CategoryPartsScreen(
-                    category, state, onPartClick, onQueryChange, onFilterChange, onNextPage, onPreviousPage
+                    category, state, onPartClick, onQueryChange, onFilterChange, onSortChange,
+                    onNextPage, onPreviousPage
                 )
                 state.showingBuild -> MyBuildScreen(
                     build, state.listPrices, onChooseForBuild, onRemoveFromBuild, onClearBuild
@@ -304,6 +310,7 @@ private fun CategoryPartsScreen(
     onPartClick: (String) -> Unit,
     onQueryChange: (String) -> Unit,
     onFilterChange: (String, String?) -> Unit,
+    onSortChange: (PartSort) -> Unit,
     onNextPage: () -> Unit,
     onPreviousPage: () -> Unit
 ) {
@@ -322,6 +329,9 @@ private fun CategoryPartsScreen(
         state = state,
         onFilterChange = onFilterChange
     )
+    if (state.sortOptions.isNotEmpty()) {
+        SortSelector(state.sort, state.sortOptions, onSortChange)
+    }
 
     if (state.parts.isEmpty()) {
         Text("No parts match your search.")
@@ -366,8 +376,44 @@ private fun PartListCard(part: Part, livePrice: PartPrice?, onClick: () -> Unit)
                     },
                     style = MaterialTheme.typography.bodyMedium
                 )
+                BenchmarkLine(part, livePrice)
             }
             PartThumbnail(livePrice)
+        }
+    }
+}
+
+/** "Benchmark 151 · 95 per $100" under a CPU's price; nothing for parts without a score. */
+@Composable
+private fun BenchmarkLine(part: Part, livePrice: PartPrice?) {
+    val score = part.benchmarkScore ?: return
+    val value = Benchmark.pointsPer100Dollars(score, currentPriceCents(part, livePrice))
+    Text(
+        text = buildString {
+            append("Benchmark ${formatScore(score)}")
+            value?.let { append(" · ${formatScore(it)} per \$100") }
+        },
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.primary
+    )
+}
+
+/** "Sort: Default" button that opens a menu of the available orders. */
+@Composable
+private fun SortSelector(sort: PartSort, options: List<PartSort>, onSortChange: (PartSort) -> Unit) {
+    var expanded by remember { mutableStateOf(false) }
+    Box {
+        TextButton(onClick = { expanded = true }) { Text("Sort: ${sort.label}") }
+        DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
+            options.forEach { option ->
+                DropdownMenuItem(
+                    text = { Text(option.label) },
+                    onClick = {
+                        onSortChange(option)
+                        expanded = false
+                    }
+                )
+            }
         }
     }
 }
@@ -495,6 +541,9 @@ private fun PartDetailsScreen(
         item { PartImage(imageUrl) }
         item { Text(part.model, style = MaterialTheme.typography.headlineMedium) }
         item { LivePriceCard(part, priceState, onRetryPrice) }
+        part.benchmarkScore?.let { score ->
+            item { PerformanceCard(part, score, priceState) }
+        }
         item { BuildButton(part, build, onAddToBuild, onRemoveFromBuild) }
         item {
             Card(Modifier.fillMaxWidth()) {
@@ -507,7 +556,8 @@ private fun PartDetailsScreen(
             }
         }
         item { Text("Specifications", style = MaterialTheme.typography.titleLarge) }
-        items(part.specifications) { specification ->
+        // The benchmark specs are shown in the Performance card above instead.
+        items(part.specifications.filter { it.label !in Benchmark.LABELS }) { specification ->
             Column {
                 Text(specification.label, style = MaterialTheme.typography.labelLarge)
                 Text(specification.value, style = MaterialTheme.typography.bodyLarge)
@@ -632,6 +682,46 @@ private fun LivePriceCard(part: Part, priceState: PriceState, onRetry: () -> Uni
     }
 }
 
+/** Benchmark score, how reliable it is, and how much performance the price buys. */
+@Composable
+private fun PerformanceCard(part: Part, score: Double, priceState: PriceState) {
+    val live = (priceState as? PriceState.Loaded)?.price?.takeIf { it.found && it.priceCents != null }
+    val priceCents = live?.priceCents ?: part.priceCents
+    val value = Benchmark.pointsPer100Dollars(score, priceCents)
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("Performance", style = MaterialTheme.typography.titleMedium)
+            Text("Benchmark score: ${formatScore(score)}", style = MaterialTheme.typography.headlineSmall)
+            Text(
+                "Multi-core 3D rendering speed. Higher is better.",
+                style = MaterialTheme.typography.bodyMedium
+            )
+            part.benchmarkResults?.let { runs ->
+                Text(
+                    if (runs < 5) "Based on only $runs benchmark runs, so treat it as a rough estimate."
+                    else "Median of $runs benchmark runs.",
+                    style = MaterialTheme.typography.bodySmall
+                )
+            }
+            when {
+                value == null -> Text(
+                    "No price, so value per dollar can't be calculated.",
+                    style = MaterialTheme.typography.bodySmall
+                )
+                live != null -> Text(
+                    "Value: ${formatScore(value)} points per \$100 at the current price",
+                    style = MaterialTheme.typography.bodyLarge
+                )
+                else -> Text(
+                    "Value: ${formatScore(value)} points per \$100 at the last known (historical) price",
+                    style = MaterialTheme.typography.bodyLarge
+                )
+            }
+            Text("Source: ${Benchmark.SOURCE}", style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
 /** Every trusted store: its cheapest offer, or "Not found". */
 @Composable
 private fun StorePriceList(offers: List<StoreOffer>) {
@@ -688,6 +778,15 @@ private fun StockLabel(stock: Int) {
         color = if (stock == 0) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface
     )
 }
+
+/** The live price when it was found, otherwise the catalog's historical price. */
+private fun currentPriceCents(part: Part, livePrice: PartPrice?): Long? =
+    if (livePrice != null && livePrice.found && livePrice.priceCents != null) livePrice.priceCents
+    else part.priceCents
+
+/** 151.24 -> "151", 9.87 -> "9.9": whole numbers once they're big enough to not need decimals. */
+private fun formatScore(value: Double): String =
+    if (value >= 100) "%.0f".format(Locale.US, value) else "%.1f".format(Locale.US, value)
 
 /** Formats integer cents consistently as USD for this starter catalog. */
 private fun formatPrice(cents: Long?): String =
