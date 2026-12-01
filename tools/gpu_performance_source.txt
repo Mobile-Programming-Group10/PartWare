@@ -1,0 +1,36 @@
+GPU catalog performance index
+=============================
+Source/attribution: Data from gear.casa, https://gear.casa/gpu/performance
+Download: https://gear.casa/gpu/performance.csv
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+License link: https://creativecommons.org/licenses/by/4.0/
+Snapshot downloaded: December 1, 2026
+
+The publisher derives resolution-specific gaming indices from multiple published
+review charts. We use score1080p only: rasterized gaming, RTX 4060 = 100.
+These are estimates, not FPS, PassMark scores, or CPU Blender scores. Do not mix
+resolutions or benchmark scales. The minimum is the source's RX 580 8GB entry.
+
+PartWare changes: select the 1080p field, map reference GPUs to board products,
+preserve Ti/Super/XT/XTX/GRE and explicit memory variants, and filter at the
+baseline. Product names with no confident match are classified as below minimum
+by policy and hidden from browsing. Their scores stay blank: this classification
+does not assert measured performance. Records remain in the database.
+See gpu_performance_matches.csv for each decision and its reason.
+Reference GPU scores do not describe a particular board partner's overclock.
+
+Refresh from the publisher's CSV (save it as tools/gpu_performance_index.csv):
+  py tools/import_gpu_performance.py --dry-run
+  py tools/test_gpu_performance.py
+  py tools/import_gpu_performance.py
+
+The last command backs up the database before annotating it. It also generates
+app/src/main/assets/catalog/gpu_performance.json, including source, license,
+source-file SHA-256, baseline and reference mappings. Ship this lookup with the
+app so the exact same index applies even to existing Room databases and cached
+Firestore catalogs; a database schema migration or Firebase upload is not needed
+to activate this snapshot in an updated app. New cloud-only product names need a
+new match/import before appearing. The source dataset and mapping need maintenance.
+
+The optional tools/upload_to_firestore.py publishes the annotated database to
+Firebase. It was NOT run for this change.

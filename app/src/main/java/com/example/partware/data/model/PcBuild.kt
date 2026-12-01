@@ -33,8 +33,8 @@ object CompatibilityChecker {
 
         // 1. The CPU socket must match the motherboard socket.
         if (cpu != null && board != null) {
-            val cpuSockets = sockets(cpu.spec("Socket"))
-            val boardSockets = sockets(board.spec("Socket"))
+            val cpuSockets = SocketNames.parse(cpu.spec("Socket"))
+            val boardSockets = SocketNames.parse(board.spec("Socket"))
             if (cpuSockets.isNotEmpty() && boardSockets.isNotEmpty() && cpuSockets.none { it in boardSockets }) {
                 problem("The CPU uses socket ${cpu.spec("Socket")}, but the motherboard is socket ${board.spec("Socket")}.")
             }
@@ -43,8 +43,8 @@ object CompatibilityChecker {
         // 2. The cooler must support the CPU's socket.
         val socketText = cpu?.spec("Socket") ?: board?.spec("Socket")
         if (cooler != null && socketText != null) {
-            val supported = sockets(cooler.spec("Supported Sockets"))
-            if (supported.isNotEmpty() && sockets(socketText).none { it in supported }) {
+            val supported = SocketNames.parse(cooler.spec("Supported Sockets"))
+            if (supported.isNotEmpty() && SocketNames.parse(socketText).none { it in supported }) {
                 problem("The CPU cooler doesn't support socket $socketText.")
             }
         }
@@ -129,22 +129,6 @@ object CompatibilityChecker {
     /** "DDR4-3200" → "DDR4" */
     private fun ddr(text: String?): String? =
         text?.let { Regex("""DDR\d""", RegexOption.IGNORE_CASE).find(it)?.value?.uppercase() }
-
-    /** "FM2, FM2+" → {FM2, FM2+}, with different spellings of the same socket made equal. */
-    private fun sockets(text: String?): Set<String> =
-        text?.split(",")
-            ?.map { raw ->
-                when (val key = raw.trim().uppercase().removePrefix("LGA").replace(" ", "")) {
-                    "2011-3", "2011-V3" -> "2011V3"
-                    "STRX4" -> "TRX40"
-                    "SWRX80" -> "SWRX8"
-                    "SP3" -> "TR4"
-                    else -> key
-                }
-            }
-            ?.filter { it.isNotEmpty() }
-            ?.toSet()
-            .orEmpty()
 
     /** "Micro-ATX" → "MICROATX"; rare sizes (CEB, XL-ATX…) return null and are skipped, not guessed. */
     private fun formFactor(text: String?): String? =

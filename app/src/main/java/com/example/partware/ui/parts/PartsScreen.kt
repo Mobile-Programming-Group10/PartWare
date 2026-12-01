@@ -72,6 +72,8 @@ import com.example.partware.data.model.Severity
 import com.example.partware.data.model.Benchmark
 import com.example.partware.data.model.benchmarkResults
 import com.example.partware.data.model.benchmarkScore
+import com.example.partware.data.model.GpuPerformance
+import com.example.partware.data.model.gpuIndex
 
 
 /** Connects lifecycle-aware state and user actions to the screen. */
@@ -315,7 +317,12 @@ private fun CategoryPartsScreen(
     onPreviousPage: () -> Unit
 ) {
     Text(category.title, style = MaterialTheme.typography.headlineMedium)
-    Text("Live prices from trusted stores · tap a part for full specs", style = MaterialTheme.typography.bodySmall)
+    Text(
+        if (category == PartCategory.GPU)
+            "Minimum: RX 580 8 GB · derived 1080p index · unrated cards hidden"
+        else "Live prices from trusted stores · tap a part for full specs",
+        style = MaterialTheme.typography.bodySmall
+    )
     // Searches only this category, including spec values such as Ryzen, AM5 and DDR5.
     OutlinedTextField(
         value = state.query,
@@ -544,6 +551,9 @@ private fun PartDetailsScreen(
         part.benchmarkScore?.let { score ->
             item { PerformanceCard(part, score, priceState) }
         }
+        if (part.category == PartCategory.GPU && part.gpuIndex(GpuPerformance.SCORE) != null) {
+            item { GpuPerformanceCard(part) }
+        }
         item { BuildButton(part, build, onAddToBuild, onRemoveFromBuild) }
         item {
             Card(Modifier.fillMaxWidth()) {
@@ -557,11 +567,39 @@ private fun PartDetailsScreen(
         }
         item { Text("Specifications", style = MaterialTheme.typography.titleLarge) }
         // The benchmark specs are shown in the Performance card above instead.
-        items(part.specifications.filter { it.label !in Benchmark.LABELS }) { specification ->
+        items(part.specifications.filter {
+            it.label !in Benchmark.LABELS && it.label !in GpuPerformance.labels
+        }) { specification ->
             Column {
                 Text(specification.label, style = MaterialTheme.typography.labelLarge)
                 Text(specification.value, style = MaterialTheme.typography.bodyLarge)
             }
+        }
+    }
+}
+
+/** Credits the open index and makes its estimated nature and fixed baseline explicit. */
+@Composable
+private fun GpuPerformanceCard(part: Part) {
+    val uriHandler = LocalUriHandler.current
+    val score = part.gpuIndex(GpuPerformance.SCORE) ?: return
+    val minimum = part.gpuIndex(GpuPerformance.MINIMUM) ?: return
+    val reference = part.specifications.first { it.label == GpuPerformance.MODEL }.value
+    val source = part.specifications.first { it.label == GpuPerformance.SOURCE }.value
+    val url = part.specifications.first { it.label == GpuPerformance.URL }.value
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("Estimated gaming performance", style = MaterialTheme.typography.titleMedium)
+            Text("1080p raster index: ${formatScore(score)} (RTX 4060 = 100)")
+            Text("Reference GPU: $reference")
+            Text("Minimum: RX 580 8 GB (${formatScore(minimum)})")
+            Text("Derived from review data; not measured FPS or a PassMark score.")
+            TextButton(onClick = { uriHandler.openUri(url) }) {
+                Text("Source: $source · CC BY 4.0")
+            }
+            TextButton(onClick = {
+                uriHandler.openUri("https://creativecommons.org/licenses/by/4.0/")
+            }) { Text("View data license") }
         }
     }
 }
