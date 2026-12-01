@@ -8,6 +8,7 @@ import org.json.JSONObject
 
 /** Room is queried asynchronously from the ViewModel; this adapter retains the UI model. */
 class RoomPartsRepository(private val dao: CatalogPartDao) : PartsRepository {
+    override val loadsAsynchronously = true
     override fun getParts(): List<Part> = emptyList() // async catalog loads through loadParts()
 
     override suspend fun loadParts(): List<Part> = dao.getAll().mapNotNull { record ->
@@ -30,3 +31,4 @@ class RoomPartsRepository(private val dao: CatalogPartDao) : PartsRepository {
         )
     }
 }
+

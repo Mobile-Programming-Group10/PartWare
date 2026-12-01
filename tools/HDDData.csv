@@ -1,0 +1,248 @@
+Name,,Producer,MPN,EAN,UPC,Form Factor,Size,RPM,Cache
+HGST Deskstar NAS 0S03661,,HGST,0S03661,7.05487E+11,,,3 TB,7200,
+HGST Deskstar NAS 0S03665,,HGST,0S03665,7.05487E+11,,,4 TB,7200,
+HGST Deskstar NAS 0S03940,,HGST,0S03940,7.05487E+11,,,5 TB,7200,
+HGST Deskstar NAS v2 0S03941,,HGST,0S03941,7.05487E+11,,,6 TB,7200,
+Toshiba DT01ACA100 1TB 32MB,,Toshiba,DT01ACA100,6.0873E+11,6.96859E+11,,1 TB,7200,
+Toshiba P300 HDWD110EZSTA 1TB 64MB,,Toshiba,HDWD110EZSTA,4.05153E+12,,,1 TB,7200,
+HGST Ultrastar 7K4000,,HGST,0F14683,8.71731E+12,,,4 TB,7200,
+HGST Ultrastar He6,,HGST,0F18335,6.72042E+11,,,6 TB,7200,
+HGST Ultrastar He8,,HGST,0F23267,8.71731E+12,,,8 TB,7200,
+Hitachi HGST Travelstar 5K1000,,Hitachi HGST,HTS541010A9E680,4.01614E+12,,,1 TB,5400,8
+Hitachi HGST Travelstar 7K1000,,Hitachi HGST,HTS721010A9E630,8.29686E+11,,,1 TB,7200,32
+Hitachi HGST Ultrastar 7K4000,,Hitachi HGST,HUS724020ALE640,8.29686E+11,,,2 TB,7200,
+Seagate Archive Hard Drive ST6000AS0002 6TB 5900rpm 128MB,,Seagate,ST6000AS0002,8.59298E+12,,,6 TB,5900,
+Seagate Archive Hard Drive ST8000AS0002 8TB 5900rpm 128MB,,Seagate,ST8000AS0002,7.63649E+12,,,8 TB,5900,
+Seagate BarraCuda Compute Hard Drive 2 TB,,Seagate,ST2000DM008,7.63649E+11,7.63649E+11,"3.5""",2 TB,7200,256
+Seagate Barracuda Hard Drive,,Seagate,ST4000DM000,7.63649E+12,,,4 TB,5900,64
+Seagate Barracuda Hard Drive,,Seagate,ST1000DM003,7.63649E+12,,,1 TB,7200,64
+Seagate BarraCuda Hard Drive,,Seagate,ST2000DM006,7.63649E+11,,,2 TB,7200,
+Seagate BarraCuda Hard Drive,,Seagate,ST3000DM008,7.63649E+11,,,3 TB,7200,
+Seagate Barracuda Hard Drive,,Seagate,ST2000DM001,7.63649E+12,,,2 TB,7200,64
+Seagate BarraCuda Hard Drive 1 TB,,Seagate,ST1000DM010,7.63649E+11,7.63649E+11,"3.5""",1 TB,7200,64
+Seagate BarraCuda Hard Drive 1 TB,,Seagate,ST1000LM048,7.63649E+11,7.63649E+11,"2.5""",1 TB,5400,128
+Seagate BarraCuda Hard Drive 2 TB,,Seagate,ST2000LM015,7.63649E+11,7.63649E+11,"2.5""",2 TB,5400,128
+Seagate BarraCuda Hard Drive 3 TB,,Seagate,ST3000LM024,7.63649E+11,7.63649E+11,"2.5""",3 TB,5400,128
+Seagate BarraCuda Hard Drive 3 TB,,Seagate,ST3000DM007,7.63649E+12,7.63649E+11,"3.5""",3 TB,5400,256
+Seagate BarraCuda Hard Drive 4 TB,,Seagate,ST4000LM024,7.63649E+11,7.63649E+11,"2.5""",4 TB,5400,128
+Seagate BarraCuda Hard Drive 4 TB,,Seagate,ST4000DM004,7.63649E+11,7.63649E+11,"3.5""",4 TB,5400,256
+Seagate BarraCuda Hard Drive 5 TB,,Seagate,ST5000LM000,7.63649E+11,7.63649E+11,"2.5""",5 TB,5400,128
+Seagate BarraCuda Hard Drive 6 TB,,Seagate,ST6000DM003,7.63649E+11,7.63649E+11,"3.5""",6 TB,5400,256
+Seagate BarraCuda Hard Drive 8 TB,,Seagate,ST8000DM004,7.63649E+11,7.63649E+11,"3.5""",8 TB,5400,256
+Seagate BarraCuda Pro Hard Drive,,Seagate,ST4000DM006,7.63649E+11,7.63649E+11,"3.5""",4 TB,7.2,128
+Seagate BarraCuda Pro Hard Drive,,Seagate,ST6000DM004,7.63649E+11,7.63649E+11,"3.5""",6 TB,7.2,256
+Seagate BarraCuda Pro Hard Drive,,Seagate,ST8000DM0004,7.63649E+11,7.63649E+11,"3.5""",8 TB,7.2,256
+Seagate BarraCuda Pro Hard Drive 1 TB,,Seagate,ST1000LM049,7.63649E+11,7.63649E+11,"2.5""",1 TB,7200,128
+Seagate BarraCuda Pro Hard Drive 12 TB,,Seagate,ST12000DM0007,7.63649E+11,7.63649E+11,"3.5""",12 TB,7200,256
+Seagate BarraCuda Pro Hard Drive 14 TB,,Seagate,ST14000DM001,8.71971E+12,,"3.5""",14 TB,7200,256
+Seagate BarraCuda Pro Hard Drive 2 TB,,Seagate,ST2000DM009,7.63649E+11,7.63649E+11,"3.5""",2 TB,7200,128
+Seagate BarraCuda Pro Hard Drive ST10000DM0004,,Seagate,ST10000DM0004,8.59298E+12,,,10 TB,7200,
+Seagate BarraCuda Pro Hard Drive ST8000DM005,,Seagate,ST8000DM005,7.63649E+11,7.63649E+11,,8 TB,7200,
+Seagate Desktop Hard Drive ST3000DM001,,Seagate,ST3000DM001,7.63649E+12,,,3 TB,7200,
+Seagate Desktop Hard Drive ST5000DM002,,Seagate,ST5000DM002,8.59298E+12,,,5 TB,7200,
+Seagate Desktop Hard Drive ST6000DM001,,Seagate,ST6000DM001,8.59298E+12,7.63649E+11,,6 TB,7200,
+Seagate Enterprise Capacity ST1000NM0008,,Seagate,ST1000NM0008,7.63649E+11,,,1 TB,7200,
+Seagate Enterprise Capacity ST1000NM0055,,Seagate,ST1000NM0055,7.63649E+12,7.63649E+11,,1 TB,7200,
+Seagate Enterprise Capacity ST1000NX0313,,Seagate,ST1000NX0313,7.63649E+12,7.63649E+11,,1 TB,7200,
+Seagate Enterprise Capacity ST2000NM0033,,Seagate,ST2000NM0033,8.59298E+12,,,2 TB,7200,
+Seagate Enterprise Capacity ST2000NM0055,,Seagate,ST2000NM0055,8.59298E+12,7.63649E+11,,2 TB,7200,
+Seagate Enterprise Capacity ST2000NX0253,,Seagate,ST2000NX0253,8.59298E+12,7.63649E+11,,2 TB,7200,
+Seagate Enterprise Capacity ST4000NM0115,,Seagate,ST4000NM0115,8.59298E+12,7.63649E+11,,4 TB,7200,
+Seagate Enterprise Hard Drive,,Seagate,ST4000NM0033,7.63649E+12,,,4 TB,7200,
+Seagate Enterprise Hard Drive,,Seagate,ST6000NM0024,7.63649E+12,7.63649E+11,,6 TB,7200,
+Seagate Enterprise Hard Drive,,Seagate,ST3000NM0033,7.63649E+12,,,3 TB,7200,
+Seagate Enterprise Hard Drive v5,,Seagate,ST6000NM0115,7.63649E+12,7.63649E+11,,6 TB,7200,6
+Seagate Enterprise NAS Hard Drive ST2000VN0001 2TB 7200rpm 128MB,,Seagate,ST2000VN0001,7.63649E+12,,,2 TB,7200,
+Seagate Enterprise NAS Hard Drive ST4000VN0001 4TB 7200rpm 128MB,,Seagate,ST4000VN0001,8.59298E+12,,,4 TB,7200,
+Seagate Enterprise NAS Hard Drive ST5000VN0001 5TB 7200rpm 128MB,,Seagate,ST5000VN0001,7.63649E+12,,,5 TB,7200,
+Seagate Enterprise NAS Hard Drive ST6000VN0001 6TB 7200rpm 128MB,,Seagate,ST6000VN0001,8.59298E+12,,,6 TB,7200,
+Seagate Enterprise NAS Hard Drive ST8000NE0001 8TB 7200rpm 128MB,,Seagate,ST8000NE0001,7.63649E+12,,,8 TB,7200,
+Seagate Exos 7E2 Hard Drive 2 TB,,Seagate,ST2000NM0008,7.63649E+11,7.63649E+11,"3.5""",2 TB,7200,128
+Seagate Exos 7E8 Hard Drive 2 TB,,Seagate,ST2000NM001A,8.71971E+12,,"3.5""",2 TB,7200,256
+Seagate Exos 7E8 Hard Drive 4 TB,,Seagate,ST4000NM002A,8.71971E+12,,"3.5""",4 TB,7200,256
+Seagate Exos 7E8 Hard Drive 6 TB,,Seagate,ST6000NM021A,8.71971E+12,,"3.5""",6 TB,7200,256
+Seagate Exos 7E8 Hard Drive 8 TB,,Seagate,ST8000NM000A,8.71971E+12,,"3.5""",8 TB,7200,256
+Seagate Exos E 7E8 Hard Drive 8 TB,,Seagate,ST8000NM0055,7.63649E+12,,"3.5""",8 TB,7200,256
+Seagate Exos X10 Hard Drive 10 TB,,Seagate,ST10000NM0016,7.63649E+12,7.63649E+11,"3.5""",10 TB,7200,256
+Seagate Exos X14 Hard Drive 12 TB,,Seagate,ST12000NM0008,8.71971E+12,,"3.5""",12 TB,7200,256
+Seagate Exos X16 Hard Drive 12 TB,,Seagate,ST12000NM001G,8.71971E+12,,"3.5""",12 TB,7.2,256
+Seagate Exos X16 Hard Drive 14 TB,,Seagate,ST14000NM001G,7.63649E+11,,"3.5""",14 TB,7200,256
+Seagate Exos X16 Hard Drive 16 TB,,Seagate,ST16000NM001G,7.63649E+11,,"3.5""",16 TB,7200,256
+Seagate Exos X16 Hard Drive 18 TB,,Seagate,ST18000NM000J,8.71971E+12,,"3.5""",18 TB,7.2,256
+Seagate FireCuda SSHD,,Seagate,ST2000DX002,3.66062E+12,7.63649E+11,"3.5""",2 TB,7.2,64
+Seagate FireCuda SSHD 1 TB,,Seagate,ST1000LX015,7.63649E+12,7.63649E+11,"2.5""",1 TB,5400,128
+Seagate FireCuda SSHD 1 TB,,Seagate,ST1000DX002,7.63649E+11,7.63649E+11,"3.5""",1 TB,7200,64
+Seagate FireCuda SSHD 2 TB,,Seagate,ST2000LX001,7.63649E+12,7.63649E+11,"2.5""",2 TB,5400,128
+Seagate IronWolf Hard Drive,,Seagate,ST8000VN0022,7.63649E+11,7.63649E+11,"3.5""",8 TB,7.2,256
+Seagate IronWolf Hard Drive,,Seagate,ST12000VN0007,7.63649E+11,7.63649E+11,"3.5""",12 TB,7.2,256
+Seagate IronWolf Hard Drive 1 TB,,Seagate,ST1000VN002,8.71971E+12,7.63649E+11,"3.5""",1 TB,5900,64
+Seagate IronWolf Hard Drive 10 TB,,Seagate,ST10000VN0008,7.63649E+11,,"3.5""",10 TB,7200,256
+Seagate IronWolf Hard Drive 12 TB,,Seagate,ST12000VN0008,7.63649E+11,,"3.5""",12 TB,7200,256
+Seagate Ironwolf Hard Drive 14 TB,,Seagate,ST14000VN0008,8.71971E+12,7.63649E+11,"3.5""",14 TB,7200,256
+Seagate IronWolf Hard Drive 16 TB,,Seagate,ST16000VN001,8.71971E+12,,"3.5""",16 TB,5900,256
+Seagate IronWolf Hard Drive 6 TB,,Seagate,ST6000VN001,7.63649E+11,,"3.5""",6 TB,5400,256
+Seagate IronWolf Hard Drive 6 TB,,Seagate,ST6000VN0033,8.71971E+12,7.63649E+11,"3.5""",6 TB,7200,256
+Seagate IronWolf Hard Drive 8 TB,,Seagate,ST8000VN004,7.63649E+11,,"3.5""",8 TB,7200,256
+Seagate IronWolf NAS Hard Drive ST10000VN0004,,Seagate,ST10000VN0004,8.59298E+12,7.63649E+11,,10 TB,7200,
+Seagate IronWolf NAS Hard Drive ST2000VN004,,Seagate,ST2000VN004,8.59298E+12,,,2 TB,5900,
+Seagate IronWolf NAS Hard Drive ST3000VN007,,Seagate,ST3000VN007,8.59298E+12,7.63649E+11,,3 TB,5900,
+Seagate IronWolf NAS Hard Drive ST4000VN008,,Seagate,ST4000VN008,8.59298E+12,7.63649E+11,,4 TB,5900,
+Seagate IronWolf NAS Hard Drive ST6000VN0041,,Seagate,ST6000VN0041,7.63649E+11,7.63649E+11,,6 TB,7200,
+Seagate IronWolf Pro Hard Drive,,Seagate,ST4000NE0025,7.63649E+11,7.63649E+11,"3.5""",4 TB,7.2,128
+Seagate IronWolf Pro Hard Drive,,Seagate,ST6000NE0023,7.63649E+11,7.63649E+11,"3.5""",6 TB,7.2,256
+Seagate IronWolf Pro Hard Drive,,Seagate,ST8000NE0004,7.63649E+11,7.63649E+11,"3.5""",8 TB,7.2,256
+Seagate IronWolf Pro Hard Drive,,Seagate,ST12000NE0007,7.63649E+11,7.63649E+11,"3.5""",12 TB,7.2,256
+Seagate IronWolf Pro Hard Drive 10 TB,,Seagate,ST10000NE0008,7.63649E+11,,"3.5""",10 TB,7200,256
+Seagate IronWolf Pro Hard Drive 12 TB,,Seagate,ST12000NE0008,7.63649E+11,,"3.5""",12 TB,7200,256
+Seagate IronWolf Pro Hard Drive 14 TB,,Seagate,ST14000NE0008,8.71971E+12,,"3.5""",14 TB,7200,256
+Seagate IronWolf Pro Hard Drive 16 TB,,Seagate,ST16000NE000,8.71971E+12,,"3.5""",16 TB,7200,256
+Seagate IronWolf Pro Hard Drive 4 TB,,Seagate,ST4000NE001,7.63649E+11,,"3.5""",4 TB,7200,128
+Seagate IronWolf Pro Hard Drive 8 TB,,Seagate,ST6000NE000,8.71971E+12,,"3.5""",8 TB,7200,256
+Seagate IronWolf Pro Hard Drive 8 TB,,Seagate,ST8000NE001,8.71971E+12,,"3.5""",8 TB,7200,256
+Seagate IronWolf Pro NAS Hard Drive ST10000NE0004 10TB 7200rpm 256MB,,Seagate,ST10000NE0004,8.59298E+12,,,10 TB,7200,
+Seagate IronWolf Pro NAS Hard Drive ST2000NE0025 2TB 7200rpm 128MB,,Seagate,ST2000NE0025,7.63649E+11,,,2 TB,7200,
+Seagate IronWolf Pro NAS Hard Drive ST6000NE0021 6TB 7200rpm 256MB,,Seagate,ST6000NE0021,7.63649E+11,7.63649E+11,,6 TB,7200,
+Seagate IronWolf Pro NAS Hard Drive ST8000NE0021 8TB 7200rpm 256MB,,Seagate,ST8000NE0021,7.63649E+11,,,8 TB,7200,
+Seagate Mobile Hard Drive,,Seagate,ST1000LM035,7.63649E+12,,,1 TB,5400,128
+Seagate Mobile Hard Drive,,Seagate,ST2000LM007,7.63649E+12,,,2 TB,5400,128
+Seagate NAS Hard Drive ST2000VN000 2TB 5900rpm 64MB,,Seagate,ST2000VN000,8.59298E+12,,,2 TB,5900,
+Seagate SkyHawk Hard Drive,,Seagate,ST3000VX010,7.63649E+11,7.63649E+11,"3.5""",3 TB,7.2,64
+Seagate SkyHawk Hard Drive,,Seagate,ST10000VX0004,7.63649E+12,7.63649E+11,"3.5""",10 TB,7.2,256
+Seagate SkyHawk Hard Drive 3 TB,,Seagate,ST3000VX009,8.71971E+12,,"3.5""",3 TB,5900,256
+Seagate SkyHawk Hard Drive 4 TB,,Seagate,ST4000VX007,7.63649E+11,7.63649E+11,"3.5""",4 TB,7200,64
+Seagate SkyHawk Hard Drive 6 TB,,Seagate,ST6000VX001,7.63649E+11,,"3.5""",6 TB,5.9,256
+Seagate SkyHawk Hard Drive 8 TB,,Seagate,ST8000VX0022,7.63649E+11,7.63649E+11,"3.5""",8 TB,7200,256
+Seagate Skyhawk Hard Drive 8 TB,,Seagate,ST8000VX004,8.71971E+12,,"3.5""",8 TB,7.2,256
+Seagate SkyHawk Hard Drive ST1000VX005,,Seagate,ST1000VX005,8.59298E+12,7.63649E+11,,1 TB,7200,
+Seagate SkyHawk Hard Drive ST2000VX008,,Seagate,ST2000VX008,8.59298E+12,,,2 TB,7200,
+Seagate SkyHawk Hard Drive ST6000VX0023,,Seagate,ST6000VX0023,8.59298E+12,7.63649E+11,,6 TB,7200,
+Seagate Surveillance Hard Drive,,Seagate,ST3000VX000,7.63649E+12,,,3 TB,7200,
+Seagate Surveillance Hard Drive ST1000VX000,,Seagate,ST1000VX000,7.15663E+11,,,1 TB,7200,
+Seagate Surveillance Hard Drive ST1000VX003,,Seagate,ST1000VX003,7.63649E+12,,,1 TB,5900,
+Seagate Surveillance Hard Drive ST2000VX000,,Seagate,ST2000VX000,8.59298E+12,,,2 TB,7200,
+Seagate Surveillance Hard Drive ST4000VX000,,Seagate,ST4000VX000,8.59298E+12,,,4 TB,5900,
+Seagate Surveillance Hard Drive ST8000VX0002,,Seagate,ST8000VX0002,8.59298E+12,,,8 TB,7200,
+Seagate Video 3.5 Hard Drive ST2000VM003,,Seagate,ST2000VM003,8.59298E+12,,,2 TB,5900,
+Toshiba Cloud Hard Drive MC04ACA200E 2TB 128MB,,Toshiba,MC04ACA200E,4.94927E+12,,,2 TB,7200,
+Toshiba Cloud Hard Drive MC04ACA300E 3TB 128MB,,Toshiba,MC04ACA300E,4.05316E+12,,,3 TB,7200,
+Toshiba Enterprise MG03SCA300 3TB 64MB SAS,,Toshiba,MG03SCA300,1.63121E+11,,,3 TB,7200,
+Toshiba N300 HDWN160EZSTA 6TB 128MB,,Toshiba,HDWN160EZSTA,4.05153E+12,,,6 TB,7200,
+Toshiba N300 HDWN160UZSVA 6TB 128MB Bulk,,Toshiba,HDWN160UZSVA,4.05153E+12,,,6 TB,7200,
+Toshiba N300 HDWN180EZSTA 8TB 128MB,,Toshiba,HDWN180EZSTA,4.05153E+12,,,8 TB,7200,
+Toshiba N300 HDWN180UZSVA 8TB 128MB Bulk,,Toshiba,HDWN180UZSVA,4.05153E+12,,,8 TB,7200,
+Toshiba N300 HDWQ140EZSTA 4TB 128MB,,Toshiba,HDWQ140EZSTA,4.05153E+12,,,4 TB,7200,
+Toshiba N300 HDWQ140UZSVA 4TB 128MB Bulk,,Toshiba,HDWQ140UZSVA,4.05153E+12,,,4 TB,7200,
+Toshiba P300 1 TB,,Toshiba,HDWD110UZSVA,4.05153E+12,,"3.5""",1 TB,7200,64
+Toshiba P300 2 TB,,Toshiba,HDWD120UZSVA,4.05153E+12,,"3.5""",2 TB,7200,64
+Toshiba P300 3 TB,,Toshiba,HDWD130UZSVA,4.05153E+12,,"3.5""",3 TB,7200,64
+Toshiba P300 4 TB,,Toshiba,HDWD240UZSVA,4.26056E+12,,"3.5""",4 TB,5.4,128
+Toshiba P300 6 TB,,Toshiba,HDWD260UZSVA,4.26056E+12,,"3.5""",6 TB,5.4,128
+Toshiba P300 HDWD120EZSTA 2TB 64MB,,Toshiba,HDWD120EZSTA,4.05153E+12,,,2 TB,7200,
+Toshiba P300 HDWD130EZSTA 3TB 64MB,,Toshiba,HDWD130EZSTA,4.05153E+12,,,3 TB,7200,
+"Toshiba SATA 3G, MQ01ABD100",,Toshiba,MQ01ABD100,5.05187E+12,6.96859E+11,"2.5""",1 TB,5.4,8
+"Toshiba SATA 6G, DT01ACA200, 2 TB",,Toshiba,DT01ACA200,4.048E+12,6.96859E+11,"3.5""",2 TB,7200,32
+"Toshiba SATA 6G, DT01ACA300, 3 TB",,Toshiba,DT01ACA300,4.048E+12,6.96859E+11,"3.5""",3 TB,7200,32
+"Toshiba SATA 6G, MD04ACA400",,Toshiba,MD04ACA400,5.71251E+12,,"3.5""",4 TB,7.2,128
+Toshiba Surveillance Hard Drive MD03ACA200V 2TB 64MB,,Toshiba,MD03ACA200V,4.05316E+12,,,2 TB,7200,
+Toshiba Surveillance Hard Drive MD03ACA300V 3TB 64MB,,Toshiba,MD03ACA300V,5.05448E+12,,,3 TB,7200,
+Toshiba Surveillance Hard Drive MD03ACA400V 4TB 64MB,,Toshiba,MD03ACA400V,4.05316E+12,,,4 TB,7200,
+Toshiba X300 HDWE140EZSTA 4TB 128MB,,Toshiba,HDWE140EZSTA,4.05153E+12,,,4 TB,7200,
+Toshiba X300 HDWE150EZSTA 5TB 128MB,,Toshiba,HDWE150EZSTA,4.05153E+12,,,5 TB,7200,
+Toshiba X300 HDWE160EZSTA 6TB 128MB,,Toshiba,HDWE160EZSTA,4.05153E+12,,,6 TB,7200,
+Toshiba X300 HDWF180EZSTA 8TB 128MB,,Toshiba,HDWF180EZSTA,4.05153E+12,,,8 TB,7200,
+Toshiba X300 HDWF180UZSVA 8TB 128MB Bulk,,Toshiba,HDWF180UZSVA,4.05153E+12,,,8 TB,7200,
+"Toshiba X300 SATA 6G, 4 TB",,Toshiba,HDWE140UZSVA,4.05153E+12,,"3.5""",4 TB,7200,128
+"Toshiba X300 SATA 6G, 6 TB",,Toshiba,HDWE160UZSVA,4.05153E+12,,"3.5""",6 TB,7200,128
+WD AV-GP WD10EURX,,Western Digital,WD10EURX,7.18038E+11,,,1 TB,5400,
+WD AV-GP WD20EURX,,Western Digital,WD20EURX,7.18038E+11,,,2 TB,5400,
+WD AV-GP WD30EURX,,Western Digital,WD30EURX,7.18038E+11,,,3 TB,5400,
+WD AV-GP WD40EURX,,Western Digital,WD40EURX,7.18038E+11,,,4 TB,5400,
+WD Black WD4004FZWX,,Western Digital,WD4004FZWX,7.18038E+11,,,4 TB,7200,
+WD Black WD6001FZWX,,Western Digital,WD6001FZWX,7.18038E+11,,,6 TB,7200,
+WD Blue SSHD WD40E31X,,Western Digital,WD40E31X,7.18038E+11,,,4 TB,5400,
+WD Blue WD50EZRZ,,Western Digital,WD50EZRZ,7.18038E+11,,,5 TB,5400,
+WD Gold WD4002FYYZ,,Western Digital,WD4002FYYZ,8.59298E+12,,,4 TB,7200,
+WD Gold WD8002FRYZ,,Western Digital,WD8002FRYZ,7.18038E+11,7.18038E+11,,8 TB,7200,
+WD Purple NV WD4NPURX,,Western Digital,WD4NPURX,8.59298E+12,,,4 TB,5400,
+WD Purple NV WD6NPURX,,Western Digital,WD6NPURX,7.18038E+11,7.18038E+11,,6 TB,5400,
+WD Purple WD10PURX,,Western Digital,WD10PURX,7.18038E+11,,,1 TB,5400,
+WD Purple WD20PURX,,Western Digital,WD20PURX,7.18038E+11,,,2 TB,5400,
+WD Purple WD30PURX,,Western Digital,WD30PURX,7.18038E+11,7.18038E+11,,3 TB,5400,
+WD Purple WD40PURX,,Western Digital,WD40PURX,7.18038E+11,7.18038E+11,,4 TB,5400,
+WD Purple WD50PURX,,Western Digital,WD50PURX,8.59298E+12,,,5 TB,5400,
+WD Purple WD60PURX,,Western Digital,WD60PURX,7.18038E+11,,,6 TB,5400,
+WD Purple WD80PUZX,,Western Digital,WD80PUZX,7.18038E+11,7.18038E+11,,8 TB,5400,
+WD RE WD1004FBYZ,,Western Digital,WD1004FBYZ,7.18038E+11,,,1 TB,7200,
+WD RE WD5001FSYZ,,Western Digital,WD5001FSYZ,7.18038E+11,,,5 TB,7200,
+WD RE+ WD5005FRPZ,,Western Digital,WD5005FRPZ,7.18038E+11,,,5 TB,5760,
+WD RE+ WD6005FRPZ,,Western Digital,WD6005FRPZ,7.18038E+11,,,6 TB,5760,
+WD Red Pro WD4002FFWX,,Western Digital,WD4002FFWX,7.18038E+11,7.18038E+11,,4 TB,7200,
+WD Red Pro WD6002FFWX,,Western Digital,WD6002FFWX,7.18038E+11,7.18038E+11,,6 TB,7200,
+WD Red Pro WD8001FFWX,,Western Digital,WD8001FFWX,7.18038E+11,7.18038E+11,,8 TB,7200,
+WD Red WD80EFZX,,Western Digital,WD80EFZX,7.18038E+11,7.18038E+11,,8 TB,5400,
+Western Blue Mobile 1 TB,,Western Digital,WD10SPZX,7.18038E+11,,"2.5""",1 TB,5400,128
+Western Blue Mobile 2 TB,,Western Digital,WD20SPZX,7.18038E+11,,"2.5""",2 TB,5400,128
+Western Digital Black 1 TB,,Western Digital,WD1003FZEX,7.18038E+11,7.18038E+11,"3.5""",1 TB,7200,64
+Western Digital Black 2 TB,,Western Digital,WD2003FZEX,7.18038E+11,7.18038E+11,"3.5""",2 TB,7200,64
+"Western Digital Black 2,5 Zoll",,Western Digital,WD10JPLX,7.18038E+11,7.18038E+11,"2.5""",1 TB,7.2,32
+Western Digital Black 4 TB,,Western Digital,WD4005FZBX,7.18038E+11,7.18038E+11,"3.5""",4 TB,7200,256
+Western Digital Black 6 TB,,Western Digital,WD6003FZBX,7.18038E+11,,"3.5""",6 TB,7200,256
+Western Digital Blue,,Western Digital,WD60EZRZ,7.18038E+11,7.18038E+11,"3.5""",6 TB,5.4,64
+Western Digital Blue 1 TB,,Western Digital,WD10EZRZ,7.18038E+11,7.18038E+11,"3.5""",1 TB,5400,64
+Western Digital Blue 1 TB,,Western Digital,WD10EZEX,7.18038E+11,7.18038E+11,"3.5""",1 TB,7200,64
+Western Digital Blue 2 TB,,Western Digital,WD20EZAZ,7.18038E+11,,"3.5""",2 TB,5.4,256
+Western Digital Blue 2 TB,,Western Digital,WD20EZRZ,7.18038E+11,7.18038E+11,"3.5""",2 TB,5400,64
+"Western Digital Blue 2,5 Zoll",,Western Digital,WD10JPVX,7.18038E+11,7.18038E+11,"2.5""",1 TB,5.4,8
+Western Digital Blue 3 TB,,Western Digital,WD30EZRZ,7.18038E+11,7.18038E+11,"3.5""",3 TB,5400,64
+Western Digital Blue 4 TB,,Western Digital,WD40EZRZ,7.18038E+11,7.18038E+11,"3.5""",4 TB,5400,64
+Western Digital Blue 6 TB,,Western Digital,WD60EZAZ,7.18038E+11,,"3.5""",6 TB,5400,256
+Western Digital Gold 1 TB,,Western Digital,WD1005FBYZ,7.18038E+11,7.18038E+11,"3.5""",1 TB,7200,128
+Western Digital Gold 10 TB,,Western Digital,WD102KRYZ,7.18038E+11,,"3.5""",10 TB,7200,256
+Western Digital Gold 12 TB,,Western Digital,WD121KRYZ,7.18038E+11,,"3.5""",12 TB,7200,256
+Western Digital Gold 14 TB,,Western Digital,WD141KRYZ,7.18038E+11,,"3.5""",14 TB,7200,512
+Western Digital Gold 16 TB,,Western Digital,WD161KRYZ,8.59298E+12,,"3.5""",16 TB,7.2,512
+Western Digital Gold 2 TB,,Western Digital,WD2005FBYZ,7.18038E+11,7.18038E+11,"3.5""",2 TB,7200,128
+Western Digital Gold 4 TB,,Western Digital,WD4003FRYZ,7.18038E+11,,"3.5""",4 TB,7200,256
+Western Digital Gold 6 TB,,Western Digital,WD6003FRYZ,7.18038E+11,,"3.5""",6 TB,7200,256
+Western Digital Gold 8 TB,,Western Digital,WD8004FRYZ,7.18038E+11,,"3.5""",8 TB,7200,256
+"Western Digital Gold, Intellipower",,Western Digital,WD6002FRYZ,7.18038E+11,,"3.5""",6 TB,7.2,128
+"Western Digital Gold, Intellipower",,Western Digital,WD8003FRYZ,7.18038E+11,7.18038E+11,"3.5""",8 TB,7.2,256
+"Western Digital Gold, Intellipower",,Western Digital,WD101KRYZ,7.18038E+11,7.18038E+11,"3.5""",10 TB,7.2,256
+Western Digital Purple 8 TB,,Western Digital,WD84PURZ,7.18038E+11,,"3.5""",8 TB,7.2,256
+"Western Digital Purple, Intellipower",,Western Digital,WD100PURZ,7.18038E+11,7.18038E+11,"3.5""",10 TB,5.4,256
+Western Digital RE,,Western Digital,WD2004FBYZ,7.18038E+11,,,2 TB,7200,128
+Western Digital Red 1 TB,,Western Digital,WD10EFRX,7.18038E+11,7.18038E+11,"3.5""",1 TB,5400,64
+Western Digital Red 1 TB,,Western Digital,WD10JFCX,7.18038E+11,7.18038E+11,"3.5""",1 TB,5400,16
+Western Digital Red 10 TB,,Western Digital,WD101EFAX,7.18038E+11,,"3.5""",10 TB,5.4,256
+Western Digital Red 10 TB,,Western Digital,WD100EFAX,7.18038E+11,,"3.5""",10 TB,5400,256
+Western Digital Red 12 TB,,Western Digital,WD120EFAX,7.18038E+11,,"3.5""",12 TB,5400,256
+Western Digital Red 14 TB,,Western Digital,WD140EFFX,7.18038E+11,,"3.5""",14 TB,5400,512
+Western Digital Red 2 TB,,Western Digital,WD20EFAX,7.18038E+11,,"3.5""",2 TB,5400,256
+Western Digital Red 2 TB,,Western Digital,WD20EFRX,7.18038E+11,7.18038E+11,"3.5""",2 TB,5400,64
+Western Digital Red 3 TB,,Western Digital,WD30EFAX,7.18038E+11,,"3.5""",3 TB,5400,256
+Western Digital Red 3 TB,,Western Digital,WD30EFRX,7.18038E+11,,"3.5""",3 TB,5400,64
+Western Digital Red 4 TB,,Western Digital,WD40EFAX,7.18038E+11,,"3.5""",4 TB,5400,256
+Western Digital Red 4 TB,,Western Digital,WD40EFRX,7.18038E+11,7.18038E+11,"3.5""",4 TB,5400,64
+Western Digital Red 6 TB,,Western Digital,WD60EFAX,7.18038E+11,,"3.5""",6 TB,5400,256
+Western Digital Red 8 TB,,Western Digital,WD80EFAX,7.18038E+11,7.18038E+11,"3.5""",8 TB,5400,256
+Western Digital Red Plus 8 TB,,Western Digital,WD80EFZZ,7.18038E+11,,"3.5""",8 TB,5.64,128
+Western Digital Red Plus 10 TB,,Western Digital,WD101EFBX,7.18038E+11,,"3.5""",10 TB,7.2,256
+Western Digital Red Plus 12 TB,,Western Digital,WD120EFBX,7.18038E+11,,"3.5""",12 TB,7.2,256
+Western Digital Red Plus 14 TB,,Western Digital,WD140EFGX,7.18038E+11,,"3.5""",14 TB,7.2,512
+Western Digital Red Plus 2 TB,,Western Digital,WD20EFZX,7.18038E+11,,"3.5""",2 TB,5.4,128
+Western Digital Red Plus 3 TB,,Western Digital,WD30EFZX,7.18038E+11,,"3.5""",3 TB,5.4,128
+Western Digital Red Plus 4 TB,,Western Digital,WD40EFZX,7.18038E+11,,"3.5""",4 TB,5.4,128
+Western Digital Red Plus 6 TB,,Western Digital,WD60EFZX,7.18038E+11,,"3.5""",6 TB,5.64,128
+Western Digital Red Plus 8 TB,,Western Digital,WD80EFBX,7.18038E+11,,"3.5""",8 TB,7.2,256
+Western Digital Red Pro 10 TB,,Western Digital,WD101KFBX,7.18038E+11,7.18038E+11,"3.5""",10 TB,7200,256
+Western Digital Red Pro 10 TB,,Western Digital,WD102KFBX,7.18038E+11,,"3.5""",10 TB,7200,256
+Western Digital Red Pro 12 TB,,Western Digital,WD121KFBX,7.18038E+11,,"3.5""",12 TB,7200,256
+Western Digital Red Pro 14 TB,,Western Digital,WD141KFGX,7.18038E+11,,"3.5""",14 TB,7.2,512
+Western Digital Red Pro 16 TB,,Western Digital,WD161KFGX,7.18038E+11,,"3.5""",16 TB,7.2,512
+Western Digital Red Pro 18 TB,,Western Digital,WD181KFGX,7.18038E+11,,"3.5""",18 TB,7.2,512
+Western Digital Red Pro 2 TB,,Western Digital,WD2002FFSX,7.18038E+11,7.18038E+11,"3.5""",2 TB,7200,64
+Western Digital Red Pro 4 TB,,Western Digital,WD4003FFBX,7.18038E+11,7.18038E+11,"3.5""",4 TB,7200,256
+Western Digital Red Pro 6 TB,,Western Digital,WD6003FFBX,7.18038E+11,7.18038E+11,"3.5""",6 TB,7200,256
+Western Digital Red Pro 8 TB,,Western Digital,WD8003FFBX,7.18038E+11,,"3.5""",8 TB,7200,256
+"Western Digital Red, Intellipower",,Western Digital,WD60EFRX,7.18038E+11,7.18038E+11,"3.5""",6 TB,5.4,64
+Western Digital SE,,Western Digital,WD5001F9YZ,7.18038E+11,,,5 TB,7200,

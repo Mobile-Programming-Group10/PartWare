@@ -2,4 +2,12 @@
 <resources>
 
     <style name="Theme.PartWare" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <!-- Shown while the app starts; switches to Theme.PartWare afterwards. -->
+    <style name="Theme.PartWare.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/splash_background</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/splash_background</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
+        <item name="postSplashScreenTheme">@style/Theme.PartWare</item>
+    </style>
 </resources>
