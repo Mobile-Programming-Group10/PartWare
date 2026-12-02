@@ -730,11 +730,13 @@ private fun PartImage(imageUrl: String?) {
 /** Current price from trusted stores, with loading, not-found and error states. */
 @Composable
 private fun LivePriceCard(part: Part, priceState: PriceState, onRetry: () -> Unit) {
-    val uriHandler = LocalUriHandler.current
     Card(Modifier.fillMaxWidth()) {
         Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
             when (priceState) {
-                PriceState.Idle -> HistoricalPrice(part)
+                PriceState.Idle -> {
+                    HistoricalPrice(part)
+                    TextButton(onClick = onRetry) { Text("Check prices") }
+                }
 
                 PriceState.Loading -> Row(
                     verticalAlignment = Alignment.CenterVertically,
@@ -758,18 +760,25 @@ private fun LivePriceCard(part: Part, priceState: PriceState, onRetry: () -> Uni
                                 style = MaterialTheme.typography.bodySmall
                             )
                         }
-                        StorePriceList(price.offers)
                     } else {
                         Text("No current price found at trusted stores.")
                         HistoricalPrice(part)
                     }
+                    // Show every store even when the completed check returned no offers.
+                    if (price.failedStores.isNotEmpty()) {
+                        Text("Some store checks failed; these prices may be incomplete.",
+                            style = MaterialTheme.typography.bodySmall)
+                    }
+                    StorePriceList(part, price.offers, price.failedStores)
+                    // Unlike reopening the part, this explicitly bypasses its 24-hour cache.
+                    TextButton(onClick = onRetry) { Text("Check prices") }
                 }
 
                 is PriceState.Failed -> {
                     Text("Couldn't load the current price.", color = MaterialTheme.colorScheme.error)
                     Text(priceState.message, style = MaterialTheme.typography.bodySmall)
                     HistoricalPrice(part)
-                    TextButton(onClick = onRetry) { Text("Retry") }
+                    TextButton(onClick = onRetry) { Text("Check prices") }
                 }
             }
         }
@@ -816,11 +825,16 @@ private fun PerformanceCard(part: Part, score: Double, priceState: PriceState) {
     }
 }
 
-/** The trusted stores that have this part, cheapest first. */
+/** Every trusted store: its cheapest matching offer, or the requested no-offer label. */
 @Composable
-private fun StorePriceList(offers: List<StoreOffer>) {
+private fun StorePriceList(
+    part: Part,
+    offers: List<StoreOffer>,
+    failedStores: Set<String>
+) {
     val uriHandler = LocalUriHandler.current
     val found = offers.sortedBy { it.priceCents }
+    val missing = PriceMatcher.STORE_NAMES.filter { name -> found.none { it.store == name } }
 
     Column(
         modifier = Modifier.padding(top = 8.dp),
@@ -831,12 +845,51 @@ private fun StorePriceList(offers: List<StoreOffer>) {
             Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                 Text(offer.store, Modifier.weight(1f))
                 Text(formatPrice(offer.priceCents), style = MaterialTheme.typography.bodyLarge)
-                offer.listingUrl?.let { url ->
-                    TextButton(onClick = { uriHandler.openUri(url) }) { Text("View") }
+                // A matched price may lack a listing URL; always provide a usable action.
+                val listing = offer.listingUrl?.takeIf {
+                    it.startsWith("https://") || it.startsWith("http://")
+                }
+                TextButton(onClick = {
+                    uriHandler.openUri(listing ?: storeSearchUrl(offer.store, part))
+                }) {
+                    Text(if (listing != null) "View" else "Search")
+                }
+            }
+        }
+        missing.forEach { store ->
+            Row(
+                Modifier.fillMaxWidth().padding(vertical = 12.dp),
+                verticalAlignment = Alignment.CenterVertically
+            ) {
+                Text(store, Modifier.weight(1f), color = MaterialTheme.colorScheme.onSurfaceVariant)
+                Text(
+                    if (store in failedStores) "Couldn't check this store" else "None at this store",
+                    modifier = Modifier.weight(1f),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                // A web search is not a confirmed offer and does not use the price API.
+                TextButton(onClick = { uriHandler.openUri(storeSearchUrl(store, part)) }) {
+                    Text("Search")
                 }
             }
         }
     }
+}
+
+/** Searches the retailer's domain when the API did not return a direct product link. */
+private fun storeSearchUrl(store: String, part: Part): String {
+    val domain = when (store) {
+        "Newegg" -> "newegg.com"
+        "Best Buy" -> "bestbuy.com"
+        "Amazon" -> "amazon.com"
+        "Walmart" -> "walmart.com"
+        "eBay" -> "ebay.com"
+        else -> return "https://www.google.com/"
+    }
+    return android.net.Uri.parse("https://www.google.com/search").buildUpon()
+        .appendQueryParameter("q", "site:$domain ${part.model}")
+        .build().toString()
 }
 
 /** The old price stored in the catalog, clearly labeled as historical. */

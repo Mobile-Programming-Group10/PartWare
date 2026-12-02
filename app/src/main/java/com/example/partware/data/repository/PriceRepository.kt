@@ -22,10 +22,15 @@ data class PartPrice(
     val checkedAtMillis: Long?,
     val fromCache: Boolean,
     // cheapest offer per trusted store, cheapest first
-    val offers: List<StoreOffer> = emptyList()
+    val offers: List<StoreOffer> = emptyList(),
+    // Failed searches are different from successful searches with no matching offer.
+    val failedStores: Set<String> = emptySet()
 )
 
 /** Looks up the current price of one part. An interface so tests can use a fake. */
 interface PriceRepository {
     suspend fun getPrice(part: Part): PartPrice
+
+    /** Explicit user refresh. Implementations with caches can bypass their stored result. */
+    suspend fun refreshPrice(part: Part): PartPrice = getPrice(part)
 }

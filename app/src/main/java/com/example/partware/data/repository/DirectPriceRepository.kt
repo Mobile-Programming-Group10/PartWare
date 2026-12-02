@@ -1,10 +1,12 @@
 package com.example.partware.data.repository
 
 import android.content.SharedPreferences
+import android.util.Log
 import androidx.core.content.edit
 import com.example.partware.data.model.Part
 import com.example.partware.data.model.PartCategory
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.withContext
 import okhttp3.HttpUrl.Companion.toHttpUrl
 import okhttp3.OkHttpClient
@@ -35,16 +37,57 @@ class DirectPriceRepository(
         val mpn = part.specifications
             .firstOrNull { it.label.equals("MPN", ignoreCase = true) }
             ?.value?.trim().orEmpty()
-        val queries = if (part.category in setOf(PartCategory.RAM, PartCategory.GPU, PartCategory.STORAGE))
-            listOf(mpn, part.model)
-        else listOf(part.model, mpn)
+        val baseQuery =
+            if(part.category in setOf(
+                    PartCategory.RAM,
+                    PartCategory.GPU,
+                    PartCategory.STORAGE
+            )
+            ) {
+                mpn.ifBlank { part.model }
+            } else {
+                part.model
+            }
 
-        var matches: List<PriceMatcher.Offer> = emptyList()
-        for (query in queries.filter { it.isNotBlank() }.distinct()) {
-            matches = PriceMatcher.matchingOffers(search(query), part.model, mpn, part.category)
-            if (matches.isNotEmpty()) break
+        val matches = mutableListOf<PriceMatcher.Offer>()
+        val failedStores = mutableSetOf<String>()
+        var lastError: Exception? = null
+
+        // search every store
+        for(store in PriceMatcher.STORE_NAMES) {
+            try{
+                val results = search("$baseQuery $store")
+
+                val storeMatches = PriceMatcher.matchingOffers(
+                    results,
+                    part.model,
+                    mpn,
+                    part.category
+                )
+                // A store-specific query can still return useful offers from other stores.
+                matches += storeMatches
+                Log.d("PartWarePrices", "Search for $store: ${results.size} results; " +
+                    "returned stores=${results.mapNotNull { PriceMatcher.trustedStore(it.optString("source")) }.groupingBy { it }.eachCount()}; " +
+                    "accepted stores=${storeMatches.groupingBy { it.store }.eachCount()}")
+            } catch (cancelled: CancellationException) {
+                throw cancelled
+            } catch (error: Exception) {
+                lastError = error
+                failedStores += store
+                // No keys, request headers or full API payloads are logged.
+                Log.w("PartWarePrices", "Search for $store failed: ${error.message}")
+            }
         }
-        val perStore = PriceMatcher.bestPerStore(matches)
+        // If every usable lookup failed, surface an error instead of caching "not found".
+        if (matches.isEmpty()) {
+            lastError?.let { throw it}
+        }
+
+        // Repeated listings across both searches must not skew the median-price checks.
+        val uniqueMatches = matches.distinctBy { Triple(it.store, it.title, it.priceCents) }
+        val perStore = PriceMatcher.bestPerStore(uniqueMatches)
+        Log.d("PartWarePrices", "Before price checks=${uniqueMatches.groupingBy { it.store }.eachCount()}; " +
+            "displayed stores=${perStore.map { it.store }}")
         val best = perStore.firstOrNull()
 
         // 3. Save the answer (also "not found", so we don't search again for 24h).
@@ -55,14 +98,22 @@ class DirectPriceRepository(
             store = best?.store,
             seller = best?.seller,
             title = best?.title,
-            imageUrl = PriceMatcher.bestImage(matches) ?: best?.imageUrl,
+            imageUrl = PriceMatcher.bestImage(uniqueMatches) ?: best?.imageUrl,
             listingUrl = best?.link,
             checkedAtMillis = now,
-            fromCache = true,
-            offers = perStore.map { StoreOffer(it.store, it.priceCents, it.seller, it.title, it.link) }
+            fromCache = false,
+            offers = perStore.map { StoreOffer(it.store, it.priceCents, it.seller, it.title, it.link) },
+            failedStores = failedStores
         )
-        writeCache(part.id, result)
+        // Let the next normal lookup retry incomplete requests rather than caching failures for 24h.
+        if (failedStores.isEmpty()) writeCache(part.id, result)
         result
+    }
+
+    /** A user-requested refresh clears only this part's cached offers. */
+    override suspend fun refreshPrice(part: Part): PartPrice {
+        cache.edit { remove(cacheKey(part.id)) }
+        return getPrice(part)
     }
 
     /** Calls the RapidAPI Google Shopping endpoint and returns its list of offers. */

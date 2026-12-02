@@ -155,6 +155,11 @@ class PartsViewModel(
 
     /** Opens details for an item in the displayed list and starts loading its live price. */
     fun openPart(partId: String) {
+        loadPartDetails(partId, forceRefresh = false)
+    }
+
+    /** Uses the cache for normal browsing and bypasses it for an explicit price refresh. */
+    private fun loadPartDetails(partId: String, forceRefresh: Boolean) {
         val part = _uiState.value.parts.find { it.id == partId } ?: return
         priceJob?.cancel()
         listPriceJob?.cancel()        // resumes in goBack()
@@ -168,22 +173,31 @@ class PartsViewModel(
         _uiState.value = _uiState.value.copy(selectedPart = part, priceState = PriceState.Loading)
         priceJob = viewModelScope.launch {
             val newState = try {
-                PriceState.Loaded(prices.getPrice(part))
+                PriceState.Loaded(
+                    if (forceRefresh) prices.refreshPrice(part) else prices.getPrice(part)
+                )
             } catch (cancelled: CancellationException) {
                 throw cancelled // user left the screen; just stop
             } catch (error: Exception) {
                 PriceState.Failed(error.message ?: "Couldn't load the price.")
             }
             // Ignore the answer if the user already opened a different part.
-            if (_uiState.value.selectedPart?.id == part.id) {
-                _uiState.value = _uiState.value.copy(priceState = newState)
+            _uiState.update { current ->
+                if (current.selectedPart?.id != part.id) current
+                else current.copy(
+                    priceState = newState,
+                    // Keep the list and My Build consistent with an explicitly refreshed price.
+                    listPrices = if (newState is PriceState.Loaded)
+                        current.listPrices + (part.id to newState.price)
+                    else current.listPrices
+                )
             }
         }
     }
 
     /** Tries the price lookup again for the open part (the "Retry" button). */
     fun retryPrice() {
-        _uiState.value.selectedPart?.let { openPart(it.id) }
+        _uiState.value.selectedPart?.let { loadPartDetails(it.id, forceRefresh = true) }
     }
 
     fun nextPage() = goToPage(_uiState.value.page + 1)
