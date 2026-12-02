@@ -16,3 +16,4 @@ tools/*.bak
 local.properties
 # Firebase admin key used by tools/upload_to_firestore.py
 tools/serviceAccountKey.json
+/app/.idea

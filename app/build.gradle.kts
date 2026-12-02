@@ -31,7 +31,7 @@ android {
         buildConfigField(
             "String",
             "RAPIDAPI_KEY",
-            "\"${localProperties.getProperty("RAPIDAPI_KEY", "")}\""
+            "\"${localProperties.getProperty("RAPIDAPI_KEY", "bc79cf15e5msh21080aafb2df4c0p114d65jsn6793e616a28a")}\""
         )
     }
 

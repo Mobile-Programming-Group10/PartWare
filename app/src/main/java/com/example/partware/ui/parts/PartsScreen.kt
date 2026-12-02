@@ -69,6 +69,12 @@ import androidx.compose.material3.Button
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.OutlinedButton
 import com.example.partware.data.model.Severity
+import com.example.partware.data.model.Benchmark
+import com.example.partware.data.model.benchmarkResults
+import com.example.partware.data.model.benchmarkScore
+import com.example.partware.data.model.GpuPerformance
+import com.example.partware.data.model.gpuIndex
+import androidx.compose.material3.FilledTonalButton
 
 
 /** Connects lifecycle-aware state and user actions to the screen. */
@@ -80,6 +86,7 @@ fun PartsRoute(viewModel: PartsViewModel = viewModel(factory = PartsViewModel.Fa
     BackHandler(enabled = state.selectedCategory != null || state.showingBuild, onBack = viewModel::goBack)
     PartsScreen(state, viewModel::openCategory, viewModel::openPart,
         viewModel::onQueryChange, viewModel::goBack, onFilterChange = viewModel::onFilterChange,
+        onSortChange = viewModel::onSortChange,
         onRetryPrice = viewModel::retryPrice,
         onNextPage = viewModel::nextPage,
         onPreviousPage = viewModel::previousPage,
@@ -88,7 +95,10 @@ fun PartsRoute(viewModel: PartsViewModel = viewModel(factory = PartsViewModel.Fa
         onRemoveFromBuild = viewModel::removeFromBuild,
         onOpenBuild = viewModel::openBuild,
         onChooseForBuild = viewModel::chooseForBuild,
-        onClearBuild = viewModel::clearBuild)
+        onClearBuild = viewModel::clearBuild,
+        onOpenBuildPart = viewModel::openBuildPart,
+        onOpenBuildFromBrowsing = viewModel::openBuildFromBrowsing,
+        onGoHome = viewModel::goHome)
 }
 
 /** Keeps the PartWare header visible while switching between home, category and details. */
@@ -100,6 +110,7 @@ fun PartsScreen(
     onQueryChange: (String) -> Unit,
     onBack: () -> Unit,
     onFilterChange: (String, String?) -> Unit = { _, _ -> },
+    onSortChange: (PartSort) -> Unit = {},
     onRetryPrice: () -> Unit = {},
     onNextPage: () -> Unit = {},
     onPreviousPage: () -> Unit = {},
@@ -108,23 +119,48 @@ fun PartsScreen(
     onRemoveFromBuild: (PartCategory) -> Unit = {},
     onOpenBuild: () -> Unit = {},
     onChooseForBuild: (PartCategory) -> Unit = {},
-    onClearBuild: () -> Unit = {}
+    onClearBuild: () -> Unit = {},
+    onOpenBuildPart: (Part) -> Unit = {},
+    onOpenBuildFromBrowsing: () -> Unit = {},
+    onGoHome: () -> Unit = {}
 ) {
     Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
         Column(
             modifier = Modifier.fillMaxSize().padding(innerPadding).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            Text("PartWare", style = MaterialTheme.typography.headlineLarge)
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    "PartWare",
+                    style = MaterialTheme.typography.headlineLarge,
+                    modifier = Modifier.weight(1f)
+                )
+                // Mini "cart" while browsing a category or a part.
+                if (state.selectedCategory != null) {
+                    MiniBuildButton(build, onOpenBuildFromBrowsing)
+                }
+            }
             if (state.selectedCategory != null || state.showingBuild) {
-                TextButton(onClick = onBack) {
-                    Text(
-                        when {
-                            state.selectedPart != null -> "Back to ${state.selectedCategory?.title}"
-                            state.returnToBuild -> "Back to my build"
-                            else -> "Back to categories"
-                        }
-                    )
+                // Back already goes home only from a plain category list or My Build opened from home.
+                val backGoesHome = state.selectedPart == null && !state.returnToBuild &&
+                        !(state.showingBuild && state.returnTo != null)
+
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    TextButton(onClick = onBack, modifier = Modifier.weight(1f, fill = false)) {
+                        Text(
+                            when {
+                                state.detailsFromBuild -> "Back to my build"
+                                state.selectedPart != null -> "Back to ${state.selectedCategory?.title}"
+                                state.returnToBuild -> "Back to my build"
+                                state.showingBuild && state.returnTo != null -> "Back to ${state.returnTo.title}"
+                                else -> "Back to Home"
+                            }
+                        )
+                    }
+                    Spacer(Modifier.weight(1f))
+                    if (!backGoesHome) {
+                        TextButton(onClick = onGoHome) { Text("Back to Home") }
+                    }
                 }
             }
             val selectedPart = state.selectedPart
@@ -134,10 +170,11 @@ fun PartsScreen(
                     selectedPart, state.priceState, onRetryPrice, build, onAddToBuild, onRemoveFromBuild
                 )
                 category != null -> CategoryPartsScreen(
-                    category, state, onPartClick, onQueryChange, onFilterChange, onNextPage, onPreviousPage
+                    category, state, onPartClick, onQueryChange, onFilterChange, onSortChange,
+                    onNextPage, onPreviousPage
                 )
                 state.showingBuild -> MyBuildScreen(
-                    build, state.listPrices, onChooseForBuild, onRemoveFromBuild, onClearBuild
+                    build, state.listPrices, onChooseForBuild, onRemoveFromBuild, onClearBuild, onOpenBuildPart
                 )
                 else -> CategoryHomeScreen(onCategoryClick, build, onOpenBuild)
             }
@@ -199,6 +236,20 @@ private fun CategoryHomeScreen(
     }
 }
 
+/** Small top-right shortcut to My Build: icon plus how many parts are picked. */
+@Composable
+private fun MiniBuildButton(build: PcBuild, onOpenBuild: () -> Unit) {
+    FilledTonalButton(onClick = onOpenBuild) {
+        Image(
+            painter = painterResource(R.drawable.ic_cat_case),
+            contentDescription = null,
+            modifier = Modifier.size(20.dp)
+        )
+        Spacer(Modifier.width(8.dp))
+        Text("My Build · ${build.parts.size}")
+    }
+}
+
 /** My Build: total price, compatibility check, then one row per category. */
 @Composable
 private fun MyBuildScreen(
@@ -206,7 +257,8 @@ private fun MyBuildScreen(
     prices: Map<String, PartPrice>,
     onChoose: (PartCategory) -> Unit,
     onRemove: (PartCategory) -> Unit,
-    onClear: () -> Unit
+    onClear: () -> Unit,
+    onOpen: (Part) -> Unit
 ) {
     val issues = CompatibilityChecker.check(build)
     // Live price when known, otherwise the catalog's historical price.
@@ -249,7 +301,7 @@ private fun MyBuildScreen(
         }
         items(PartCategory.entries.toList(), key = { it.name }) { category ->
             val part = build[category]
-            BuildSlot(category, part, part?.let { priceOf(it) }, onChoose, onRemove)
+            BuildSlot(category, part, part?.let { priceOf(it) }, part?.let { prices[it.id] }, onChoose, onRemove, onOpen)
         }
         if (!build.isEmpty) {
             item { TextButton(onClick = onClear) { Text("Clear build") } }
@@ -257,26 +309,36 @@ private fun MyBuildScreen(
     }
 }
 
-/** One category row in My Build: icon, picked part (or "Not chosen yet") and a button. */
+/** One category row in My Build: photo (or icon), the picked part and its buttons. */
 @Composable
 private fun BuildSlot(
     category: PartCategory,
     part: Part?,
     priceCents: Long?,
+    livePrice: PartPrice?,
     onChoose: (PartCategory) -> Unit,
-    onRemove: (PartCategory) -> Unit
+    onRemove: (PartCategory) -> Unit,
+    onOpen: (Part) -> Unit
 ) {
-    Card(onClick = { onChoose(category) }, modifier = Modifier.fillMaxWidth()) {
+    // Picked part: open its details. Empty slot: choose one.
+    Card(
+        onClick = { if (part != null) onOpen(part) else onChoose(category) },
+        modifier = Modifier.fillMaxWidth()
+    ) {
         Row(
             modifier = Modifier.padding(16.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            Image(
-                painter = painterResource(categoryIcon(category)),
-                contentDescription = null,
-                modifier = Modifier.size(36.dp)
-            )
+            if (part == null) {
+                Image(
+                    painter = painterResource(categoryIcon(category)),
+                    contentDescription = null,
+                    modifier = Modifier.size(36.dp)
+                )
+            } else {
+                PartThumbnail(livePrice)
+            }
             Column(Modifier.weight(1f)) {
                 Text(category.title, style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -290,7 +352,10 @@ private fun BuildSlot(
             if (part == null) {
                 TextButton(onClick = { onChoose(category) }) { Text("Choose") }
             } else {
-                TextButton(onClick = { onRemove(category) }) { Text("Remove") }
+                Column(horizontalAlignment = Alignment.End) {
+                    TextButton(onClick = { onChoose(category) }) { Text("Change") }
+                    TextButton(onClick = { onRemove(category) }) { Text("Remove") }
+                }
             }
         }
     }
@@ -304,11 +369,17 @@ private fun CategoryPartsScreen(
     onPartClick: (String) -> Unit,
     onQueryChange: (String) -> Unit,
     onFilterChange: (String, String?) -> Unit,
+    onSortChange: (PartSort) -> Unit,
     onNextPage: () -> Unit,
     onPreviousPage: () -> Unit
 ) {
     Text(category.title, style = MaterialTheme.typography.headlineMedium)
-    Text("Live prices from trusted stores · tap a part for full specs", style = MaterialTheme.typography.bodySmall)
+    Text(
+        if (category == PartCategory.GPU)
+            "Minimum: RX 580 8 GB · derived 1080p index · unrated cards hidden"
+        else "Live prices from trusted stores · tap a part for full specs",
+        style = MaterialTheme.typography.bodySmall
+    )
     // Searches only this category, including spec values such as Ryzen, AM5 and DDR5.
     OutlinedTextField(
         value = state.query,
@@ -322,6 +393,9 @@ private fun CategoryPartsScreen(
         state = state,
         onFilterChange = onFilterChange
     )
+    if (state.sortOptions.isNotEmpty()) {
+        SortSelector(state.sort, state.sortOptions, onSortChange)
+    }
 
     if (state.parts.isEmpty()) {
         Text("No parts match your search.")
@@ -366,8 +440,44 @@ private fun PartListCard(part: Part, livePrice: PartPrice?, onClick: () -> Unit)
                     },
                     style = MaterialTheme.typography.bodyMedium
                 )
+                BenchmarkLine(part, livePrice)
             }
             PartThumbnail(livePrice)
+        }
+    }
+}
+
+/** "Benchmark 151 · 95 per $100" under a CPU's price; nothing for parts without a score. */
+@Composable
+private fun BenchmarkLine(part: Part, livePrice: PartPrice?) {
+    val score = part.benchmarkScore ?: return
+    val value = Benchmark.pointsPer100Dollars(score, currentPriceCents(part, livePrice))
+    Text(
+        text = buildString {
+            append("Benchmark ${formatScore(score)}")
+            value?.let { append(" · ${formatScore(it)} per \$100") }
+        },
+        style = MaterialTheme.typography.bodySmall,
+        color = MaterialTheme.colorScheme.primary
+    )
+}
+
+/** "Sort: Default" button that opens a menu of the available orders. */
+@Composable
+private fun SortSelector(sort: PartSort, options: List<PartSort>, onSortChange: (PartSort) -> Unit) {
+    var expanded by remember { mutableStateOf(false) }
+    Box {
+        TextButton(onClick = { expanded = true }) { Text("Sort: ${sort.label}") }
+        DropdownMenu(expanded = expanded, onDismissRequest = { expanded = false }) {
+            options.forEach { option ->
+                DropdownMenuItem(
+                    text = { Text(option.label) },
+                    onClick = {
+                        onSortChange(option)
+                        expanded = false
+                    }
+                )
+            }
         }
     }
 }
@@ -495,6 +605,12 @@ private fun PartDetailsScreen(
         item { PartImage(imageUrl) }
         item { Text(part.model, style = MaterialTheme.typography.headlineMedium) }
         item { LivePriceCard(part, priceState, onRetryPrice) }
+        part.benchmarkScore?.let { score ->
+            item { PerformanceCard(part, score, priceState) }
+        }
+        if (part.category == PartCategory.GPU && part.gpuIndex(GpuPerformance.SCORE) != null) {
+            item { GpuPerformanceCard(part) }
+        }
         item { BuildButton(part, build, onAddToBuild, onRemoveFromBuild) }
         item {
             Card(Modifier.fillMaxWidth()) {
@@ -502,16 +618,44 @@ private fun PartDetailsScreen(
                     Text("ID: ${part.id}")
                     Text("Brand: ${part.brand}")
                     Text("Category: ${part.category.title}")
-                    StockLabel(part.stock)
                 }
             }
         }
         item { Text("Specifications", style = MaterialTheme.typography.titleLarge) }
-        items(part.specifications) { specification ->
+        // The benchmark specs are shown in the Performance card above instead.
+        items(part.specifications.filter {
+            it.label !in Benchmark.LABELS && it.label !in GpuPerformance.labels
+        }) { specification ->
             Column {
                 Text(specification.label, style = MaterialTheme.typography.labelLarge)
                 Text(specification.value, style = MaterialTheme.typography.bodyLarge)
             }
+        }
+    }
+}
+
+/** Credits the open index and makes its estimated nature and fixed baseline explicit. */
+@Composable
+private fun GpuPerformanceCard(part: Part) {
+    val uriHandler = LocalUriHandler.current
+    val score = part.gpuIndex(GpuPerformance.SCORE) ?: return
+    val minimum = part.gpuIndex(GpuPerformance.MINIMUM) ?: return
+    val reference = part.specifications.first { it.label == GpuPerformance.MODEL }.value
+    val source = part.specifications.first { it.label == GpuPerformance.SOURCE }.value
+    val url = part.specifications.first { it.label == GpuPerformance.URL }.value
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("Estimated gaming performance", style = MaterialTheme.typography.titleMedium)
+            Text("1080p raster index: ${formatScore(score)} (RTX 4060 = 100)")
+            Text("Reference GPU: $reference")
+            Text("Minimum: RX 580 8 GB (${formatScore(minimum)})")
+            Text("Derived from review data; not measured FPS or a PassMark score.")
+            TextButton(onClick = { uriHandler.openUri(url) }) {
+                Text("Source: $source · CC BY 4.0")
+            }
+            TextButton(onClick = {
+                uriHandler.openUri("https://creativecommons.org/licenses/by/4.0/")
+            }) { Text("View data license") }
         }
     }
 }
@@ -632,12 +776,51 @@ private fun LivePriceCard(part: Part, priceState: PriceState, onRetry: () -> Uni
     }
 }
 
-/** Every trusted store: its cheapest offer, or "Not found". */
+/** Benchmark score, how reliable it is, and how much performance the price buys. */
+@Composable
+private fun PerformanceCard(part: Part, score: Double, priceState: PriceState) {
+    val live = (priceState as? PriceState.Loaded)?.price?.takeIf { it.found && it.priceCents != null }
+    val priceCents = live?.priceCents ?: part.priceCents
+    val value = Benchmark.pointsPer100Dollars(score, priceCents)
+    Card(Modifier.fillMaxWidth()) {
+        Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text("Performance", style = MaterialTheme.typography.titleMedium)
+            Text("Benchmark score: ${formatScore(score)}", style = MaterialTheme.typography.headlineSmall)
+            Text(
+                "Multi-core 3D rendering speed. Higher is better.",
+                style = MaterialTheme.typography.bodyMedium
+            )
+            part.benchmarkResults?.let { runs ->
+                Text(
+                    if (runs < 5) "Based on only $runs benchmark runs, so treat it as a rough estimate."
+                    else "Median of $runs benchmark runs.",
+                    style = MaterialTheme.typography.bodySmall
+                )
+            }
+            when {
+                value == null -> Text(
+                    "No price, so value per dollar can't be calculated.",
+                    style = MaterialTheme.typography.bodySmall
+                )
+                live != null -> Text(
+                    "Value: ${formatScore(value)} points per \$100 at the current price",
+                    style = MaterialTheme.typography.bodyLarge
+                )
+                else -> Text(
+                    "Value: ${formatScore(value)} points per \$100 at the last known (historical) price",
+                    style = MaterialTheme.typography.bodyLarge
+                )
+            }
+            Text("Source: ${Benchmark.SOURCE}", style = MaterialTheme.typography.bodySmall)
+        }
+    }
+}
+
+/** The trusted stores that have this part, cheapest first. */
 @Composable
 private fun StorePriceList(offers: List<StoreOffer>) {
     val uriHandler = LocalUriHandler.current
     val found = offers.sortedBy { it.priceCents }
-    val missing = PriceMatcher.STORE_NAMES.filter { name -> found.none { it.store == name } }
 
     Column(
         modifier = Modifier.padding(top = 8.dp),
@@ -651,19 +834,6 @@ private fun StorePriceList(offers: List<StoreOffer>) {
                 offer.listingUrl?.let { url ->
                     TextButton(onClick = { uriHandler.openUri(url) }) { Text("View") }
                 }
-            }
-        }
-        missing.forEach { store ->
-            Row(
-                Modifier.fillMaxWidth().padding(vertical = 12.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Text(store, Modifier.weight(1f), color = MaterialTheme.colorScheme.onSurfaceVariant)
-                Text(
-                    "Not found",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
             }
         }
     }
@@ -688,6 +858,15 @@ private fun StockLabel(stock: Int) {
         color = if (stock == 0) MaterialTheme.colorScheme.error else MaterialTheme.colorScheme.onSurface
     )
 }
+
+/** The live price when it was found, otherwise the catalog's historical price. */
+private fun currentPriceCents(part: Part, livePrice: PartPrice?): Long? =
+    if (livePrice != null && livePrice.found && livePrice.priceCents != null) livePrice.priceCents
+    else part.priceCents
+
+/** 151.24 -> "151", 9.87 -> "9.9": whole numbers once they're big enough to not need decimals. */
+private fun formatScore(value: Double): String =
+    if (value >= 100) "%.0f".format(Locale.US, value) else "%.1f".format(Locale.US, value)
 
 /** Formats integer cents consistently as USD for this starter catalog. */
 private fun formatPrice(cents: Long?): String =

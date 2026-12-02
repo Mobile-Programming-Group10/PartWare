@@ -1,0 +1,1418 @@
+id,model,vram,reference,score,decision,reason
+gpu-457,ASRock Arc A380 Challenger ITX,6 GB,Arc A380,35.0,below minimum,Index below minimum
+gpu-3,ASRock Arc A750 Challenger D OC,8 GB,Arc A750,84.0,included,Index meets minimum
+gpu-458,ASRock Radeon RX 6950 XT Phantom Gaming OC,16 GB,RX 6950 XT,167.0,included,Index meets minimum
+gpu-4,ASRock Radeon RX 7600 Challenger 8GO,8 GB,RX 7600,95.0,included,Index meets minimum
+gpu-5,ASRock Radeon RX 7600 Phantom Gaming 8GO,8 GB,RX 7600,95.0,included,Index meets minimum
+gpu-6,ASRock Radeon RX 7600 Steel Legend 8GO,8 GB,RX 7600,95.0,included,Index meets minimum
+gpu-7,ASRock Radeon RX 7700 XT Challenger 12GO,12 GB,RX 7700 XT,138.0,included,Index meets minimum
+gpu-8,ASRock Radeon RX 7700 XT Phantom Gaming 12GO,12 GB,RX 7700 XT,138.0,included,Index meets minimum
+gpu-9,ASRock Radeon RX 7700 XT Steel Legend 12GO,12 GB,RX 7700 XT,138.0,included,Index meets minimum
+gpu-10,ASRock Radeon RX 7800 XT Challenger 16GO,16 GB,RX 7800 XT,162.0,included,Index meets minimum
+gpu-11,ASRock Radeon RX 7800 XT Phantom Gaming 16GO,16 GB,RX 7800 XT,162.0,included,Index meets minimum
+gpu-12,ASRock Radeon RX 7800 XT Steel Legend 16GO,16 GB,RX 7800 XT,162.0,included,Index meets minimum
+gpu-459,ASRock Radeon VII,16 GB,,,below minimum,No matching index; excluded by policy
+gpu-620,ASUS GTX 650 Ti Boost DirectCU II OC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-621,ASUS GTX 760 DirectCU II OC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-468,ASUS GeForce GT 1030,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-469,ASUS GeForce GT 1030 2G,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-470,ASUS GeForce GT 1030 Phoenix,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-471,ASUS GeForce GT 730,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-472,ASUS GeForce GTX 1050 2G,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-473,ASUS GeForce GTX 1050 Expedition,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-474,ASUS GeForce GTX 1050 Expedition O2G,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-475,ASUS GeForce GTX 1050 STRIX 2G Gaming,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-476,ASUS GeForce GTX 1050 STRIX O2G Gaming,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-477,ASUS GeForce GTX 1050 Ti Cerberus,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-478,ASUS GeForce GTX 1050 Ti DC2 O4G,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-479,ASUS GeForce GTX 1050 Ti Expedition,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-480,ASUS GeForce GTX 1050 Ti Expedition O4G,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-481,ASUS GeForce GTX 1050 Ti PH,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-482,ASUS GeForce GTX 1050 Ti STRIX 4G Gaming,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-483,ASUS GeForce GTX 1050 Ti STRIX O4G Gaming,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-484,ASUS GeForce GTX 1060 Dual 3G,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-485,ASUS GeForce GTX 1060 Dual O3G,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-486,ASUS GeForce GTX 1060 Dual O6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-487,ASUS GeForce GTX 1060 Expedition O6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-488,ASUS GeForce GTX 1060 O6G 9 Gbps,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-489,ASUS GeForce GTX 1060 STRIX 6G Gaming,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-490,ASUS GeForce GTX 1060 STRIX O6G Gaming,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-491,ASUS GeForce GTX 1060 Turbo 6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-492,ASUS GeForce GTX 1070 Dual 8G,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-493,ASUS GeForce GTX 1070 Dual O8G,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-494,ASUS GeForce GTX 1070 Expedition O8G,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-495,ASUS GeForce GTX 1070 STRIX 8G Gaming,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-496,ASUS GeForce GTX 1070 STRIX O8G Gaming,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-497,ASUS GeForce GTX 1070 Ti Cerberus A8G,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-498,ASUS GeForce GTX 1070 Ti STRIX 8G Gaming,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-499,ASUS GeForce GTX 1070 Ti STRIX A8G Gaming,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-500,ASUS GeForce GTX 1070 Ti Turbo 8G,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-501,ASUS GeForce GTX 1070 Turbo 8G,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-502,ASUS GeForce GTX 1080 STRIX 8G Gaming,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-503,ASUS GeForce GTX 1080 STRIX A8G,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-504,ASUS GeForce GTX 1080 STRIX O8G 11 Gbps,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-505,ASUS GeForce GTX 1080 STRIX O8G Gaming,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-506,ASUS GeForce GTX 1080 Ti Founders Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-507,ASUS GeForce GTX 1080 Ti STRIX 11G Gaming,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-508,ASUS GeForce GTX 1080 Ti STRIX O11G Gaming,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-509,ASUS GeForce GTX 1080 Ti Turbo 11G,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-510,ASUS GeForce GTX 1080 Turbo 8G,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-511,ASUS GeForce GTX 1650,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-512,"ASUS GeForce GTX 1650 Dual O4G, 4096 MB GDDR5",4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-513,ASUS GeForce GTX 1650 Phoenix,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-514,"ASUS GeForce GTX 1650 Phoenix O4G, 4096 MB GDDR5",4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-515,"ASUS GeForce GTX 1650 ROG STRIX A4G, 4096 MB GDDR5",4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-516,"ASUS GeForce GTX 1650 ROG STRIX O4G, 4096 MB GDDR5",4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-517,ASUS GeForce GTX 1650 Super,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-518,ASUS GeForce GTX 1650 Super Advanced ROG Strix A,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-519,ASUS GeForce GTX 1650 Super Phoenix,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-520,ASUS GeForce GTX 1650 Super ROG Strix,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-521,ASUS GeForce GTX 1650 Super TUF,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-522,ASUS GeForce GTX 1650 Super TUF O4G Gaming,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-523,ASUS GeForce GTX 1650 TUF,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-524,ASUS GeForce GTX 1650 TUF 4GD,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-525,ASUS GeForce GTX 1650 TUF O4GD,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-526,ASUS GeForce GTX 1660 Dual 6G Evo,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-527,ASUS GeForce GTX 1660 Dual O6G Evo,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-528,ASUS GeForce GTX 1660 Phoenix,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-529,ASUS GeForce GTX 1660 Super Dual O6G Evo,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-530,ASUS GeForce GTX 1660 Super Mini,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-531,ASUS GeForce GTX 1660 Super Phoenix,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-532,ASUS GeForce GTX 1660 Super ROG Strix,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-533,ASUS GeForce GTX 1660 Super ROG Strix A,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-534,ASUS GeForce GTX 1660 Super TUF,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-535,ASUS GeForce GTX 1660 Super TUF O6G Gaming,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-541,ASUS GeForce GTX 1660 TUF,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-542,ASUS GeForce GTX 1660 TUF X3,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-543,ASUS GeForce GTX 1660 TUF X3 A,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-536,ASUS GeForce GTX 1660 Ti Dual O6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-537,ASUS GeForce GTX 1660 Ti Phoenix O6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-538,ASUS GeForce GTX 1660 Ti ROG STRIX O6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-539,ASUS GeForce GTX 1660 Ti TUF 6G Evo,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-540,ASUS GeForce GTX 1660 Ti TUF O6G Evo,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-545,ASUS GeForce GTX 750 Ti STRIX OC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-546,ASUS GeForce RTX 2060 Dual 6G EVO,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-547,ASUS GeForce RTX 2060 Dual A6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-548,ASUS GeForce RTX 2060 Dual A6G EVO,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-549,ASUS GeForce RTX 2060 Dual Mini,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-550,ASUS GeForce RTX 2060 Dual O6G EVO,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-551,ASUS GeForce RTX 2060 Phoenix 6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-552,ASUS GeForce RTX 2060 ROG STRIX 6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-554,ASUS GeForce RTX 2060 ROG STRIX A6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-556,ASUS GeForce RTX 2060 ROG STRIX O6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-553,ASUS GeForce RTX 2060 ROG Strix 6G Evo,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-555,ASUS GeForce RTX 2060 ROG Strix A6G Evo,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-557,ASUS GeForce RTX 2060 ROG Strix O6G Evo,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-558,ASUS GeForce RTX 2060 Super 8G Evo V,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-559,ASUS GeForce RTX 2060 Super Dual 8G EVO,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-560,ASUS GeForce RTX 2060 Super Dual A8G EVO,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-561,ASUS GeForce RTX 2060 Super Dual A8G EVO V,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-562,ASUS GeForce RTX 2060 Super Dual O8G EVO,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-563,ASUS GeForce RTX 2060 Super Dual O8G EVO V,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-564,ASUS GeForce RTX 2060 Super ROG Strix 8G EVO,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-565,ASUS GeForce RTX 2060 Super ROG Strix 8G Gaming,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-566,ASUS GeForce RTX 2060 Super ROG Strix A8G EVO,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-567,ASUS GeForce RTX 2060 Super ROG Strix A8G Gaming,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-568,ASUS GeForce RTX 2060 Super ROG Strix O8G EVO,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-569,ASUS GeForce RTX 2060 Super ROG Strix O8G Gaming,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-570,ASUS GeForce RTX 2060 Super Turbo 8G EVO,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-571,ASUS GeForce RTX 2060 TUF,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-572,ASUS GeForce RTX 2060 Turbo 6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-573,ASUS GeForce RTX 2070 Dual 8G EVO,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-574,ASUS GeForce RTX 2070 Dual 8G Evo V,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-575,ASUS GeForce RTX 2070 Dual A8G,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-576,ASUS GeForce RTX 2070 Dual A8G EVO,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-577,ASUS GeForce RTX 2070 Dual O8G,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-578,ASUS GeForce RTX 2070 Dual O8G Evo V,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-579,ASUS GeForce RTX 2070 Mini Dual,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-580,ASUS GeForce RTX 2070 ROG STRIX A8G,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-581,ASUS GeForce RTX 2070 ROG STRIX O8G,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-582,ASUS GeForce RTX 2070 Super Dual 8G Evo,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-583,ASUS GeForce RTX 2070 Super Dual A8G Evo,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-584,ASUS GeForce RTX 2070 Super Dual O8G Evo,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-585,ASUS GeForce RTX 2070 Super ROG Strix 8G Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-586,ASUS GeForce RTX 2070 Super ROG Strix A8G Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-587,ASUS GeForce RTX 2070 Super ROG Strix O8G Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-588,ASUS GeForce RTX 2070 Super Turbo 8G EVO,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-589,ASUS GeForce RTX 2070 Turbo 8G,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-590,ASUS GeForce RTX 2080 Dual O8G,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-591,ASUS GeForce RTX 2080 ROG STRIX O8G Gaming,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-592,ASUS GeForce RTX 2080 Super Dual 8G Evo,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-593,ASUS GeForce RTX 2080 Super Dual 8G Evo V,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-594,ASUS GeForce RTX 2080 Super Dual O8G Evo,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-595,ASUS GeForce RTX 2080 Super Dual O8G Evo V,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-596,ASUS GeForce RTX 2080 Super ROG Strix 8G Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-597,ASUS GeForce RTX 2080 Super ROG Strix A8G Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-598,ASUS GeForce RTX 2080 Super ROG Strix O8G Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-599,ASUS GeForce RTX 2080 Super ROG Strix O8G White Edition,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-600,ASUS GeForce RTX 2080 Super Turbo 8G Evo,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-601,ASUS GeForce RTX 2080 Ti Dual 1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-602,ASUS GeForce RTX 2080 Ti Dual A1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-603,ASUS GeForce RTX 2080 Ti Dual O1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-604,ASUS GeForce RTX 2080 Ti ROG Strix 1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-605,ASUS GeForce RTX 2080 Ti ROG Strix A1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-606,ASUS GeForce RTX 2080 Ti ROG Strix O1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-607,ASUS GeForce RTX 2080 Ti ROG Strix O11G White Edition,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-608,ASUS GeForce RTX 2080 Ti Turbo 1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-13,ASUS GeForce RTX 3050 Dual,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-14,ASUS GeForce RTX 3050 Phoenix,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-15,ASUS GeForce RTX 3050 ROG Strix,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-16,ASUS GeForce RTX 3060 Dual LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-17,ASUS GeForce RTX 3060 Dual OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-18,ASUS GeForce RTX 3060 Phoenix V2 12G LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-19,ASUS GeForce RTX 3060 ROG Strix,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-20,ASUS GeForce RTX 3060 ROG Strix LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-21,ASUS GeForce RTX 3060 ROG Strix OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-27,ASUS GeForce RTX 3060 TUF,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-28,ASUS GeForce RTX 3060 TUF LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-29,ASUS GeForce RTX 3060 TUF OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-609,ASUS GeForce RTX 3060 Ti Dual Mini V2 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-22,ASUS GeForce RTX 3060 Ti Dual Mini V2 O8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-23,ASUS GeForce RTX 3060 Ti Dual V2 O8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-24,ASUS GeForce RTX 3060 Ti ROG Strix V2 O8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-610,ASUS GeForce RTX 3060 Ti TUF,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-25,ASUS GeForce RTX 3060 Ti TUF V2 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-26,ASUS GeForce RTX 3060 Ti TUF V2 O8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-30,ASUS GeForce RTX 3070 Dual V2 O8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-31,ASUS GeForce RTX 3070 Noctua Edition,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-32,ASUS GeForce RTX 3070 ROG Strix 8G White LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-33,ASUS GeForce RTX 3070 ROG Strix O8G White LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-34,ASUS GeForce RTX 3070 ROG Strix V2 O8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-38,ASUS GeForce RTX 3070 TUF V2 O8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-35,ASUS GeForce RTX 3070 Ti ROG Strix,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-36,ASUS GeForce RTX 3070 Ti ROG Strix OC,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-37,ASUS GeForce RTX 3070 Ti TUF O8G LHR,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-39,ASUS GeForce RTX 3080 Noctua,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-611,ASUS GeForce RTX 3080 ROG Strix,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-40,ASUS GeForce RTX 3080 ROG Strix 1,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-41,ASUS GeForce RTX 3080 ROG Strix O1,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-42,ASUS GeForce RTX 3080 ROG Strix V2 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-43,ASUS GeForce RTX 3080 ROG Strix V2 O10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-612,ASUS GeForce RTX 3080 TUF,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-47,ASUS GeForce RTX 3080 TUF Gaming 1,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-48,ASUS GeForce RTX 3080 TUF Gaming O1,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-49,ASUS GeForce RTX 3080 TUF V2 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-50,ASUS GeForce RTX 3080 TUF V2 O10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-44,ASUS GeForce RTX 3080 Ti ROG Strix O12G,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-45,ASUS GeForce RTX 3080 Ti TUF,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-46,ASUS GeForce RTX 3080 Ti TUF O12G,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-51,ASUS GeForce RTX 3090 ROG Strix 2,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-52,ASUS GeForce RTX 3090 ROG Strix O2,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-55,ASUS GeForce RTX 3090 TUF Gaming 2,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-56,ASUS GeForce RTX 3090 TUF Gaming O2,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-53,ASUS GeForce RTX 3090 Ti ROG Strix LC,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-54,ASUS GeForce RTX 3090 Ti TUF,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-57,ASUS GeForce RTX 4060 Dual,8 GB,RTX 4060,100.0,included,Index meets minimum
+gpu-58,ASUS GeForce RTX 4060 ROG Strix,8 GB,RTX 4060,100.0,included,Index meets minimum
+gpu-59,ASUS GeForce RTX 4060 Ti Dual,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-613,ASUS GeForce RTX 4060 Ti Dual,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-614,ASUS GeForce RTX 4060 Ti Dual A,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-60,ASUS GeForce RTX 4060 Ti Dual O8G White,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-615,ASUS GeForce RTX 4060 Ti ProArt,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-616,ASUS GeForce RTX 4060 Ti ProArt A,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-617,ASUS GeForce RTX 4060 Ti Strix,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-618,ASUS GeForce RTX 4060 Ti Strix A,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-61,ASUS GeForce RTX 4060 Ti TUF,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-62,ASUS GeForce RTX 4070 Dual,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-63,ASUS GeForce RTX 4070 Dual 12G White Edition,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-64,ASUS GeForce RTX 4070 Dual O12G White Edition,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-65,ASUS GeForce RTX 4070 TUF,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-66,ASUS GeForce RTX 4080 ROG Strix,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-67,ASUS GeForce RTX 4080 TUF,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-68,ASUS GeForce RTX 4090 ROG Strix LC,24 GB,RTX 4090,267.0,included,Index meets minimum
+gpu-69,ASUS GeForce RTX 4090 TUF O24G OG,24 GB,RTX 4090,267.0,included,Index meets minimum
+gpu-670,ASUS ROG Matrix GTX 780 Ti Platinum,3 GB,,,below minimum,No matching index; excluded by policy
+gpu-95,ASUS RTX 3070 Dual OC,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-96,ASUS RTX 3070 TUF,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-631,ASUS Radeon RX 460 Dual O2G,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-632,ASUS Radeon RX 460 STRIX O4G Gaming,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-633,ASUS Radeon RX 480 Dual O4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-634,ASUS Radeon RX 550 4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-635,ASUS Radeon RX 5500 XT Dual O8G Evo,8 GB,RX 5500 XT 8GB,49.0,included,Index meets minimum
+gpu-636,ASUS Radeon RX 5500 XT ROG Strix,8 GB,RX 5500 XT 8GB,49.0,included,Index meets minimum
+gpu-637,ASUS Radeon RX 560 2G,2 GB,RX 560 2GB,14.0,below minimum,Index below minimum
+gpu-638,ASUS Radeon RX 560 4G EVO,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-639,ASUS Radeon RX 560 O2G,2 GB,RX 560 2GB,14.0,below minimum,Index below minimum
+gpu-640,ASUS Radeon RX 560 O4G EVO,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-641,ASUS Radeon RX 560 STRIX 4G Gaming,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-642,ASUS Radeon RX 560 STRIX O4G Gaming,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-643,ASUS Radeon RX 5600 XT ROG Strix,6 GB,RX 5600 XT,71.0,included,Index meets minimum
+gpu-644,ASUS Radeon RX 5600 XT TUF O6G Evo,6 GB,RX 5600 XT,71.0,included,Index meets minimum
+gpu-645,ASUS Radeon RX 570 Expedition 4G,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-646,ASUS Radeon RX 570 Expedition O4G,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-647,ASUS Radeon RX 570 STRIX 4G Gaming,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-648,ASUS Radeon RX 570 STRIX O4G Gaming,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-649,ASUS Radeon RX 5700,8 GB,RX 5700,80.0,included,Index meets minimum
+gpu-650,ASUS Radeon RX 5700 Dual O8G Evo,8 GB,RX 5700,80.0,included,Index meets minimum
+gpu-651,ASUS Radeon RX 5700 ROG Strix,8 GB,RX 5700,80.0,included,Index meets minimum
+gpu-652,ASUS Radeon RX 5700 TUF,8 GB,RX 5700,80.0,included,Index meets minimum
+gpu-653,ASUS Radeon RX 5700 XT,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-654,ASUS Radeon RX 5700 XT Dual OC Evo,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-655,ASUS Radeon RX 5700 XT ROG Strix,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-656,ASUS Radeon RX 5700 XT TUF,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-657,ASUS Radeon RX 580 Dual O4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-658,ASUS Radeon RX 580 Dual O8G,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-659,ASUS Radeon RX 580 STRIX 8G Gaming,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-660,ASUS Radeon RX 580 STRIX O8G Gaming,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-661,ASUS Radeon RX 580 STRIX T8G Gaming,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-662,ASUS Radeon RX 590 ROG STRIX 8G Gaming,8 GB,RX 590,49.0,included,Index meets minimum
+gpu-663,ASUS Radeon RX 6400 Dual,4 GB,RX 6400,31.0,below minimum,Index below minimum
+gpu-664,ASUS Radeon RX 6400 Phoenix,4 GB,RX 6400,31.0,below minimum,Index below minimum
+gpu-70,ASUS Radeon RX 6500 XT Dual,4 GB,RX 6500 XT 4GB,37.0,below minimum,Index below minimum
+gpu-71,ASUS Radeon RX 6500 XT TUF,4 GB,RX 6500 XT 4GB,37.0,below minimum,Index below minimum
+gpu-72,ASUS Radeon RX 6600 Dual,8 GB,RX 6600,76.0,included,Index meets minimum
+gpu-73,ASUS Radeon RX 6600 XT Dual OC,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-74,ASUS Radeon RX 6600 XT ROG Strix OC,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-75,ASUS Radeon RX 6650 XT Dual,8 GB,RX 6650 XT,94.0,included,Index meets minimum
+gpu-76,ASUS Radeon RX 6700 XT Dual,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-77,ASUS Radeon RX 6700 XT Dual (rev2),12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-78,ASUS Radeon RX 6700 XT ROG Strix O12G,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-79,ASUS Radeon RX 6700 XT TUF O12G,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-80,ASUS Radeon RX 6750 XT Dual,12 GB,RX 6750 XT,116.0,included,Index meets minimum
+gpu-81,ASUS Radeon RX 6750 XT ROG Strix,12 GB,RX 6750 XT,116.0,included,Index meets minimum
+gpu-82,ASUS Radeon RX 6800,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-83,ASUS Radeon RX 6800 ROG Strix,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-84,ASUS Radeon RX 6800 TUF,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-85,ASUS Radeon RX 6800 XT TUF,16 GB,RX 6800 XT,152.0,included,Index meets minimum
+gpu-86,ASUS Radeon RX 6900 XT ROG Strix LC,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-87,ASUS Radeon RX 6900 XT ROG Strix Top Edition,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-88,ASUS Radeon RX 6900 XT TUF Gaming Top,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-89,ASUS Radeon RX 6900 XT TUF OC,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-90,ASUS Radeon RX 7600 Dual,8 GB,RX 7600,95.0,included,Index meets minimum
+gpu-665,ASUS Radeon RX 7600 Dual O8G V2,8 GB,RX 7600,95.0,included,Index meets minimum
+gpu-91,ASUS Radeon RX 7600 ROG Strix,8 GB,RX 7600,95.0,included,Index meets minimum
+gpu-92,ASUS Radeon RX 7700 XT TUF,12 GB,RX 7700 XT,138.0,included,Index meets minimum
+gpu-93,ASUS Radeon RX 7800 XT TUF,16 GB,RX 7800 XT,162.0,included,Index meets minimum
+gpu-94,ASUS Radeon RX 7800 XT TUF O16G White,16 GB,RX 7800 XT,162.0,included,Index meets minimum
+gpu-666,ASUS Radeon RX 7900 XT TUF,20 GB,RX 7900 XT,198.0,included,Index meets minimum
+gpu-667,ASUS Radeon RX 7900 XTX TUF,24 GB,RX 7900 XTX,227.0,included,Index meets minimum
+gpu-668,ASUS Radeon RX Vega 56 STRIX O8G Gaming,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-669,ASUS Radeon VII,16 GB,,,below minimum,No matching index; excluded by policy
+gpu-695,ASUS TUF Gaming GeForce GTX 1660 Ti Evo Top Edition,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-460,Asus AREZ PH RX 550 2G,2 GB,RX 550 2GB,11.0,below minimum,Index below minimum
+gpu-461,Asus CERBERUS GTX 1050 O2G,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-462,Asus CERBERUS GTX 1050TI O4G,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-463,Asus DUAL GTX 1050 O2G,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-464,Asus DUAL GTX 1060 O3G,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-465,Asus DUAL GTX 1060 O6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-466,Asus DUAL RX 580 O4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-467,Asus DUAL RX 580 O8G,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-619,Asus GT1030 2G CSM,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-544,Asus GeForce GTX 660 Ti,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-622,Asus PH GT1030 O2G,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-623,Asus PH GTX 1050 2G,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-624,Asus PH GTX 1050TI 4G,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-625,Asus PH GTX 1060 3G,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-626,Asus PH GTX 1060 6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-627,Asus PH RX 550 4G M7,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-628,Asus R7250 1GD5 V2,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-629,Asus R9 270 DirectCU II,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-630,Asus R9 270X DirectCU II,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-671,Asus ROG POSEIDON GTX 1080TI P11G GAMING,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-672,Asus ROG STRIX GTX 1050TI 4G GAMING,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-673,Asus ROG STRIX GTX 1050TI O4G GAMING,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-674,Asus ROG STRIX GTX 1060 6G GAMING,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-675,Asus ROG STRIX GTX 1060 O6G GAMING,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-676,Asus ROG STRIX GTX 1070 8G GAMING,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-677,Asus ROG STRIX GTX 1070TI 8G GAMING,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-678,Asus ROG STRIX GTX 1080 8G GAMING,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-679,Asus ROG STRIX GTX 1080 A8G 11GBPS,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-680,Asus ROG STRIX GTX 1080 A8G GAMING,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-681,Asus ROG STRIX GTX 1080TI 11G GAMING,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-682,Asus ROG STRIX GTX 1080TI O11G GAMING,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-683,Asus ROG STRIX RX 560 O4G EVO GAMING,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-684,Asus ROG STRIX RX 580 8G GAMING,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-685,Asus RX 550 2G,2 GB,RX 550 2GB,11.0,below minimum,Index below minimum
+gpu-686,Asus RX 560 4G,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-687,Asus RX 560 O2G,2 GB,RX 560 2GB,14.0,below minimum,Index below minimum
+gpu-688,Asus RX 560 O4G,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-689,Asus Strix Geforce GTX 960,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-690,Asus Strix Geforce GTX 970,3.5 GB,,,below minimum,No matching index; excluded by policy
+gpu-691,Asus Strix Geforce GTX 980,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-692,Asus Strix R9 380X,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-693,Asus Strix R9 390X,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-694,Asus Strix RX 470,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-696,Asus TURBO GTX 1060 6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-697,Asus TURBO GTX 1070 8G,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-698,Asus TURBO GTX 1070TI 8G,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-699,Asus TURBO GTX 1080 8G,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-700,Asus TURBO GTX 1080TI 11G,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-701,Club 3D GeForce GTS 450,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-702,Club 3D R9 280 royalKing,3 GB,,,below minimum,No matching index; excluded by policy
+gpu-703,Club 3D R9 285 royalQueen,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-828,EVGA GT 720 Low Profile,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-829,EVGA GT 740 Superclocked,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-830,EVGA GTX 460 Superclocked EE,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-831,EVGA GTX 470 Superclocked,1.2 GB,,,below minimum,No matching index; excluded by policy
+gpu-832,EVGA GTX 480 Superclocked,1.5 GB,,,below minimum,No matching index; excluded by policy
+gpu-833,EVGA GTX 550 Ti,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-834,EVGA GTX 560 Superclocked,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-835,EVGA GTX 560 Ti FPB,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-836,EVGA GTX 570 HD Superclocked,1.2 GB,,,below minimum,No matching index; excluded by policy
+gpu-837,EVGA GTX 580 Superclocked,1.5 GB,,,below minimum,No matching index; excluded by policy
+gpu-838,EVGA GTX 650,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-839,EVGA GTX 650 Ti 2 GB,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-840,EVGA GTX 660 Superclocked,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-704,EVGA GeForce GT 1030 SC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-705,EVGA GeForce GTX 1050 FTW Gaming ACX 3.0,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-706,EVGA GeForce GTX 1050 Gaming,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-707,EVGA GeForce GTX 1050 SC Gaming,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-708,EVGA GeForce GTX 1050 SSC Gaming ACX 3.0,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-709,EVGA GeForce GTX 1050 Ti FTW Gaming,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-710,EVGA GeForce GTX 1050 Ti Gaming ACX 2.0,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-711,EVGA GeForce GTX 1050 Ti SC Gaming ACX 2.0,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-712,EVGA GeForce GTX 1050 Ti SSC Gaming ACX 3.0,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-713,EVGA GeForce GTX 1060,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-714,EVGA GeForce GTX 1060 FTW Gaming,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-715,EVGA GeForce GTX 1060 FTW+ Gaming ACX 3.0,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-716,EVGA GeForce GTX 1060 FTW+ Gaming ACX 3.0,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-717,EVGA GeForce GTX 1060 FTW2+ Gaming,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-718,EVGA GeForce GTX 1060 Gaming,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-719,EVGA GeForce GTX 1060 Gaming,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-720,EVGA GeForce GTX 1060 Gaming ACX 2.0,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-721,EVGA GeForce GTX 1060 Gaming ACX 3.0,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-722,EVGA GeForce GTX 1060 SC Gaming,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-723,EVGA GeForce GTX 1060 SC Gaming,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-724,EVGA GeForce GTX 1060 SSC DT Gaming ACX 3.0,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-725,EVGA GeForce GTX 1060 SSC Gaming ACX 3.0,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-726,EVGA GeForce GTX 1060 SSC Gaming ACX 3.0,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-728,EVGA GeForce GTX 1070 FTW Gaming ACX 3.0,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-729,EVGA GeForce GTX 1070 FTW Hybrid Gaming,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-730,EVGA GeForce GTX 1070 FTW2 Gaming iCX,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-727,EVGA GeForce GTX 1070 Founders Edition,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-731,EVGA GeForce GTX 1070 Gaming ACX 3.0,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-732,EVGA GeForce GTX 1070 Hybrid Gaming,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-733,EVGA GeForce GTX 1070 SC 2 Gaming iCX,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-734,EVGA GeForce GTX 1070 SC Gaming ACX 3.0,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-735,EVGA GeForce GTX 1070 SC Gaming ACX 3.0 Black Edition,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-736,EVGA GeForce GTX 1070 Ti FTW Ultra Silent,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-737,EVGA GeForce GTX 1070 Ti FTW2 Gaming iCX,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-738,EVGA GeForce GTX 1070 Ti Gaming,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-739,EVGA GeForce GTX 1070 Ti SC Gaming ACX 3.0 Black Edition,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-740,EVGA GeForce GTX 1070 Ti SC Hybrid,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-741,EVGA GeForce GTX 1080 Classified Gaming ACX 3.0,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-743,EVGA GeForce GTX 1080 FTW DT Gaming ACX 3.0,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-744,EVGA GeForce GTX 1080 FTW Gaming ACX 3.0,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-745,EVGA GeForce GTX 1080 FTW Hybrid Gaming,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-746,EVGA GeForce GTX 1080 FTW2 Gaming iCX,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-742,EVGA GeForce GTX 1080 Founders Edition,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-747,EVGA GeForce GTX 1080 Gaming,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-748,EVGA GeForce GTX 1080 Hybrid Gaming,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-749,EVGA GeForce GTX 1080 SC 2 Gaming iCX,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-750,EVGA GeForce GTX 1080 SC Gaming ACX 3.0,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-752,EVGA GeForce GTX 1080 Ti FTW3 12 Gbps Elite,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-753,EVGA GeForce GTX 1080 Ti FTW3 Gaming iCX,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-754,EVGA GeForce GTX 1080 Ti FTW3 Hybrid Gaming,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-751,EVGA GeForce GTX 1080 Ti Founders Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-755,EVGA GeForce GTX 1080 Ti Gaming,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-756,EVGA GeForce GTX 1080 Ti K|NGP|N Gaming,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-757,EVGA GeForce GTX 1080 Ti SC Black Edition iCX,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-758,EVGA GeForce GTX 1080 Ti SC2 Gaming iCX,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-759,EVGA GeForce GTX 1080 Ti SC2 Hybrid Gaming iCX,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-760,EVGA GeForce GTX 1650 KO Ultra Gaming,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-761,EVGA GeForce GTX 1650 SC Ultra Gaming,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-762,EVGA GeForce GTX 1650 SC Ultra Gaming GDDR6,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-763,EVGA GeForce GTX 1650 Super SC Ultra,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-764,EVGA GeForce GTX 1660 SC Ultra Gaming,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-765,EVGA GeForce GTX 1660 Super Black Gaming,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-766,EVGA GeForce GTX 1660 Super SC Ultra,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-767,EVGA GeForce GTX 1660 Super SC Ultra Black,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-768,EVGA GeForce GTX 1660 Ti SC Ultra Gaming,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-769,EVGA GeForce GTX 1660 Ti XC Black Gaming,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-770,EVGA GeForce GTX 1660 Ti XC Gaming,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-771,EVGA GeForce GTX 1660 XC,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-772,EVGA GeForce GTX 1660 XC Black,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-773,EVGA GeForce GTX 1660 XC Ultra,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-774,EVGA GeForce GTX 670 FTW,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-775,EVGA GeForce GTX 680,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-776,EVGA GeForce RTX 2060 KO Gaming,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-777,EVGA GeForce RTX 2060 KO Ultra Gaming,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-778,EVGA GeForce RTX 2060 SC Black Gaming,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-779,EVGA GeForce RTX 2060 SC Gaming,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-780,EVGA GeForce RTX 2060 Super SC Black,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-781,EVGA GeForce RTX 2060 Super SC Ultra Gaming,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-782,EVGA GeForce RTX 2060 Super XC Gaming,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-783,EVGA GeForce RTX 2060 Super XC Ultra Gaming,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-784,EVGA GeForce RTX 2060 XC Black Gaming,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-785,EVGA GeForce RTX 2060 XC Gaming,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-786,EVGA GeForce RTX 2060 XC Ultra Black Gaming,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-787,EVGA GeForce RTX 2060 XC Ultra Gaming,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-788,EVGA GeForce RTX 2070 Black Edition,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-789,EVGA GeForce RTX 2070 Super Black Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-790,EVGA GeForce RTX 2070 Super FTW3 Ultra Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-791,EVGA GeForce RTX 2070 Super FTW3 Ultra+,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-792,EVGA GeForce RTX 2070 Super Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-793,EVGA GeForce RTX 2070 Super KO Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-794,EVGA GeForce RTX 2070 Super XC Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-795,EVGA GeForce RTX 2070 Super XC Hybrid Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-796,EVGA GeForce RTX 2070 Super XC Ultra Gaming,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-797,EVGA GeForce RTX 2070 Super XC Ultra+,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-798,EVGA GeForce RTX 2070 XC,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-799,EVGA GeForce RTX 2070 XC Ultra,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-800,EVGA GeForce RTX 2080 Super Black Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-801,EVGA GeForce RTX 2080 Super FTW3 Hybrid,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-802,EVGA GeForce RTX 2080 Super FTW3 Hydro Copper Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-803,EVGA GeForce RTX 2080 Super FTW3 Ultra Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-804,EVGA GeForce RTX 2080 Super KO Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-805,EVGA GeForce RTX 2080 Super XC Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-806,EVGA GeForce RTX 2080 Super XC Hybrid Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-807,EVGA GeForce RTX 2080 Super XC Ultra Gaming,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-808,EVGA GeForce RTX 2080 Ti,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-809,EVGA GeForce RTX 2080 Ti Black Edition Gaming,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-810,EVGA GeForce RTX 2080 Ti FTW3 Gaming iCX,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-811,EVGA GeForce RTX 2080 Ti FTW3 Hydro Copper iCX,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-812,EVGA GeForce RTX 2080 Ti FTW3 Ultra Gaming iCX,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-813,EVGA GeForce RTX 2080 Ti FTW3 Ultra Hybrid Gaming,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-814,EVGA GeForce RTX 2080 Ti K|NGP|N Gaming,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-815,EVGA GeForce RTX 2080 Ti XC,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-816,EVGA GeForce RTX 2080 Ti XC Black Edition Gaming,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-817,EVGA GeForce RTX 2080 Ti XC Hybrid Gaming,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-818,EVGA GeForce RTX 2080 Ti XC Ultra,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-819,EVGA GeForce RTX 2080 Ti XC2 Ultra Gaming,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-820,EVGA GeForce RTX 2080 XC,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-821,EVGA GeForce RTX 2080 XC Ultra,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-97,EVGA GeForce RTX 3060 Ti FTW3 Black Gaming,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-98,EVGA GeForce RTX 3060 Ti FTW3 Gaming,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-99,EVGA GeForce RTX 3060 Ti FTW3 Ultra Gaming,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-100,EVGA GeForce RTX 3060 Ti FTW3 Ultra Gaming LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-101,EVGA GeForce RTX 3060 Ti XC Black Gaming,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-102,EVGA GeForce RTX 3060 Ti XC Gaming,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-103,EVGA GeForce RTX 3060 XC Gaming,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-104,EVGA GeForce RTX 3070 FTW3 Ultra Gaming LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-105,EVGA GeForce RTX 3070 Ti FTW3 Ultra Gaming LHR,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-106,EVGA GeForce RTX 3070 Ti XC3 Ultra Gaming LHR,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-107,EVGA GeForce RTX 3080 FTW3 Gaming,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-108,EVGA GeForce RTX 3080 FTW3 Ultra Gaming,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-822,EVGA GeForce RTX 3080 FTW3 Ultra Gaming,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-109,EVGA GeForce RTX 3080 FTW3 Ultra Gaming LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-110,EVGA GeForce RTX 3080 FTW3 Ultra Hybrid Gaming,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-823,EVGA GeForce RTX 3080 FTW3 Ultra Hydro Copper,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-111,EVGA GeForce RTX 3080 Ti FTW3 Gaming,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-112,EVGA GeForce RTX 3080 Ti FTW3 Ultra Gaming,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-113,EVGA GeForce RTX 3080 Ti FTW3 Ultra Hybrid Gaming LHR,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-824,EVGA GeForce RTX 3080 Ti FTW3 Ultra Hydro Copper Gaming,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-114,EVGA GeForce RTX 3080 Ti XC3 Ultra Gaming,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-115,EVGA GeForce RTX 3080 Ti XC3 Ultra Hybrid Gaming LHR,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-825,EVGA GeForce RTX 3080 Ti XC3 Ultra Hydro Copper Gaming,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-116,EVGA GeForce RTX 3080 XC3 Black Gaming,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-117,EVGA GeForce RTX 3080 XC3 Black Gaming LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-118,EVGA GeForce RTX 3080 XC3 Gaming,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-119,EVGA GeForce RTX 3080 XC3 Ultra Gaming,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-826,EVGA GeForce RTX 3080 XC3 Ultra Gaming,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-120,EVGA GeForce RTX 3080 XC3 Ultra Gaming LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-121,EVGA GeForce RTX 3080 XC3 Ultra Hybrid Gaming,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-122,EVGA GeForce RTX 3090 FTW3 Ultra Gaming,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-123,EVGA GeForce RTX 3090 FTW3 Ultra Hybrid Gaming,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-827,EVGA GeForce RTX 3090 FTW3 Ultra Hydro Copper,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-124,EVGA GeForce RTX 3090 K|NGP|N Hybrid Gaming,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-125,EVGA GeForce RTX 3090 Ti FTW3,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-126,EVGA GeForce RTX 3090 Ti FTW3 Black,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-127,EVGA GeForce RTX 3090 Ti FTW3 Ultra,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-128,EVGA GeForce RTX 3090 XC3 Black Gaming,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-129,EVGA GeForce RTX 3090 XC3 Gaming,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-130,EVGA GeForce RTX 3090 XC3 Ultra Gaming,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-131,EVGA GeForce RTX 3090 XC3 Ultra Hybrid Gaming,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-132,EVGA RTX 3070 FTW3,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-133,EVGA RTX 3070 FTW3 Ultra,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-134,EVGA RTX 3070 XC3,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-135,EVGA RTX 3070 XC3 Black Gaming,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-136,EVGA RTX 3070 XC3 Ultra Gaming,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-144,GIGABYTE Aorus GeForce RTX 4060 Ti Elite,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-145,GIGABYTE Aorus GeForce RTX 4070 Master,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-146,GIGABYTE Aorus GeForce RTX 4070 Ti Elite,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-147,GIGABYTE Aorus GeForce RTX 4070 Ti Master,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-148,GIGABYTE Aorus GeForce RTX 4080 Master,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-881,GIGABYTE Aorus GeForce RTX 4080 Xtreme Waterforce,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-882,GIGABYTE Aorus GeForce RTX 4080 Xtreme Waterforce WB,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-885,GIGABYTE Aorus Radeon RX 7900 XTX Elite,24 GB,RX 7900 XTX,227.0,included,Index meets minimum
+gpu-978,GIGABYTE GTX 770 WindForce 3X OC,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-972,GIGABYTE GeForce RTX 3060 Windforce OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-195,GIGABYTE GeForce RTX 4060 Ti Aero OC,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-975,GIGABYTE GeForce RTX 4060 Ti Aero OC,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-196,GIGABYTE GeForce RTX 4060 Ti Eagle,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-197,GIGABYTE GeForce RTX 4060 Ti Eagle OC,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-198,GIGABYTE GeForce RTX 4060 Ti Gaming OC,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-976,GIGABYTE GeForce RTX 4060 Ti Gaming OC,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-199,GIGABYTE GeForce RTX 4070 Aero OC,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-200,GIGABYTE GeForce RTX 4070 Eagle OC,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-201,GIGABYTE GeForce RTX 4070 Gaming OC,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-202,GIGABYTE GeForce RTX 4070 Ti Aero OC,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-203,GIGABYTE GeForce RTX 4070 Ti Eagle,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-204,GIGABYTE GeForce RTX 4070 Ti Eagle OC,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-205,GIGABYTE GeForce RTX 4070 Ti Gaming OC,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-206,GIGABYTE GeForce RTX 4070 WindForce 3X OC,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-207,GIGABYTE GeForce RTX 4080 Aero OC,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-208,GIGABYTE GeForce RTX 4080 Eagle,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-209,GIGABYTE GeForce RTX 4080 Eagle OC,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-210,GIGABYTE GeForce RTX 4080 Gaming OC,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-230,GIGABYTE Radeon RX 7600 Gaming OC,8 GB,RX 7600,95.0,included,Index meets minimum
+gpu-231,GIGABYTE Radeon RX 7700 XT Gaming OC,12 GB,RX 7700 XT,138.0,included,Index meets minimum
+gpu-232,GIGABYTE Radeon RX 7800 XT Gaming OC,16 GB,RX 7800 XT,162.0,included,Index meets minimum
+gpu-1011,GIGABYTE Radeon RX 7900 XT Gaming OC,20 GB,RX 7900 XT,198.0,included,Index meets minimum
+gpu-1012,GIGABYTE Radeon RX 7900 XTX Gaming OC,24 GB,RX 7900 XTX,227.0,included,Index meets minimum
+gpu-841,Gainward GeForce GTX 1060,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-842,Gainward GeForce GTX 1060,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-843,Gainward GeForce GTX 1060 Phoenix,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-844,Gainward GeForce GTX 1060 Phoenix GS,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-845,Gainward GeForce GTX 1070 Dual,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-846,Gainward GeForce GTX 1070 Phoenix,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-847,Gainward GeForce GTX 1070 Phoenix GLH,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-848,Gainward GeForce GTX 1070 Phoenix GS,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-849,Gainward GeForce GTX 1080 Phoenix,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-850,Gainward GeForce GTX 1080 Phoenix GLH,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-851,Gainward GeForce GTX 1080 Phoenix GS,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-852,Gainward GeForce GTX 1080 Ti Founders Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-853,Gainward GeForce GTX 1080 Ti Golden Sample,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-854,Gainward GeForce GTX 1660 Ti Pegasus 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-855,Gainward GeForce GTX 1660 Ti Pegasus OC 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-856,Gainward GeForce RTX 2060 Phoenix GS,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-857,Gainward GeForce RTX 2070 Phoenix,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-858,Gainward GeForce RTX 2070 Phoenix GS,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-859,Gainward GeForce RTX 2080 Phoenix GS,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-860,Gainward GeForce RTX 2080 Ti Phoenix,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-861,Gainward GeForce RTX 2080 Ti Phoenix GS,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-862,Galax RTX 2060 OC,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-863,Gigabyte Aorus GeForce GTX 1660 Ti 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-864,Gigabyte Aorus GeForce RTX 2060 Super,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-865,Gigabyte Aorus GeForce RTX 2060 Xtreme 6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-866,Gigabyte Aorus GeForce RTX 2070 Super,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-867,Gigabyte Aorus GeForce RTX 2070 Super Gaming OC,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-868,Gigabyte Aorus GeForce RTX 2080 Super,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-869,Gigabyte Aorus GeForce RTX 2080 Super Waterforce,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-870,Gigabyte Aorus GeForce RTX 2080 Super Waterforce WB,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-871,Gigabyte Aorus GeForce RTX 2080 Ti 1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-872,Gigabyte Aorus GeForce RTX 2080 Ti Xtreme 1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-873,Gigabyte Aorus GeForce RTX 2080 Ti Xtreme Waterforce 1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-874,Gigabyte Aorus GeForce RTX 2080 Ti Xtreme Waterforce WB 1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-137,Gigabyte Aorus GeForce RTX 3050 Elite,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-138,Gigabyte Aorus GeForce RTX 3060 Elite 12G LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-139,Gigabyte Aorus GeForce RTX 3060 Ti Elite 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-140,Gigabyte Aorus GeForce RTX 3060 Ti Master,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-141,Gigabyte Aorus GeForce RTX 3070 Master 8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-142,Gigabyte Aorus GeForce RTX 3080 Master 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-875,Gigabyte Aorus GeForce RTX 3080 Master 12G LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-143,Gigabyte Aorus GeForce RTX 3080 Ti Master 12G LHR,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-876,Gigabyte Aorus GeForce RTX 3080 Xtreme Waterforce 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-877,Gigabyte Aorus GeForce RTX 3080 Xtreme Waterforce 12G LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-878,Gigabyte Aorus GeForce RTX 3080 Xtreme Waterforce WB 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-879,Gigabyte Aorus GeForce RTX 3080 Xtreme Waterforce WB 12G LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-880,Gigabyte Aorus GeForce RTX 3090 Ti Xtreme Waterforce,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-2,Gigabyte Aorus RTX 3070 Master,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-883,Gigabyte Aorus Radeon RX 5700 XT,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-149,Gigabyte Aorus Radeon RX 6700 XT Elite,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-150,Gigabyte Aorus Radeon RX 6750 XT Elite,12 GB,RX 6750 XT,116.0,included,Index meets minimum
+gpu-151,Gigabyte Aorus Radeon RX 6800 Master,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-152,Gigabyte Aorus Radeon RX 6800 XT Master,16 GB,RX 6800 XT,152.0,included,Index meets minimum
+gpu-884,Gigabyte Aorus Radeon RX 6900 XT Xtreme Waterforce WB,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-977,Gigabyte GT 730,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-979,Gigabyte GTX 980 Ti Gaming G1,6 GB,,,below minimum,No matching index; excluded by policy
+gpu-886,Gigabyte GeForce GT 1030,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-887,Gigabyte GeForce GT 1030 Low Profile D4,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-888,Gigabyte GeForce GT 1030 OC 2G,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-889,Gigabyte GeForce GT 1030 Silent,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-890,Gigabyte GeForce GT 610 Silent,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-891,Gigabyte GeForce GTX 1050,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-892,Gigabyte GeForce GTX 1050 OC,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-893,Gigabyte GeForce GTX 1050 Ti,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-894,Gigabyte GeForce GTX 1050 Ti G1 Gaming,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-895,Gigabyte GeForce GTX 1050 Ti OC,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-896,Gigabyte GeForce GTX 1050 Ti WindForce 2X OC,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-897,Gigabyte GeForce GTX 1050 WindForce 2X,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-898,Gigabyte GeForce GTX 1060 Aorus 6G 9 Gbps,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-899,Gigabyte GeForce GTX 1060 Aorus Xtreme 6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-900,Gigabyte GeForce GTX 1060 G1 Gaming,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-901,Gigabyte GeForce GTX 1060 G1 Gaming,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-902,Gigabyte GeForce GTX 1060 Mini ITX OC 6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-903,Gigabyte GeForce GTX 1060 OC WindForce 2X,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-904,Gigabyte GeForce GTX 1060 OC WindForce 2X,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-905,Gigabyte GeForce GTX 1060 Xtreme Gaming,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-906,Gigabyte GeForce GTX 1070 Aorus Gaming Box,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-907,Gigabyte GeForce GTX 1070 Founders Edition,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-908,Gigabyte GeForce GTX 1070 G1 Gaming,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-909,Gigabyte GeForce GTX 1070 Mini ITX OC,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-910,Gigabyte GeForce GTX 1070 OC WindForce 2X,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-911,Gigabyte GeForce GTX 1070 Ti Aorus 8G,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-912,Gigabyte GeForce GTX 1070 Ti Gaming 8G,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-913,Gigabyte GeForce GTX 1070 Xtreme Gaming,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-914,Gigabyte GeForce GTX 1080 Aorus 8G,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-915,Gigabyte GeForce GTX 1080 Aorus Xtreme 8G,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-916,Gigabyte GeForce GTX 1080 Aorus Xtreme 8G 11 Gbps,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-917,Gigabyte GeForce GTX 1080 G1 Gaming,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-918,Gigabyte GeForce GTX 1080 Mini ITX 8G,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-919,Gigabyte GeForce GTX 1080 Ti Aorus 11G,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-920,Gigabyte GeForce GTX 1080 Ti Aorus Xtreme 11G,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-921,Gigabyte GeForce GTX 1080 Ti Founders Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-922,Gigabyte GeForce GTX 1080 Ti Gaming OC,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-923,Gigabyte GeForce GTX 1080 Ti Gaming OC Black,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-924,Gigabyte GeForce GTX 1080 Ti Turbo,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-925,Gigabyte GeForce GTX 1080 Ti Waterforce W Xtreme 11G,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-926,Gigabyte GeForce GTX 1080 WindForce OC 8G,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-927,Gigabyte GeForce GTX 1080 Xtreme Gaming Premium Pack,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-928,Gigabyte GeForce GTX 1080 Xtreme Gaming Water Cooling,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-929,Gigabyte GeForce GTX 1650 D6 OC,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-930,Gigabyte GeForce GTX 1650 D6 WindForce OC,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-931,Gigabyte GeForce GTX 1650 Gaming OC 4G (Rev. 2.0),4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-932,"Gigabyte GeForce GTX 1650 Mini ITX OC 4G, 4096 MB GDDR5",4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-933,"Gigabyte GeForce GTX 1650 OC 4G, 4096 MB GDDR5",4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-934,Gigabyte GeForce GTX 1650 Super OC,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-935,"Gigabyte GeForce GTX 1650 WindForce OC 4G, 4096 MB GDDR5",4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-936,Gigabyte GeForce GTX 1660 Gaming,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-937,Gigabyte GeForce GTX 1660 Gaming OC,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-938,Gigabyte GeForce GTX 1660 OC,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-939,Gigabyte GeForce GTX 1660 Super Gaming OC,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-940,Gigabyte GeForce GTX 1660 Super OC,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-941,Gigabyte GeForce GTX 1660 Ti Gaming OC 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-942,Gigabyte GeForce GTX 1660 Ti Mini ITX OC 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-943,Gigabyte GeForce GTX 1660 Ti OC 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-944,Gigabyte GeForce GTX 1660 Ti WindForce OC 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-945,Gigabyte GeForce GTX 690,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-946,Gigabyte GeForce RTX 2060 D6,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-947,Gigabyte GeForce RTX 2060 Gaming OC 6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-948,Gigabyte GeForce RTX 2060 Gaming OC Pro 6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-949,Gigabyte GeForce RTX 2060 Mini ITX OC 6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-950,Gigabyte GeForce RTX 2060 OC 6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-951,Gigabyte GeForce RTX 2060 Super Gaming OC,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-952,Gigabyte GeForce RTX 2060 Super Gaming OC 3X 8G White,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-953,Gigabyte GeForce RTX 2060 Super Gaming OC 3X White 8G (Rev. 2.0),8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-954,Gigabyte GeForce RTX 2060 Super WindForce OC,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-955,Gigabyte GeForce RTX 2060 WindForce OC 6G,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-956,Gigabyte GeForce RTX 2070 Super Gaming OC 3X,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-957,Gigabyte GeForce RTX 2070 Super Gaming OC 3X 8G White,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-958,Gigabyte GeForce RTX 2070 Super Windforce OC 3X,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-959,Gigabyte GeForce RTX 2070 Windforce 2X 8G 3.,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-960,Gigabyte GeForce RTX 2080 Gaming OC,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-961,Gigabyte GeForce RTX 2080 Super Gaming OC,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-962,Gigabyte GeForce RTX 2080 Super Gaming OC Waterforce WB,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-963,Gigabyte GeForce RTX 2080 Super Gaming OC White,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-964,Gigabyte GeForce RTX 2080 Super Turbo,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-965,Gigabyte GeForce RTX 2080 Ti Gaming OC,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-966,Gigabyte GeForce RTX 2080 Ti Turbo 11G (rev. 2.0),11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-967,Gigabyte GeForce RTX 2080 Ti Turbo OC 1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-968,Gigabyte GeForce RTX 2080 Ti Turbo OC 11G (Rev. 2.0),11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-969,Gigabyte GeForce RTX 2080 Ti WindForce 1,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-970,Gigabyte GeForce RTX 2080 Ti WindForce OC 11G,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-971,Gigabyte GeForce RTX 2080 WindForce OC 8G,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-153,Gigabyte GeForce RTX 3050 Eagle,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-154,Gigabyte GeForce RTX 3050 Eagle OC,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-155,Gigabyte GeForce RTX 3050 Gaming OC,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-156,Gigabyte GeForce RTX 3060 Eagle,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-157,Gigabyte GeForce RTX 3060 Eagle 12G LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-158,Gigabyte GeForce RTX 3060 Eagle OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-159,Gigabyte GeForce RTX 3060 Eagle OC 12G LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-160,Gigabyte GeForce RTX 3060 Elite,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-161,Gigabyte GeForce RTX 3060 Gaming OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-162,Gigabyte GeForce RTX 3060 Gaming OC 12G LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-163,Gigabyte GeForce RTX 3060 Ti Eagle,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-164,Gigabyte GeForce RTX 3060 Ti Eagle 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-165,Gigabyte GeForce RTX 3060 Ti Eagle OC,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-166,Gigabyte GeForce RTX 3060 Ti Eagle OC 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-167,Gigabyte GeForce RTX 3060 Ti Gaming OC,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-168,Gigabyte GeForce RTX 3060 Ti Gaming OC 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-169,Gigabyte GeForce RTX 3060 Ti Gaming OC Pro,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-170,Gigabyte GeForce RTX 3060 Ti Gaming OC Pro 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-171,Gigabyte GeForce RTX 3060 Ti Vision OC 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-172,Gigabyte GeForce RTX 3060 Vision OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-173,Gigabyte GeForce RTX 3060 Vision OC 12G LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-174,Gigabyte GeForce RTX 3070 Eagle 8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-175,Gigabyte GeForce RTX 3070 Eagle OC 8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-176,Gigabyte GeForce RTX 3070 Gaming OC 8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-177,Gigabyte GeForce RTX 3070 Ti Eagle OC,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-178,Gigabyte GeForce RTX 3070 Ti Gaming OC,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-179,Gigabyte GeForce RTX 3070 Ti Master,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-180,Gigabyte GeForce RTX 3070 Ti Vision OC,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-181,Gigabyte GeForce RTX 3070 Vision OC 8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-973,Gigabyte GeForce RTX 3080 Eagle,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-182,Gigabyte GeForce RTX 3080 Eagle 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-183,Gigabyte GeForce RTX 3080 Eagle OC,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-184,Gigabyte GeForce RTX 3080 Eagle OC 1,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-974,Gigabyte GeForce RTX 3080 Gaming OC,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-185,Gigabyte GeForce RTX 3080 Gaming OC 1,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-186,Gigabyte GeForce RTX 3080 Gaming OC 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-187,Gigabyte GeForce RTX 3080 Gaming OC Waterforce WB 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-188,Gigabyte GeForce RTX 3080 Ti Eagle OC 12G LHR,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-189,Gigabyte GeForce RTX 3080 Ti Gaming OC,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-190,Gigabyte GeForce RTX 3080 Ti Vision OC,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-191,Gigabyte GeForce RTX 3080 Vision OC 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-192,Gigabyte GeForce RTX 3090 Gaming OC,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-193,Gigabyte GeForce RTX 3090 Ti Gaming,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-194,Gigabyte GeForce RTX 3090 Ti Gaming OC,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-980,Gigabyte HD 7950 Windforce,3 GB,,,below minimum,No matching index; excluded by policy
+gpu-981,Gigabyte HD 7970 Windforce 3X OC,3 GB,,,below minimum,No matching index; excluded by policy
+gpu-233,Gigabyte RTX 3070 Eagle,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-234,Gigabyte RTX 3070 Eagle OC,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-235,Gigabyte RTX 3070 Gaming OC,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-236,Gigabyte RTX 3070 Vision OC,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-982,Gigabyte Radeon HD 7990,3 GB,,,below minimum,No matching index; excluded by policy
+gpu-983,Gigabyte Radeon RX 460 WindForce OC 2G,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-984,Gigabyte Radeon RX 460 WindForce OC 4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-985,Gigabyte Radeon RX 550 2G,2 GB,RX 550 2GB,11.0,below minimum,Index below minimum
+gpu-986,Gigabyte Radeon RX 550 Gaming OC 2G,2 GB,RX 550 2GB,11.0,below minimum,Index below minimum
+gpu-987,Gigabyte Radeon RX 5500 XT Gaming OC,8 GB,RX 5500 XT 8GB,49.0,included,Index meets minimum
+gpu-988,Gigabyte Radeon RX 5500 XT Gaming OC,4 GB,RX 5500 XT 4GB,42.0,below minimum,Index below minimum
+gpu-989,Gigabyte Radeon RX 5500 XT OC,8 GB,RX 5500 XT 8GB,49.0,included,Index meets minimum
+gpu-990,Gigabyte Radeon RX 5500 XT OC,4 GB,RX 5500 XT 4GB,42.0,below minimum,Index below minimum
+gpu-991,Gigabyte Radeon RX 560 Gaming OC 2G,2 GB,RX 560 2GB,14.0,below minimum,Index below minimum
+gpu-992,Gigabyte Radeon RX 560 Gaming OC 4G,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-993,Gigabyte Radeon RX 560 OC 4G,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-994,Gigabyte Radeon RX 5600 XT Gaming OC,6 GB,RX 5600 XT,71.0,included,Index meets minimum
+gpu-995,Gigabyte Radeon RX 5600 XT Windforce OC,6 GB,RX 5600 XT,71.0,included,Index meets minimum
+gpu-996,Gigabyte Radeon RX 570 Aorus 4G,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-997,Gigabyte Radeon RX 570 Gaming 4G,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-998,Gigabyte Radeon RX 5700,8 GB,RX 5700,80.0,included,Index meets minimum
+gpu-999,Gigabyte Radeon RX 5700 Gaming OC,8 GB,RX 5700,80.0,included,Index meets minimum
+gpu-1000,Gigabyte Radeon RX 5700 XT,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1001,Gigabyte Radeon RX 5700 XT Gaming OC,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1002,Gigabyte Radeon RX 5700 XT Gaming OC Rev 2.0,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1003,Gigabyte Radeon RX 580 Aorus 4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1004,Gigabyte Radeon RX 580 Aorus 8G,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1005,Gigabyte Radeon RX 580 Aorus XTR 8G,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1006,Gigabyte Radeon RX 580 Gaming 4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1007,Gigabyte Radeon RX 580 Gaming 8G,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1008,Gigabyte Radeon RX 590 Gaming 8G (Rev. 2.0),8 GB,RX 590,49.0,included,Index meets minimum
+gpu-1009,Gigabyte Radeon RX 6400 D6 Low Profile,4 GB,RX 6400,31.0,below minimum,Index below minimum
+gpu-1010,Gigabyte Radeon RX 6400 Eagle,4 GB,RX 6400,31.0,below minimum,Index below minimum
+gpu-211,Gigabyte Radeon RX 6500 XT Eagle,4 GB,RX 6500 XT 4GB,37.0,below minimum,Index below minimum
+gpu-212,Gigabyte Radeon RX 6500 XT Gaming OC,4 GB,RX 6500 XT 4GB,37.0,below minimum,Index below minimum
+gpu-213,Gigabyte Radeon RX 6600 Eagle,8 GB,RX 6600,76.0,included,Index meets minimum
+gpu-214,Gigabyte Radeon RX 6600 XT Eagle,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-215,Gigabyte Radeon RX 6600 XT Gaming OC,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-216,Gigabyte Radeon RX 6600 XT Gaming Pro OC,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-217,Gigabyte Radeon RX 6650 XT Eagle,8 GB,RX 6650 XT,94.0,included,Index meets minimum
+gpu-218,Gigabyte Radeon RX 6650 XT Gaming OC,8 GB,RX 6650 XT,94.0,included,Index meets minimum
+gpu-219,Gigabyte Radeon RX 6700 XT,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-220,Gigabyte Radeon RX 6700 XT Eagle,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-221,Gigabyte Radeon RX 6700 XT Eagle OC,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-222,Gigabyte Radeon RX 6700 XT Gaming OC,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-223,Gigabyte Radeon RX 6750 XT Gaming OC,12 GB,RX 6750 XT,116.0,included,Index meets minimum
+gpu-224,Gigabyte Radeon RX 6800 Gaming OC,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-225,Gigabyte Radeon RX 6800 XT Gaming OC,16 GB,RX 6800 XT,152.0,included,Index meets minimum
+gpu-226,Gigabyte Radeon RX 6900 XT,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-227,Gigabyte Radeon RX 6900 XT Gaming OC,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-228,Gigabyte Radeon RX 6900 XT Master,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-229,Gigabyte Radeon RX 6950 XT GAMING OC,16 GB,RX 6950 XT,167.0,included,Index meets minimum
+gpu-1013,Gigabyte Radeon RX Vega 56 8G,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1014,Gigabyte Radeon RX Vega 56 Gaming OC,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1015,Gigabyte Radeon RX Vega 64 8G,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1016,Gigabyte Radeon RX Vega 64 Gaming OC,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1017,Gigabyte Radeon RX Vega 64 Silver 8G,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1018,Gigabyte Radeon RX Vega 64 Watercooling 8G,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1019,Gigabyte Radeon VII,16 GB,,,below minimum,No matching index; excluded by policy
+gpu-1021,HIS Radeon R7 240 iCooler,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1020,INNO3D GTX 780 iChill HerculeZ X3,3 GB,,,below minimum,No matching index; excluded by policy
+gpu-1022,INNO3D GeForce GT 1030 0dB,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1023,INNO3D GeForce GTX 1050 Compact Single Slot,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-1024,INNO3D GeForce GTX 1050 Compact X1,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-1025,INNO3D GeForce GTX 1050 Ti Compact Single Slot,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1026,INNO3D GeForce GTX 1050 Ti Compact X1,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1027,INNO3D GeForce GTX 1050 Ti Twin X2,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1028,INNO3D GeForce GTX 1060 Gaming OC X2,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1034,INNO3D GeForce GTX 1060 Twin X2,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1035,INNO3D GeForce GTX 1060 Twin X2,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-1029,INNO3D GeForce GTX 1060 iChill Black Edition,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1030,INNO3D GeForce GTX 1060 iChill X3,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-1031,INNO3D GeForce GTX 1060 iChill X3,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1032,INNO3D GeForce GTX 1060 iChill X3 OC 9 Gbps,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1033,INNO3D GeForce GTX 1060 iChill X3 V2,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1036,INNO3D GeForce GTX 1070 Gaming OC,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1041,INNO3D GeForce GTX 1070 Ti Jet-Fan,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1042,INNO3D GeForce GTX 1070 Ti Twin X2,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1039,INNO3D GeForce GTX 1070 Ti iChill X3,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1040,INNO3D GeForce GTX 1070 Ti iChill X4,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1043,INNO3D GeForce GTX 1070 Twin X2,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1037,INNO3D GeForce GTX 1070 iChill X3,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1038,INNO3D GeForce GTX 1070 iChill X4,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1044,INNO3D GeForce GTX 1080 Founders Edition,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1045,INNO3D GeForce GTX 1080 Gaming OC,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1051,INNO3D GeForce GTX 1080 Ti Founders Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1052,INNO3D GeForce GTX 1080 Ti Gaming OC,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1058,INNO3D GeForce GTX 1080 Ti Twin X2,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1053,INNO3D GeForce GTX 1080 Ti iChill Black Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1054,INNO3D GeForce GTX 1080 Ti iChill X3,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1055,INNO3D GeForce GTX 1080 Ti iChill X3 Ultra,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1056,INNO3D GeForce GTX 1080 Ti iChill X4,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1057,INNO3D GeForce GTX 1080 Ti iChill X4 Ultra,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1046,INNO3D GeForce GTX 1080 iChill Black Edition,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1047,INNO3D GeForce GTX 1080 iChill X3,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1048,INNO3D GeForce GTX 1080 iChill X3 11 Gbps,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1049,INNO3D GeForce GTX 1080 iChill X4,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1050,INNO3D GeForce GTX 1080 iChill X4 11 Gbps,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1059,INNO3D GeForce GTX 1650 Compact,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-1060,INNO3D GeForce GTX 1650 Super Compact X,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-1061,INNO3D GeForce GTX 1650 Super Twin X2 OC,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-1062,INNO3D GeForce GTX 1650 Twin X2 OC,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-1063,INNO3D GeForce GTX 1660 Super Compact,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-1064,INNO3D GeForce GTX 1660 Super Twin X2,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-1065,INNO3D GeForce GTX 1660 Ti Twin X2,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-1066,INNO3D GeForce GTX 1660 Twin X2 LHR,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-1067,INNO3D GeForce RTX 2060 Super Compact X,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-1069,INNO3D GeForce RTX 2060 Super Twin X2 OC,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-1068,INNO3D GeForce RTX 2060 Super iChill X3 Ultra,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-1070,INNO3D GeForce RTX 2060 Twin X2,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-1074,INNO3D GeForce RTX 2070 Super Jet,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1075,INNO3D GeForce RTX 2070 Super Twin X2 OC,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1071,INNO3D GeForce RTX 2070 Super iChill Black,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1072,INNO3D GeForce RTX 2070 Super iChill Frostbite,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1073,INNO3D GeForce RTX 2070 Super iChill X3 Ultra,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1076,INNO3D GeForce RTX 2070 Twin X2,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-1077,INNO3D GeForce RTX 2070 X2 OC,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-1078,INNO3D GeForce RTX 2080 Super iChill Black Edition,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-1079,INNO3D GeForce RTX 2080 Super iChill Frostbite,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-1080,INNO3D GeForce RTX 2080 Super iChill X3 Ultra,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-1081,INNO3D GeForce RTX 2080 Ti Gaming OC X,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1084,INNO3D GeForce RTX 2080 Ti Jet,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1085,INNO3D GeForce RTX 2080 Ti Twin X,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1086,INNO3D GeForce RTX 2080 Ti X2 OC,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1082,INNO3D GeForce RTX 2080 Ti iChill Black Edition,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1083,INNO3D GeForce RTX 2080 Ti iChill Frostbite,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1087,INNO3D GeForce RTX 2080 X2 OC,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-237,INNO3D GeForce RTX 3050 Gaming OC X2,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-238,INNO3D GeForce RTX 3050 Twin X2,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-239,INNO3D GeForce RTX 3050 Twin X2 OC,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-243,INNO3D GeForce RTX 3060 Ti Twin X2 LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-244,INNO3D GeForce RTX 3060 Ti Twin X2 OC LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-242,INNO3D GeForce RTX 3060 Ti iChill X3 Red LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-245,INNO3D GeForce RTX 3060 Twin X2 OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-246,INNO3D GeForce RTX 3060 Twin X2 OC LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-240,INNO3D GeForce RTX 3060 iChill X3,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-241,INNO3D GeForce RTX 3060 iChill X3 Red LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-249,INNO3D GeForce RTX 3070 Ti iChill X3,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-250,INNO3D GeForce RTX 3070 Ti iChill X3 OC,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-251,INNO3D GeForce RTX 3070 Ti iChill X4,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-252,INNO3D GeForce RTX 3070 Twin X2 OC LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-247,INNO3D GeForce RTX 3070 iChill X3 LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-248,INNO3D GeForce RTX 3070 iChill X4 LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-258,INNO3D GeForce RTX 3080 Ti X3 LHR,10 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-259,INNO3D GeForce RTX 3080 Ti X3 OC LHR,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-256,INNO3D GeForce RTX 3080 Ti iChill Black LHR,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-257,INNO3D GeForce RTX 3080 Ti iChill X3 LHR,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-260,INNO3D GeForce RTX 3080 Twin X2 OC LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-261,INNO3D GeForce RTX 3080 X3 LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-262,INNO3D GeForce RTX 3080 X3 OC LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-1088,INNO3D GeForce RTX 3080 iChill Black LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-253,INNO3D GeForce RTX 3080 iChill Frostbite LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-254,INNO3D GeForce RTX 3080 iChill X3 LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-255,INNO3D GeForce RTX 3080 iChill X4 LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-1089,INNO3D GeForce RTX 3080 iChill X4 LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-263,INNO3D GeForce RTX 3090 Gaming X3,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-267,INNO3D GeForce RTX 3090 Ti X3 OC,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-268,INNO3D GeForce RTX 3090 X3,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-264,INNO3D GeForce RTX 3090 iChill Frostbite,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-265,INNO3D GeForce RTX 3090 iChill X3,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-266,INNO3D GeForce RTX 3090 iChill X4,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-1090,INNO3D GeForce RTX 4060 Ti 16GB Twin X2 OC,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-1091,INNO3D GeForce RTX 4060 Ti 16GB Twin X2 OC White,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-271,INNO3D GeForce RTX 4060 Ti Twin X2,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-272,INNO3D GeForce RTX 4060 Ti Twin X2 OC,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-273,INNO3D GeForce RTX 4060 Ti Twin X2 White OC,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-274,INNO3D GeForce RTX 4060 Ti X3 OC,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-269,INNO3D GeForce RTX 4060 Ti iChill X3,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-270,INNO3D GeForce RTX 4060 Ti iChill X3 White,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-277,INNO3D GeForce RTX 4070 Ti X3,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-278,INNO3D GeForce RTX 4070 Ti X3 OC,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-1092,INNO3D GeForce RTX 4070 Ti X3 OC White,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-276,INNO3D GeForce RTX 4070 Ti iChill X3,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-279,INNO3D GeForce RTX 4070 Twin X2,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-280,INNO3D GeForce RTX 4070 Twin X2 OC,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-281,INNO3D GeForce RTX 4070 Twin X2 OC White,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-282,INNO3D GeForce RTX 4070 X3 OC,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-275,INNO3D GeForce RTX 4070 iChill X3,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-286,INNO3D GeForce RTX 4080 X3,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-283,INNO3D GeForce RTX 4080 iChill Black,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-284,INNO3D GeForce RTX 4080 iChill Frostbite,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-285,INNO3D GeForce RTX 4080 iChill X3,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-289,INNO3D GeForce RTX 4090 X3 OC White,24 GB,RTX 4090,267.0,included,Index meets minimum
+gpu-287,INNO3D GeForce RTX 4090 iChill Frostbite Pro,24 GB,RTX 4090,267.0,included,Index meets minimum
+gpu-288,INNO3D GeForce RTX 4090 iChill Frostbite Ultra,24 GB,RTX 4090,267.0,included,Index meets minimum
+gpu-290,INNO3D RTX 3070 iChill X3,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-291,INNO3D RTX 3070 iChill X4,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-292,Intel Arc A750 Limited Edition,8 GB,Arc A750,84.0,included,Index meets minimum
+gpu-293,Intel Arc A770 Limited Edition,16 GB,Arc A770 16GB,92.0,included,Index meets minimum
+gpu-1093,KFA2 GeForce GTX 1050 Ti OC,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1094,KFA2 GeForce GTX 1060 EXOC,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1095,KFA2 GeForce GTX 1060 OC,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1096,KFA2 GeForce GTX 1060 OC,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-1097,KFA2 GeForce GTX 1070 EXOC Sniper Black,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1098,KFA2 GeForce GTX 1070 Hall of Fame Edition,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1099,KFA2 GeForce GTX 1070 Katana Single Slot,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1100,KFA2 GeForce GTX 1070 OC Mini,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1101,KFA2 GeForce GTX 1080 EXOC,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1102,KFA2 GeForce GTX 1080 Hall of Fame Edition,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1103,KFA2 GeForce GTX 1080 Ti,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1104,KFA2 GeForce GTX 1080 Ti EXOC,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1105,KFA2 GeForce GTX 1080 Ti Hall Of Fame,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1187,MSI GT 710 Low Profile,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1188,MSI GTX 950 OC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1106,MSI GeForce GT 1030 2GH LP OC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1107,MSI GeForce GT 1030 2GHD4 LP OC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1108,MSI GeForce GT 1030 Aero ITX 2GD4 OC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1109,MSI GeForce GT 710 LP Passiv,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1110,MSI GeForce GTX 1050 2G OC,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-1111,MSI GeForce GTX 1050 2GT LP,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-1112,MSI GeForce GTX 1050 2GT OC,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-1113,MSI GeForce GTX 1050 Gaming X 2G,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-1114,MSI GeForce GTX 1050 Ti 4G OC,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1115,MSI GeForce GTX 1050 Ti 4GT LP,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1116,MSI GeForce GTX 1050 Ti 4GT OC,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1117,MSI GeForce GTX 1050 Ti Gaming 4G,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1118,MSI GeForce GTX 1050 Ti Gaming X 4G,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1119,MSI GeForce GTX 1060 6GT OCV1,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1120,MSI GeForce GTX 1060 Aero ITX 3G OC,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-1121,MSI GeForce GTX 1060 Aero ITX 6G OC,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1122,MSI GeForce GTX 1060 Armor 3G OCV1,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-1123,MSI GeForce GTX 1060 Armor 6G OCV1,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1124,MSI GeForce GTX 1060 Gaming 6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1125,MSI GeForce GTX 1060 Gaming X 3G,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-1126,MSI GeForce GTX 1060 Gaming X 6G,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1127,MSI GeForce GTX 1060 Gaming X+ 6G 9 Gbps,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1128,MSI GeForce GTX 1070 Aero ITX 8G OC,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1129,MSI GeForce GTX 1070 Armor 8G OC,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1130,MSI GeForce GTX 1070 Gaming 8G,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1131,MSI GeForce GTX 1070 Gaming X 8G,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1132,MSI GeForce GTX 1070 Gaming Z 8G,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1133,MSI GeForce GTX 1070 Quick Silver 8G OC,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1134,MSI GeForce GTX 1070 Sea Hawk X,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1135,MSI GeForce GTX 1070 Ti Aero 8G,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1136,MSI GeForce GTX 1070 Ti Armor 8G,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1137,MSI GeForce GTX 1070 Ti Gaming 8G,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1138,MSI GeForce GTX 1080 Aero 8G OC,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1139,MSI GeForce GTX 1080 Armor 8G OC,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1140,MSI GeForce GTX 1080 Founders Edition,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1141,MSI GeForce GTX 1080 Gaming X 8G,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1142,MSI GeForce GTX 1080 Gaming X+ 8G 11 Gbps,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1143,MSI GeForce GTX 1080 Gaming Z 8G,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1144,MSI GeForce GTX 1080 Sea Hawk X,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1145,MSI GeForce GTX 1080 Ti Aero 11G OC,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1146,MSI GeForce GTX 1080 Ti Armor 11G OC,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1147,MSI GeForce GTX 1080 Ti Founders Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1148,MSI GeForce GTX 1080 Ti Gaming X 11G,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1149,MSI GeForce GTX 1080 Ti Gaming X Trio,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1150,MSI GeForce GTX 1080 Ti Sea Hawk EK X,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1151,MSI GeForce GTX 1080 Ti Sea Hawk X,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1152,MSI GeForce GTX 1650 Aero ITX 4G OC,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-1153,MSI GeForce GTX 1650 Aero ITX OCV1,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-1154,MSI GeForce GTX 1650 Gaming X,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-1155,"MSI GeForce GTX 1650 Gaming X 4G, 4096 MB GDDR5",4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-1156,MSI GeForce GTX 1650 Super Gaming X,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-1157,MSI GeForce GTX 1650 Ventus XS 4G OC,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-1158,MSI GeForce GTX 1650 Ventus XS OCV1,4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-1159,MSI GeForce GTX 1660 Gaming X,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-1160,MSI GeForce GTX 1660 Super Aero ITX OC,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-1161,MSI GeForce GTX 1660 Super Gaming X,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-1162,MSI GeForce GTX 1660 Super Ventus XS OC,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-1163,MSI GeForce GTX 1660 Ti Armor 6G OC,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-1164,MSI GeForce GTX 1660 Ti Gaming X 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-1165,MSI GeForce GTX 1660 Ti Ventus XS 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-1166,MSI GeForce GTX 750 Ti 2GD5TLP,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1168,MSI GeForce RTX 2060 Ventus GP 6G OC,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-1169,MSI GeForce RTX 2070 Aero 8G,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-1170,MSI GeForce RTX 2070 Armor 8G,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-1171,MSI GeForce RTX 2070 Armor 8G OC,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-1172,MSI GeForce RTX 2070 Gaming Z 8G,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-1174,MSI GeForce RTX 2080 Duke 8G OC,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-1175,MSI GeForce RTX 2080 Gaming X Trio,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-1177,MSI GeForce RTX 2080 Ti Duke 11G OC,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1178,MSI GeForce RTX 2080 Ti Gaming X Trio,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1179,MSI GeForce RTX 2080 Ti Gaming Z Trio,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-294,MSI GeForce RTX 3050 Aero ITX,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-295,MSI GeForce RTX 3050 Aero ITX 8G OC,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-296,MSI GeForce RTX 3050 Gaming X,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-297,MSI GeForce RTX 3050 Ventus 2X,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-298,MSI GeForce RTX 3050 Ventus 2X 8G OC,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-1180,MSI GeForce RTX 3060 Aero ITX 12G OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-299,MSI GeForce RTX 3060 Gaming X,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-300,MSI GeForce RTX 3060 Gaming X Trio,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-301,MSI GeForce RTX 3060 Gaming Z Trio 12G LHR,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-302,MSI GeForce RTX 3060 Ti Gaming X 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-303,MSI GeForce RTX 3060 Ti Gaming X Trio,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-304,MSI GeForce RTX 3060 Ti Gaming Z Trio 8G LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-305,MSI GeForce RTX 3060 Ti Ventus 2X 8G OCV1 LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-306,MSI GeForce RTX 3060 Ti Ventus 2X OC,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-307,MSI GeForce RTX 3060 Ti Ventus 3X 8G OC LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-308,MSI GeForce RTX 3060 Ti Ventus 3X OC,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-309,MSI GeForce RTX 3060 Ventus 2X,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-310,MSI GeForce RTX 3060 Ventus 3X OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-311,MSI GeForce RTX 3070 Gaming Trio Plus 8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-312,MSI GeForce RTX 3070 Gaming Z Trio 8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-313,MSI GeForce RTX 3070 Suprim X 8G LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-314,MSI GeForce RTX 3070 Ti Gaming X Trio,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-315,MSI GeForce RTX 3070 Ti Suprim X,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-316,MSI GeForce RTX 3070 Ti Ventus 3X 8G LHR,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-317,MSI GeForce RTX 3070 Ti Ventus 3X 8G OC LHR,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-318,MSI GeForce RTX 3070 Ventus 2X 8G OC LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-319,MSI GeForce RTX 3070 Ventus 3X 8G OC LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-320,MSI GeForce RTX 3070 Ventus 3X Plus 8G OC LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-321,MSI GeForce RTX 3080 Gaming X Trio 1,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-322,MSI GeForce RTX 3080 Gaming Z Trio 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-1181,MSI GeForce RTX 3080 Gaming Z Trio 12GB LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-323,MSI GeForce RTX 3080 Suprim X 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-1182,MSI GeForce RTX 3080 Suprim X 12G LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-324,MSI GeForce RTX 3080 Ti Gaming X Trio,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-325,MSI GeForce RTX 3080 Ti Suprim X,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-326,MSI GeForce RTX 3080 Ti Ventus 3X 12G LHR,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-327,MSI GeForce RTX 3080 Ti Ventus 3X 12G OC,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-328,MSI GeForce RTX 3080 Ventus 3X 10G OC,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-329,MSI GeForce RTX 3080 Ventus 3X PLUS 10G LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-330,MSI GeForce RTX 3080 Ventus 3X Plus 10G OC LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-1183,MSI GeForce RTX 3080 Ventus 3X Plus 12G OC LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-331,MSI GeForce RTX 3090 Gaming X Trio 2,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-332,MSI GeForce RTX 3090 Suprim,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-333,MSI GeForce RTX 3090 Suprim X,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-334,MSI GeForce RTX 3090 Ti Black Trio,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-335,MSI GeForce RTX 3090 Ti Gaming X Trio,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-336,MSI GeForce RTX 3090 Ti Suprim X,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-337,MSI GeForce RTX 3090 Ventus 3X 24G OC,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-338,MSI GeForce RTX 4060 Gaming X,8 GB,RTX 4060,100.0,included,Index meets minimum
+gpu-339,MSI GeForce RTX 4060 Ti Gaming X,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-1184,MSI GeForce RTX 4060 Ti Gaming X,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-1185,MSI GeForce RTX 4060 Ti Gaming X Slim,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-340,MSI GeForce RTX 4060 Ti Gaming X Trio,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-341,MSI GeForce RTX 4060 Ti Ventus 2X Black 8G OC,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-1186,MSI GeForce RTX 4060 Ti Ventus 3X 16G OC,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-342,MSI GeForce RTX 4060 Ventus 2X Black 8G OC,8 GB,RTX 4060,100.0,included,Index meets minimum
+gpu-343,MSI GeForce RTX 4070 Gaming X Trio,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-344,MSI GeForce RTX 4070 Ti Gaming X Trio,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-345,MSI GeForce RTX 4070 Ti Suprim X,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-346,MSI GeForce RTX 4070 Ventus 3X 12G OC,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-347,MSI GeForce RTX 4080 Gaming X Trio,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-348,MSI GeForce RTX 4080 Suprim X,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-349,MSI GeForce RTX 4080 Ventus 3X OC,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-350,MSI GeForce RTX 4090 Ventus 3X 24G OC,24 GB,RTX 4090,267.0,included,Index meets minimum
+gpu-1167,MSI Geforce RTX 2060 Super Gaming X,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-1173,MSI Geforce RTX 2070 Super Gaming X Trio,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1176,MSI Geforce RTX 2080 Super Gaming X Trio,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-1189,MSI R9 280X Gaming,3 GB,,,below minimum,No matching index; excluded by policy
+gpu-1190,MSI R9 380 Gaming,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1191,MSI Radeon RX 460 2G OC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1192,MSI Radeon RX 460 4G OC,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1193,MSI Radeon RX 550 Aero ITX 2G OC,2 GB,RX 550 2GB,11.0,below minimum,Index below minimum
+gpu-1194,MSI Radeon RX 5500 XT Gaming X,8 GB,RX 5500 XT 8GB,49.0,included,Index meets minimum
+gpu-1195,MSI Radeon RX 560 Aero ITX 4G OC,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-1196,MSI Radeon RX 5600 XT Gaming X,6 GB,RX 5600 XT,71.0,included,Index meets minimum
+gpu-1197,MSI Radeon RX 5600 XT Mech OC,6 GB,RX 5600 XT,71.0,included,Index meets minimum
+gpu-1198,MSI Radeon RX 570 Armor 4G OC,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-1199,MSI Radeon RX 570 Gaming X 4G,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-1200,MSI Radeon RX 5700,8 GB,RX 5700,80.0,included,Index meets minimum
+gpu-1201,MSI Radeon RX 5700 XT,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1202,MSI Radeon RX 5700 XT Gaming X,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1203,MSI Radeon RX 580 Armor 4G OC,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1204,MSI Radeon RX 580 Armor 8G OC,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1205,MSI Radeon RX 580 Gaming X 4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1206,MSI Radeon RX 580 Gaming X 8G,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1207,MSI Radeon RX 580 Gaming X+ 8G,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1208,MSI Radeon RX 6400 Aero ITX,4 GB,RX 6400,31.0,below minimum,Index below minimum
+gpu-351,MSI Radeon RX 6500 XT Mech 2X OC,4 GB,RX 6500 XT 4GB,37.0,below minimum,Index below minimum
+gpu-352,MSI Radeon RX 6600 Mech 2X,8 GB,RX 6600,76.0,included,Index meets minimum
+gpu-353,MSI Radeon RX 6600 XT Gaming X,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-354,MSI Radeon RX 6600 XT Mech 2X,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-355,MSI Radeon RX 6650 XT Gaming X,8 GB,RX 6650 XT,94.0,included,Index meets minimum
+gpu-356,MSI Radeon RX 6650 XT Mech 2X 8G OC,8 GB,RX 6650 XT,94.0,included,Index meets minimum
+gpu-357,MSI Radeon RX 6700 XT Gaming X,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-358,MSI Radeon RX 6700 XT Mech 2X,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-359,MSI Radeon RX 6700 XT Mech 2X OC,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-360,MSI Radeon RX 6750 XT Gaming X Trio,12 GB,RX 6750 XT,116.0,included,Index meets minimum
+gpu-361,MSI Radeon RX 6750 XT Mech 2X 12G OC,12 GB,RX 6750 XT,116.0,included,Index meets minimum
+gpu-362,MSI Radeon RX 6800,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-363,MSI Radeon RX 6800 Gaming X Trio,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-364,MSI Radeon RX 6800 XT,16 GB,RX 6800 XT,152.0,included,Index meets minimum
+gpu-365,MSI Radeon RX 6800 XT Gaming Trio,16 GB,RX 6800 XT,152.0,included,Index meets minimum
+gpu-366,MSI Radeon RX 6800 XT Gaming Z Trio,16 GB,RX 6800 XT,152.0,included,Index meets minimum
+gpu-367,MSI Radeon RX 6900 XT Gaming X Trio,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-368,MSI Radeon RX 6900 XT Gaming Z Trio,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-369,MSI Radeon RX 6950 XT Gaming X Trio,16 GB,RX 6950 XT,167.0,included,Index meets minimum
+gpu-370,MSI Radeon RX 7600 Mech 2X Classic 8G OC,8 GB,RX 7600,95.0,included,Index meets minimum
+gpu-1209,MSI Radeon RX Vega 64 8G,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1210,MSI Radeon RX Vega 64 Wave 8G,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1211,MSI Radeon VII 16G,16 GB,,,below minimum,No matching index; excluded by policy
+gpu-1243,PNY GeForce GT 1030,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1244,PNY GeForce GTX 1050 Ti XLR8 Gaming OC,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1245,PNY GeForce GTX 1050 Ti XLR8 OC Gaming,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1246,PNY GeForce GTX 1060 XLR8 Gaming OC,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1247,PNY GeForce GTX 1070 XLR8 OC Gaming,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1248,PNY GeForce GTX 1070 XLR8 OC Gaming Dual Fan,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1249,PNY GeForce GTX 1080 Ti Custom Design,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1250,PNY GeForce GTX 1080 Ti Founders Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1251,PNY GeForce GTX 1080 Ti XLR8 OC Gaming,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1252,PNY GeForce GTX 1080 XLR8 OC Gaming,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1253,PNY GeForce GTX 1660 Ti XLR8 Gaming OC,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-1254,PNY GeForce RTX 2060 SUPER XRL8 OC Twin Fan,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-1255,PNY GeForce RTX 2070 XLR8 Gaming OC,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-1256,PNY GeForce RTX 2080 Ti Blower,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1257,PNY GeForce RTX 2080 Ti XLR8 Gaming OC,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1258,PNY GeForce RTX 2080 XLR8 Gaming OC Triple Fan,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-1259,PNY GeForce RTX 2080 XLR8 Gaming OC Twin Fan,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-372,PNY GeForce RTX 3060 XLR8 Gaming Revel EPIC-X RGB,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-373,PNY GeForce RTX 3060 XLR8 Gaming Revel EPIC-X RGB Single Fan,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-374,PNY GeForce RTX 3080 XLR8 Gaming EPIC-X RGB,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-375,PNY GeForce RTX 3090 XLR8 Gaming EPIC-X RGB,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-376,PNY GeForce RTX 4080 XLR8 Gaming VERTO Edition,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-377,PNY GeForce RTX 4080 XLR8 Gaming VERTO OC Edition,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-378,PNY GeForce RTX 4080 XLR8 Gaming VERTO Triple Fan Edition,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-379,PNY RTX 3070 Dual,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-380,PNY RTX 3070 XL8R Gaming Revel Epic-X RGB,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-1212,Palit GeForce GTX 1050 StormX,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-1213,Palit GeForce GTX 1050 Ti KalmX,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1214,Palit GeForce GTX 1050 Ti StormX,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1215,Palit GeForce GTX 1060 Dual,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1216,Palit GeForce GTX 1060 Dual,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-1217,Palit GeForce GTX 1060 JetStream,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1218,Palit GeForce GTX 1060 StormX,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1219,Palit GeForce GTX 1060 Super JetStream,6 GB,,,below minimum,No matching index; excluded by policy
+gpu-1220,Palit GeForce GTX 1060 Super JetStream,3 GB,,,below minimum,No matching index; excluded by policy
+gpu-1221,Palit GeForce GTX 1070 Dual,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1222,Palit GeForce GTX 1070 GameRock,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1223,Palit GeForce GTX 1070 GameRock Premium Edition,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1224,Palit GeForce GTX 1070 JetStream,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1225,Palit GeForce GTX 1070 Super JetStream,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1226,Palit GeForce GTX 1080 GameRock,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1227,Palit GeForce GTX 1080 GameRock Premium Edition,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1228,Palit GeForce GTX 1080 JetStream,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1229,Palit GeForce GTX 1080 Super JetStream,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1230,Palit GeForce GTX 1080 Ti Founders Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1231,Palit GeForce GTX 1080 Ti GameRock,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1232,Palit GeForce GTX 1080 Ti GameRock Premium Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1233,Palit GeForce GTX 1080 Ti JetStream,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1234,Palit GeForce GTX 1080 Ti Super JetStream,11 GB,,,below minimum,No matching index; excluded by policy
+gpu-1235,Palit GeForce GTX 1660 Ti StormX 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-1236,Palit GeForce GTX 1660 Ti StormX OC 6G,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-1237,Palit GeForce GTX 750 Ti KalmX,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1238,Palit GeForce RTX 2070 Gaming Pro OC,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-1239,Palit GeForce RTX 2080 Gaming Pro,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-1240,Palit GeForce RTX 2080 Gaming Pro OC,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-1241,Palit GeForce RTX 2080 Ti Gaming Pro,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1242,Palit GeForce RTX 2080 Ti Gaming Pro OC,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-371,Palit GeForce RTX 3090 GamingPro OC,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-1260,PowerColor R9 Fury X,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1261,PowerColor Radeon RX 460 Red Dragon,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1262,PowerColor Radeon RX 460 Red Dragon,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1263,PowerColor Radeon RX 570 Red Devil,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-1264,PowerColor Radeon RX 570 Red Dragon,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-1265,PowerColor Radeon RX 5700 XT,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1266,PowerColor Radeon RX 580 Red Devil,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1267,PowerColor Radeon RX 580 Red Devil Golden Sample,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1268,PowerColor Radeon RX 580 Red Dragon,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1269,PowerColor Radeon RX 580 Red Dragon V2,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1270,PowerColor Radeon RX Vega 64,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1271,PowerColor Radeon RX Vega 64 Limited Edition,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1272,PowerColor Radeon RX Vega 64 Liquid,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1273,PowerColor Radeon RX Vega 64 Red Devil,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1274,PowerColor Radeon VII,16 GB,,,below minimum,No matching index; excluded by policy
+gpu-381,Sapphire GearBox 500 Grafikkartengehäuse - Thunderbolt 3 inkl. Pulse RX 6600 XT,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-1275,Sapphire HD 5850 Toxic,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-1276,Sapphire HD 6870 Toxic,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-1277,Sapphire HD 7770 GHz Edition,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-1278,Sapphire HD 7870 GHDual-X OC,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1279,Sapphire Nitro+ Radeon RX 5500 XT 8GB Special Edition,8 GB,RX 5500 XT 8GB,49.0,included,Index meets minimum
+gpu-1280,Sapphire Nitro+ Radeon RX 570 4G,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-1281,Sapphire Nitro+ Radeon RX 570 8G,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1282,Sapphire Nitro+ Radeon RX 5700 XT,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1283,Sapphire Nitro+ Radeon RX 5700 XT 8G Special Edition,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1284,Sapphire Nitro+ Radeon RX 5700 XT BE,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1285,Sapphire Nitro+ Radeon RX 580 4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1286,Sapphire Nitro+ Radeon RX 580 8G,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1287,Sapphire Nitro+ Radeon RX 580 8G Limited Edition,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1288,Sapphire Nitro+ Radeon RX 580 8G Special Edition,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1289,Sapphire Nitro+ Radeon RX 590 8G 50th Anniversary,8 GB,RX 590,49.0,included,Index meets minimum
+gpu-1290,Sapphire Nitro+ Radeon RX 590 8G G,8 GB,RX 590,49.0,included,Index meets minimum
+gpu-1291,Sapphire Nitro+ Radeon RX 590 8G OC,8 GB,RX 590,49.0,included,Index meets minimum
+gpu-1292,Sapphire Nitro+ Radeon RX 590 8G Special Edition,8 GB,RX 590,49.0,included,Index meets minimum
+gpu-382,Sapphire Nitro+ Radeon RX 6600 XT,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-383,Sapphire Nitro+ Radeon RX 6650 XT Gaming OC,8 GB,RX 6650 XT,94.0,included,Index meets minimum
+gpu-384,Sapphire Nitro+ Radeon RX 6700 XT OC,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-385,Sapphire Nitro+ Radeon RX 6750 XT Gaming OC,12 GB,RX 6750 XT,116.0,included,Index meets minimum
+gpu-386,Sapphire Nitro+ Radeon RX 6800 OC,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-387,Sapphire Nitro+ Radeon RX 6800 XT OC SE,16 GB,RX 6800 XT,152.0,included,Index meets minimum
+gpu-388,Sapphire Nitro+ Radeon RX 6900 XT OC,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-389,Sapphire Nitro+ Radeon RX 6900 XT Special Edition,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-390,Sapphire Nitro+ Radeon RX 6950 XT Gaming OC,16 GB,RX 6950 XT,167.0,included,Index meets minimum
+gpu-391,Sapphire Nitro+ Radeon RX 6950 XT Pure Gaming OC,16 GB,RX 6950 XT,167.0,included,Index meets minimum
+gpu-392,Sapphire Nitro+ Radeon RX 7800 XT Gaming OC,16 GB,RX 7800 XT,162.0,included,Index meets minimum
+gpu-1293,Sapphire Nitro+ Radeon RX 7900 XTX Vapor-X,24 GB,RX 7900 XTX,227.0,included,Index meets minimum
+gpu-1294,Sapphire Nitro+ Radeon RX Vega 56,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1295,Sapphire Nitro+ Radeon RX Vega 64,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1296,Sapphire Pulse Radeon RX 550 2G,2 GB,RX 550 2GB,11.0,below minimum,Index below minimum
+gpu-1297,Sapphire Pulse Radeon RX 550 4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1298,Sapphire Pulse Radeon RX 5500 XT,4 GB,RX 5500 XT 4GB,42.0,below minimum,Index below minimum
+gpu-1299,Sapphire Pulse Radeon RX 5500 XT,8 GB,RX 5500 XT 8GB,49.0,included,Index meets minimum
+gpu-1300,Sapphire Pulse Radeon RX 560 14CU 2G,2 GB,RX 560 2GB,14.0,below minimum,Index below minimum
+gpu-1301,Sapphire Pulse Radeon RX 560 16CU 2G,2 GB,RX 560 2GB,14.0,below minimum,Index below minimum
+gpu-1302,Sapphire Pulse Radeon RX 560 16CU 4G,4 GB,RX 560 4GB,18.0,below minimum,Index below minimum
+gpu-1303,Sapphire Pulse Radeon RX 5600 XT,6 GB,RX 5600 XT,71.0,included,Index meets minimum
+gpu-1304,Sapphire Pulse Radeon RX 570 4G,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-1305,Sapphire Pulse Radeon RX 570 Mini 4G,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-1306,Sapphire Pulse Radeon RX 5700,8 GB,RX 5700,80.0,included,Index meets minimum
+gpu-1307,Sapphire Pulse Radeon RX 5700 XT,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1308,Sapphire Pulse Radeon RX 5700 XT BE,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-1309,Sapphire Pulse Radeon RX 580 4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1310,Sapphire Pulse Radeon RX 580 8G,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1311,Sapphire Pulse Radeon RX 6400 Gaming,4 GB,RX 6400,31.0,below minimum,Index below minimum
+gpu-393,Sapphire Pulse Radeon RX 6500 XT Gaming OC,4 GB,RX 6500 XT 4GB,37.0,below minimum,Index below minimum
+gpu-1,Sapphire Pulse Radeon RX 6600 Gaming,8 GB,RX 6600,76.0,included,Index meets minimum
+gpu-394,Sapphire Pulse Radeon RX 6600 XT,8 GB,RX 6600 XT,91.0,included,Index meets minimum
+gpu-395,Sapphire Pulse Radeon RX 6650 XT Gaming OC,8 GB,RX 6650 XT,94.0,included,Index meets minimum
+gpu-396,Sapphire Pulse Radeon RX 6700,10 GB,,,below minimum,No matching index; excluded by policy
+gpu-397,Sapphire Pulse Radeon RX 6700 XT,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-1312,Sapphire Pulse Radeon RX 6700 XT Gaming,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-398,Sapphire Pulse Radeon RX 6700 XT OC,12 GB,RX 6700 XT,111.0,included,Index meets minimum
+gpu-399,Sapphire Pulse Radeon RX 6750 XT Gaming OC,12 GB,RX 6750 XT,116.0,included,Index meets minimum
+gpu-400,Sapphire Pulse Radeon RX 6800 OC,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-401,Sapphire Pulse Radeon RX 6800 XT Gaming OC,16 GB,RX 6800 XT,152.0,included,Index meets minimum
+gpu-402,Sapphire Pulse Radeon RX 7600 Gaming,8 GB,RX 7600,95.0,included,Index meets minimum
+gpu-403,Sapphire Pulse Radeon RX 7700 XT Gaming OC,12 GB,RX 7700 XT,138.0,included,Index meets minimum
+gpu-404,Sapphire Pulse Radeon RX 7800 XT Gaming OC,16 GB,RX 7800 XT,162.0,included,Index meets minimum
+gpu-1313,Sapphire Pulse Radeon RX Vega 56,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1314,Sapphire R7 260X,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1315,Sapphire R7 370 Nitro,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1316,Sapphire R9 290,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1317,Sapphire R9 290X Tri-X OC,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1318,Sapphire R9 Fury Nitro,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1319,Sapphire R9 Nano,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1320,Sapphire R9 Nitro 390,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1321,Sapphire Radeon HD 5770 Eyefinity,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-1322,Sapphire Radeon HD 5870 Toxic,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1323,Sapphire Radeon HD 5970,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1324,Sapphire Radeon HD 6850,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-1325,Sapphire Radeon HD 6950,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1326,Sapphire Radeon HD 6970 Dual Fan,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1327,Sapphire Radeon HD 6990,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1328,Sapphire Radeon RX 460 2G,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1329,Sapphire Radeon RX 460 Nitro 4G,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1330,Sapphire Radeon RX 5700,8 GB,RX 5700,80.0,included,Index meets minimum
+gpu-1331,Sapphire Radeon RX 5700 XT,8 GB,RX 5700 XT,88.0,included,Index meets minimum
+gpu-405,Sapphire Radeon RX 6800,16 GB,RX 6800,135.0,included,Index meets minimum
+gpu-1332,Sapphire Radeon RX 7900 XT Gaming,20 GB,RX 7900 XT,198.0,included,Index meets minimum
+gpu-1333,Sapphire Radeon RX Vega 56,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1334,Sapphire Radeon RX Vega 64,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1335,Sapphire Radeon RX Vega 64 Liquid Cooling,8 GB,,,below minimum,No matching index; excluded by policy
+gpu-1336,Sapphire Radeon VII,16 GB,,,below minimum,No matching index; excluded by policy
+gpu-1337,Sapphire Toxic Radeon RX 6900 XT AIO Cooled,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-406,Sapphire Toxic Radeon RX 6900 XT Air Cooled,16 GB,RX 6900 XT,159.0,included,Index meets minimum
+gpu-407,Sapphire Toxic Radeon RX 6950 XT LE Gaming OC,16 GB,RX 6950 XT,167.0,included,Index meets minimum
+gpu-1338,Sparkle GTX 460,0.7 GB,,,below minimum,No matching index; excluded by policy
+gpu-1339,XFX Double D HD 7850,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1340,XFX HD 7750,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-1341,XFX HD 7790 OC,1 GB,,,below minimum,No matching index; excluded by policy
+gpu-1342,XFX Radeon RX 460 Dual Fan,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1343,XFX Radeon RX 460 Dual Fan,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1344,XFX Radeon RX 460 Passive Heatsink Edition,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1345,XFX Radeon RX 460 Passive Heatsink Edition,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1346,XFX Radeon RX 460 Single Fan,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1347,XFX Radeon RX 460 Single Fan,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1348,XFX Radeon RX 460 Single Slot,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1349,XFX Radeon RX 460 Single Slot,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1350,XFX Radeon RX 550 Single Fan,2 GB,RX 550 2GB,11.0,below minimum,Index below minimum
+gpu-1351,XFX Radeon RX 550 Single Fan,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1352,XFX Radeon RX 570 RS Core Edition,4 GB,RX 570 4GB,36.0,below minimum,Index below minimum
+gpu-1353,XFX Radeon RX 580 GTR-S Black Edition,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1354,XFX Radeon RX 580 GTS Black Edition,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1355,XFX Radeon RX 580 GTS Core Edition,4 GB,,,below minimum,No matching index; excluded by policy
+gpu-1356,XFX Radeon RX 580 GTS Core Edition,8 GB,RX 580 8GB,44.0,included,Index meets minimum
+gpu-1357,"ZOTAC GAMING GeForce GTX 1650 OC, 4096 MB GDDR5",4 GB,GTX 1650,33.0,below minimum,Index below minimum
+gpu-1358,ZOTAC GAMING GeForce GTX 1650 Super Twin Fan,4 GB,GTX 1650 SUPER,43.0,below minimum,Index below minimum
+gpu-1359,ZOTAC GAMING GeForce GTX 1660 AMP! Edition,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-1360,ZOTAC GAMING GeForce GTX 1660 Super AMP! Edition,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-1361,ZOTAC GAMING GeForce GTX 1660 Super Twin Fan,6 GB,GTX 1660 SUPER,58.0,included,Index meets minimum
+gpu-1362,ZOTAC GAMING GeForce GTX 1660 Ti,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-1363,ZOTAC GAMING GeForce GTX 1660 Ti AMP!,6 GB,GTX 1660 Ti,58.0,included,Index meets minimum
+gpu-1364,ZOTAC GAMING GeForce GTX 1660 Twin Fan,6 GB,GTX 1660,52.0,included,Index meets minimum
+gpu-1365,ZOTAC GAMING GeForce RTX 2060,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-1366,ZOTAC GAMING GeForce RTX 2060 AMP! Edition,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-1367,ZOTAC GAMING GeForce RTX 2060 Super AMP! Edition,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-1368,ZOTAC GAMING GeForce RTX 2060 Super AMP! Extreme Edition,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-1369,ZOTAC GAMING GeForce RTX 2060 Super Mini Edition,8 GB,RTX 2060 SUPER,77.0,included,Index meets minimum
+gpu-1370,ZOTAC GAMING GeForce RTX 2060 Twin Fan,6 GB,RTX 2060 6GB,67.0,included,Index meets minimum
+gpu-1371,ZOTAC GAMING GeForce RTX 2070 AMP! Edition,8 GB,RTX 2070,83.0,included,Index meets minimum
+gpu-1372,ZOTAC GAMING GeForce RTX 2070 Super AMP! Edition,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1373,ZOTAC GAMING GeForce RTX 2070 Super AMP! Extreme Edition,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1374,ZOTAC GAMING GeForce RTX 2070 Super Edition,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1375,ZOTAC GAMING GeForce RTX 2070 Super Mini Edition,8 GB,RTX 2070 SUPER,92.0,included,Index meets minimum
+gpu-1376,ZOTAC GAMING GeForce RTX 2080 AMP! Edition,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-1377,ZOTAC GAMING GeForce RTX 2080 Blower,8 GB,RTX 2080,100.0,included,Index meets minimum
+gpu-1378,ZOTAC GAMING GeForce RTX 2080 Super AMP,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-1379,ZOTAC GAMING GeForce RTX 2080 Super AMP Extreme,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-1380,ZOTAC GAMING GeForce RTX 2080 Super Triple Fan,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-1381,ZOTAC GAMING GeForce RTX 2080 Super Twin Fan,8 GB,RTX 2080 SUPER,104.0,included,Index meets minimum
+gpu-1382,ZOTAC GAMING GeForce RTX 2080 Ti AMP! Edition,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1383,ZOTAC GAMING GeForce RTX 2080 Ti Arctic Storm. 11264 MB GDDR6,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1384,ZOTAC GAMING GeForce RTX 2080 Ti Blower,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1385,ZOTAC GAMING GeForce RTX 2080 Ti Triple Fan,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-1386,ZOTAC GAMING GeForce RTX 2080 Ti Twin Fan,11 GB,RTX 2080 Ti,119.0,included,Index meets minimum
+gpu-408,ZOTAC GAMING GeForce RTX 3050 AMP!,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-409,ZOTAC GAMING GeForce RTX 3050 Twin Edge,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-410,ZOTAC GAMING GeForce RTX 3050 Twin Edge OC,8 GB,RTX 3050 8GB,62.0,included,Index meets minimum
+gpu-411,ZOTAC GAMING GeForce RTX 3060 AMP! White Edition,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-412,ZOTAC GAMING GeForce RTX 3060 Ti AMP! White Edition LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-413,ZOTAC GAMING GeForce RTX 3060 Ti Twin Edge,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-414,ZOTAC GAMING GeForce RTX 3060 Ti Twin Edge LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-415,ZOTAC GAMING GeForce RTX 3060 Ti Twin Edge OC,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-416,ZOTAC GAMING GeForce RTX 3060 Ti Twin Edge OC LHR,8 GB,RTX 3060 Ti,110.0,included,Index meets minimum
+gpu-417,ZOTAC GAMING GeForce RTX 3060 Twin Edge,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-418,ZOTAC GAMING GeForce RTX 3060 Twin Edge OC,12 GB,RTX 3060 12GB,85.0,included,Index meets minimum
+gpu-419,ZOTAC GAMING GeForce RTX 3070 AMP! Holo LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-420,ZOTAC GAMING GeForce RTX 3070 Ti AMP! Extreme Holo LHR,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-421,ZOTAC GAMING GeForce RTX 3070 Ti Trinity LHR,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-422,ZOTAC GAMING GeForce RTX 3070 Ti Trinity OC LHR,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-423,ZOTAC GAMING GeForce RTX 3070 Twin Edge LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-424,ZOTAC GAMING GeForce RTX 3070 Twin Edge OC LHR,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-425,ZOTAC GAMING GeForce RTX 3070 Twin Edge OC LHR White Edition,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-1387,ZOTAC GAMING GeForce RTX 3080 AMP Holo LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-1388,ZOTAC GAMING GeForce RTX 3080 AMP! Extreme Holo LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-426,ZOTAC GAMING GeForce RTX 3080 Ti AMP! Extreme Holo,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-427,ZOTAC GAMING GeForce RTX 3080 Ti AMP! Holo,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-428,ZOTAC GAMING GeForce RTX 3080 Trinity,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-429,ZOTAC GAMING GeForce RTX 3080 Trinity AMP! Holo LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-430,ZOTAC GAMING GeForce RTX 3080 Trinity LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-1389,ZOTAC GAMING GeForce RTX 3080 Trinity LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-431,ZOTAC GAMING GeForce RTX 3080 Trinity OC LHR,10 GB,RTX 3080 10GB,153.0,included,Index meets minimum
+gpu-1390,ZOTAC GAMING GeForce RTX 3080 Trinity OC LHR,12 GB,RTX 3080 12GB,160.0,included,Index meets minimum
+gpu-432,ZOTAC GAMING GeForce RTX 3090 AMP! Extreme Holo,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-433,ZOTAC GAMING GeForce RTX 3090 ArcticStorm,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-434,ZOTAC GAMING GeForce RTX 3090 Ti AMP! Extreme Holo,24 GB,RTX 3090 Ti,188.0,included,Index meets minimum
+gpu-435,ZOTAC GAMING GeForce RTX 3090 Trinity,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-436,ZOTAC GAMING GeForce RTX 3090 Trinity OC,24 GB,RTX 3090,163.0,included,Index meets minimum
+gpu-1391,ZOTAC GAMING GeForce RTX 4060 Ti AMP SPIDER-MAN™ Across the Spider-Verse,16 GB,RTX 4060 Ti 16GB,125.0,included,Index meets minimum
+gpu-452,ZOTAC GAMING RTX 3070 Ti AMP! Holo,8 GB,RTX 3070 Ti,129.0,included,Index meets minimum
+gpu-437,ZOTAC Gaming GeForce RTX 4060 OC SPIDER-MAN™ Across the Spider-Verse,8 GB,RTX 4060,100.0,included,Index meets minimum
+gpu-438,ZOTAC Gaming GeForce RTX 4060 Solo,8 GB,RTX 4060,100.0,included,Index meets minimum
+gpu-439,ZOTAC Gaming GeForce RTX 4060 Ti Twin Edge,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-440,ZOTAC Gaming GeForce RTX 4060 Ti Twin Edge OC,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-441,ZOTAC Gaming GeForce RTX 4060 Ti Twin Edge OC SPIDER-MAN™ Across the Spider-Verse,8 GB,RTX 4060 Ti 8GB,124.0,included,Index meets minimum
+gpu-442,ZOTAC Gaming GeForce RTX 4060 Twin Edge OC White Edition,8 GB,RTX 4060,100.0,included,Index meets minimum
+gpu-443,ZOTAC Gaming GeForce RTX 4070 AMP! Airo,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-444,ZOTAC Gaming GeForce RTX 4070 Ti AMP Extreme Airo,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-445,ZOTAC Gaming GeForce RTX 4070 Ti Trinity,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-446,ZOTAC Gaming GeForce RTX 4070 Ti Trinity OC,12 GB,RTX 4070 Ti,189.0,included,Index meets minimum
+gpu-447,ZOTAC Gaming GeForce RTX 4070 Trinity,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-448,ZOTAC Gaming GeForce RTX 4070 Twin Edge OC,12 GB,RTX 4070,158.0,included,Index meets minimum
+gpu-449,ZOTAC Gaming GeForce RTX 4080 AMP! Extreme Airo,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-450,ZOTAC Gaming GeForce RTX 4080 Trinity,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-451,ZOTAC Gaming GeForce RTX 4080 Trinity OC,16 GB,RTX 4080,228.0,included,Index meets minimum
+gpu-1392,ZOTAC GeForce GT 1030,2 GB,,,below minimum,No matching index; excluded by policy
+gpu-1393,ZOTAC GeForce GTX 1050 Mini,2 GB,GTX 1050 2GB,20.0,below minimum,Index below minimum
+gpu-1394,ZOTAC GeForce GTX 1050 Ti Mini,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1395,ZOTAC GeForce GTX 1050 Ti OC,4 GB,GTX 1050 Ti,24.0,below minimum,Index below minimum
+gpu-1396,ZOTAC GeForce GTX 1060 AMP! Edition,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1397,ZOTAC GeForce GTX 1060 AMP!+ 9 Gbps,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1398,ZOTAC GeForce GTX 1060 Mini,3 GB,GTX 1060 3GB,35.0,below minimum,Index below minimum
+gpu-1399,ZOTAC GeForce GTX 1060 Mini,6 GB,GTX 1060 6GB,40.0,below minimum,Index below minimum
+gpu-1400,ZOTAC GeForce GTX 1070 AMP! Extreme Edition,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1401,ZOTAC GeForce GTX 1070 Founders Edition,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1402,ZOTAC GeForce GTX 1070 Mini,8 GB,GTX 1070,56.0,included,Index meets minimum
+gpu-1403,ZOTAC GeForce GTX 1070 Ti AMP! Edition,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1404,ZOTAC GeForce GTX 1070 Ti AMP! Extreme Edition,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1405,ZOTAC GeForce GTX 1070 Ti Mini,8 GB,GTX 1070 Ti,64.0,included,Index meets minimum
+gpu-1406,ZOTAC GeForce GTX 1080 AMP! Extreme Edition,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1407,ZOTAC GeForce GTX 1080 AMP! Extreme+ 11 Gbps,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1408,ZOTAC GeForce GTX 1080 Founders Edition,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1409,ZOTAC GeForce GTX 1080 Mini,8 GB,GTX 1080,66.0,included,Index meets minimum
+gpu-1410,ZOTAC GeForce GTX 1080 Ti AMP! Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1411,ZOTAC GeForce GTX 1080 Ti AMP! Extreme Core,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1412,ZOTAC GeForce GTX 1080 Ti AMP! Extreme Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1413,ZOTAC GeForce GTX 1080 Ti Arctic Storm,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1414,ZOTAC GeForce GTX 1080 Ti Arctic Storm Mini,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1415,ZOTAC GeForce GTX 1080 Ti Blower,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1416,ZOTAC GeForce GTX 1080 Ti Founders Edition,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-1417,ZOTAC GeForce GTX 1080 Ti Mini,11 GB,GTX 1080 Ti,82.0,included,Index meets minimum
+gpu-455,ZOTAC GeForce RTX 3080 Ti Trinity,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-456,ZOTAC GeForce RTX 3080 Ti Trinity OC,12 GB,RTX 3080 Ti,156.0,included,Index meets minimum
+gpu-453,Zotac Gaming RTX 3070 Twin Edge,8 GB,RTX 3070,124.0,included,Index meets minimum
+gpu-454,Zotac Gaming RTX 3070 Twin Edge OC,8 GB,RTX 3070,124.0,included,Index meets minimum
