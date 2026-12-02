@@ -74,6 +74,7 @@ import com.example.partware.data.model.benchmarkResults
 import com.example.partware.data.model.benchmarkScore
 import com.example.partware.data.model.GpuPerformance
 import com.example.partware.data.model.gpuIndex
+import androidx.compose.material3.FilledTonalButton
 
 
 /** Connects lifecycle-aware state and user actions to the screen. */
@@ -94,7 +95,10 @@ fun PartsRoute(viewModel: PartsViewModel = viewModel(factory = PartsViewModel.Fa
         onRemoveFromBuild = viewModel::removeFromBuild,
         onOpenBuild = viewModel::openBuild,
         onChooseForBuild = viewModel::chooseForBuild,
-        onClearBuild = viewModel::clearBuild)
+        onClearBuild = viewModel::clearBuild,
+        onOpenBuildPart = viewModel::openBuildPart,
+        onOpenBuildFromBrowsing = viewModel::openBuildFromBrowsing,
+        onGoHome = viewModel::goHome)
 }
 
 /** Keeps the PartWare header visible while switching between home, category and details. */
@@ -115,23 +119,48 @@ fun PartsScreen(
     onRemoveFromBuild: (PartCategory) -> Unit = {},
     onOpenBuild: () -> Unit = {},
     onChooseForBuild: (PartCategory) -> Unit = {},
-    onClearBuild: () -> Unit = {}
+    onClearBuild: () -> Unit = {},
+    onOpenBuildPart: (Part) -> Unit = {},
+    onOpenBuildFromBrowsing: () -> Unit = {},
+    onGoHome: () -> Unit = {}
 ) {
     Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
         Column(
             modifier = Modifier.fillMaxSize().padding(innerPadding).padding(16.dp),
             verticalArrangement = Arrangement.spacedBy(16.dp)
         ) {
-            Text("PartWare", style = MaterialTheme.typography.headlineLarge)
+            Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                Text(
+                    "PartWare",
+                    style = MaterialTheme.typography.headlineLarge,
+                    modifier = Modifier.weight(1f)
+                )
+                // Mini "cart" while browsing a category or a part.
+                if (state.selectedCategory != null) {
+                    MiniBuildButton(build, onOpenBuildFromBrowsing)
+                }
+            }
             if (state.selectedCategory != null || state.showingBuild) {
-                TextButton(onClick = onBack) {
-                    Text(
-                        when {
-                            state.selectedPart != null -> "Back to ${state.selectedCategory?.title}"
-                            state.returnToBuild -> "Back to my build"
-                            else -> "Back to categories"
-                        }
-                    )
+                // Back already goes home only from a plain category list or My Build opened from home.
+                val backGoesHome = state.selectedPart == null && !state.returnToBuild &&
+                        !(state.showingBuild && state.returnTo != null)
+
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                    TextButton(onClick = onBack, modifier = Modifier.weight(1f, fill = false)) {
+                        Text(
+                            when {
+                                state.detailsFromBuild -> "Back to my build"
+                                state.selectedPart != null -> "Back to ${state.selectedCategory?.title}"
+                                state.returnToBuild -> "Back to my build"
+                                state.showingBuild && state.returnTo != null -> "Back to ${state.returnTo.title}"
+                                else -> "Back to Home"
+                            }
+                        )
+                    }
+                    Spacer(Modifier.weight(1f))
+                    if (!backGoesHome) {
+                        TextButton(onClick = onGoHome) { Text("Back to Home") }
+                    }
                 }
             }
             val selectedPart = state.selectedPart
@@ -145,7 +174,7 @@ fun PartsScreen(
                     onNextPage, onPreviousPage
                 )
                 state.showingBuild -> MyBuildScreen(
-                    build, state.listPrices, onChooseForBuild, onRemoveFromBuild, onClearBuild
+                    build, state.listPrices, onChooseForBuild, onRemoveFromBuild, onClearBuild, onOpenBuildPart
                 )
                 else -> CategoryHomeScreen(onCategoryClick, build, onOpenBuild)
             }
@@ -207,6 +236,20 @@ private fun CategoryHomeScreen(
     }
 }
 
+/** Small top-right shortcut to My Build: icon plus how many parts are picked. */
+@Composable
+private fun MiniBuildButton(build: PcBuild, onOpenBuild: () -> Unit) {
+    FilledTonalButton(onClick = onOpenBuild) {
+        Image(
+            painter = painterResource(R.drawable.ic_cat_case),
+            contentDescription = null,
+            modifier = Modifier.size(20.dp)
+        )
+        Spacer(Modifier.width(8.dp))
+        Text("My Build · ${build.parts.size}")
+    }
+}
+
 /** My Build: total price, compatibility check, then one row per category. */
 @Composable
 private fun MyBuildScreen(
@@ -214,7 +257,8 @@ private fun MyBuildScreen(
     prices: Map<String, PartPrice>,
     onChoose: (PartCategory) -> Unit,
     onRemove: (PartCategory) -> Unit,
-    onClear: () -> Unit
+    onClear: () -> Unit,
+    onOpen: (Part) -> Unit
 ) {
     val issues = CompatibilityChecker.check(build)
     // Live price when known, otherwise the catalog's historical price.
@@ -257,7 +301,7 @@ private fun MyBuildScreen(
         }
         items(PartCategory.entries.toList(), key = { it.name }) { category ->
             val part = build[category]
-            BuildSlot(category, part, part?.let { priceOf(it) }, onChoose, onRemove)
+            BuildSlot(category, part, part?.let { priceOf(it) }, part?.let { prices[it.id] }, onChoose, onRemove, onOpen)
         }
         if (!build.isEmpty) {
             item { TextButton(onClick = onClear) { Text("Clear build") } }
@@ -265,26 +309,36 @@ private fun MyBuildScreen(
     }
 }
 
-/** One category row in My Build: icon, picked part (or "Not chosen yet") and a button. */
+/** One category row in My Build: photo (or icon), the picked part and its buttons. */
 @Composable
 private fun BuildSlot(
     category: PartCategory,
     part: Part?,
     priceCents: Long?,
+    livePrice: PartPrice?,
     onChoose: (PartCategory) -> Unit,
-    onRemove: (PartCategory) -> Unit
+    onRemove: (PartCategory) -> Unit,
+    onOpen: (Part) -> Unit
 ) {
-    Card(onClick = { onChoose(category) }, modifier = Modifier.fillMaxWidth()) {
+    // Picked part: open its details. Empty slot: choose one.
+    Card(
+        onClick = { if (part != null) onOpen(part) else onChoose(category) },
+        modifier = Modifier.fillMaxWidth()
+    ) {
         Row(
             modifier = Modifier.padding(16.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.spacedBy(12.dp)
         ) {
-            Image(
-                painter = painterResource(categoryIcon(category)),
-                contentDescription = null,
-                modifier = Modifier.size(36.dp)
-            )
+            if (part == null) {
+                Image(
+                    painter = painterResource(categoryIcon(category)),
+                    contentDescription = null,
+                    modifier = Modifier.size(36.dp)
+                )
+            } else {
+                PartThumbnail(livePrice)
+            }
             Column(Modifier.weight(1f)) {
                 Text(category.title, style = MaterialTheme.typography.labelLarge,
                     color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -298,7 +352,10 @@ private fun BuildSlot(
             if (part == null) {
                 TextButton(onClick = { onChoose(category) }) { Text("Choose") }
             } else {
-                TextButton(onClick = { onRemove(category) }) { Text("Remove") }
+                Column(horizontalAlignment = Alignment.End) {
+                    TextButton(onClick = { onChoose(category) }) { Text("Change") }
+                    TextButton(onClick = { onRemove(category) }) { Text("Remove") }
+                }
             }
         }
     }
@@ -561,7 +618,6 @@ private fun PartDetailsScreen(
                     Text("ID: ${part.id}")
                     Text("Brand: ${part.brand}")
                     Text("Category: ${part.category.title}")
-                    StockLabel(part.stock)
                 }
             }
         }
@@ -760,12 +816,11 @@ private fun PerformanceCard(part: Part, score: Double, priceState: PriceState) {
     }
 }
 
-/** Every trusted store: its cheapest offer, or "Not found". */
+/** The trusted stores that have this part, cheapest first. */
 @Composable
 private fun StorePriceList(offers: List<StoreOffer>) {
     val uriHandler = LocalUriHandler.current
     val found = offers.sortedBy { it.priceCents }
-    val missing = PriceMatcher.STORE_NAMES.filter { name -> found.none { it.store == name } }
 
     Column(
         modifier = Modifier.padding(top = 8.dp),
@@ -779,19 +834,6 @@ private fun StorePriceList(offers: List<StoreOffer>) {
                 offer.listingUrl?.let { url ->
                     TextButton(onClick = { uriHandler.openUri(url) }) { Text("View") }
                 }
-            }
-        }
-        missing.forEach { store ->
-            Row(
-                Modifier.fillMaxWidth().padding(vertical = 12.dp),
-                verticalAlignment = Alignment.CenterVertically
-            ) {
-                Text(store, Modifier.weight(1f), color = MaterialTheme.colorScheme.onSurfaceVariant)
-                Text(
-                    "Not found",
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
             }
         }
     }

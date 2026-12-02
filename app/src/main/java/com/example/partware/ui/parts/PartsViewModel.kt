@@ -78,7 +78,11 @@ data class PartsUiState(
     // true while the My Build screen is open
     val showingBuild: Boolean = false,
     // true when a category was opened from My Build (Back and "Add to build" return there)
-    val returnToBuild: Boolean = false
+    val returnToBuild: Boolean = false,
+    // true when the details screen was opened from My Build (Back returns there)
+    val detailsFromBuild: Boolean = false,
+    // category to return to when My Build was opened from the top-right button
+    val returnTo: PartCategory? = null
 ) {
     val pageCount: Int get() = maxOf(1, (parts.size + PAGE_SIZE - 1) / PAGE_SIZE)
     val pageParts: List<Part> get() = parts.drop(page * PAGE_SIZE).take(PAGE_SIZE)
@@ -104,6 +108,8 @@ class PartsViewModel(
     // The user's PC build. Kept outside uiState so going back to home never clears it.
     private val _build = MutableStateFlow(PcBuild())
     val build = _build.asStateFlow()
+    // The screen the user was on when they tapped the top-right "My Build" button.
+    private var stateBeforeBuild: PartsUiState? = null
 
     init {
         if (repository.loadsAsynchronously) viewModelScope.launch {
@@ -220,14 +226,33 @@ class PartsViewModel(
     fun openBuild() {
         priceJob?.cancel()
         listPriceJob?.cancel()
-        _uiState.value = PartsUiState(showingBuild = true)
+        _uiState.value = PartsUiState(showingBuild = true, returnTo = stateBeforeBuild?.selectedCategory)
         loadBuildPrices()
+    }
+
+    /** Top-right "My Build" button: remembers the current screen, then opens My Build. */
+    fun openBuildFromBrowsing() {
+        stateBeforeBuild = _uiState.value
+        openBuild()
     }
 
     /** From My Build: opens a category to pick the part for that slot. */
     fun chooseForBuild(category: PartCategory) {
         openCategory(category)
         _uiState.update { it.copy(returnToBuild = true) }
+    }
+
+    /** From My Build: opens a picked part's details directly. */
+    fun openBuildPart(part: Part) {
+        priceJob?.cancel()
+        listPriceJob?.cancel()
+        _uiState.value = PartsUiState(
+            selectedCategory = part.category,
+            parts = listOf(part),          // openPart() looks the part up in this list
+            returnToBuild = true,
+            detailsFromBuild = true
+        )
+        openPart(part.id)
     }
 
     // Prices for the build come from the same 24 h cache, so reopening My Build is usually free.
@@ -306,11 +331,24 @@ class PartsViewModel(
         }
     }
 
-    /** Details → list; list → My Build (if it came from there) or home; My Build → home. */
+    /** Back: details → list, My Build → where it was opened from, list → My Build or home. */
     fun goBack() {
         val current = _uiState.value
+        val previous = stateBeforeBuild
         priceJob?.cancel()
         when {
+            // My Build opened from the corner button: return to that exact screen.
+            current.showingBuild && previous != null -> {
+                stateBeforeBuild = null
+                listPriceJob?.cancel()
+                _uiState.value = previous.copy(listPrices = previous.listPrices + current.listPrices)
+                if (previous.selectedPart != null) {
+                    if (previous.priceState !is PriceState.Loaded) retryPrice()
+                } else {
+                    loadListPrices()
+                }
+            }
+            current.selectedPart != null && current.detailsFromBuild -> openBuild()
             current.selectedPart != null -> {
                 _uiState.value = current.copy(selectedPart = null, priceState = PriceState.Idle)
                 loadListPrices()          // finish any photos still missing on this page
@@ -318,9 +356,18 @@ class PartsViewModel(
             current.returnToBuild -> openBuild()
             else -> {
                 listPriceJob?.cancel()
+                stateBeforeBuild = null
                 _uiState.value = PartsUiState()
             }
         }
+    }
+
+    /** Jumps straight to the home screen from anywhere, forgetting the back chain. */
+    fun goHome() {
+        priceJob?.cancel()
+        listPriceJob?.cancel()
+        stateBeforeBuild = null
+        _uiState.value = PartsUiState()
     }
 
     /** Searches brand, model and specifications inside the selected category. */
