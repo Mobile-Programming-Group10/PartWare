@@ -33,4 +33,9 @@ interface PriceRepository {
 
     /** Explicit user refresh. Implementations with caches can bypass their stored result. */
     suspend fun refreshPrice(part: Part): PartPrice = getPrice(part)
+
+    /** For the details screen: may include extra stores. refresh = true bypasses the price cache. */
+    suspend fun getDetailedPrice(part: Part, refresh: Boolean = false): PartPrice =
+        if (refresh) refreshPrice(part) else getPrice(part)
 }
+

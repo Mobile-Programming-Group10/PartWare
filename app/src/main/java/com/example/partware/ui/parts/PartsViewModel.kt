@@ -33,6 +33,7 @@ import com.example.partware.data.model.gpuIndex
 import com.example.partware.data.repository.GpuIndexedPartsRepository
 import com.example.partware.data.repository.GpuPerformanceCatalog
 import com.example.partware.data.repository.DirectPriceRepository
+import com.example.partware.data.repository.AmazonPriceRepository
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.coroutineScope
 import kotlinx.coroutines.flow.update
@@ -93,7 +94,7 @@ class PartsViewModel(
     repository: PartsRepository,
     private val priceRepository: PriceRepository? = null,
     private val buildPrefs: SharedPreferences? = null
-    ) : ViewModel() {
+) : ViewModel() {
     private var priceJob: Job? = null
     private var listPriceJob: Job? = null
     private var allParts = repository.getParts()
@@ -173,9 +174,8 @@ class PartsViewModel(
         _uiState.value = _uiState.value.copy(selectedPart = part, priceState = PriceState.Loading)
         priceJob = viewModelScope.launch {
             val newState = try {
-                PriceState.Loaded(
-                    if (forceRefresh) prices.refreshPrice(part) else prices.getPrice(part)
-                )
+                // The details screen also asks Amazon (one extra call, cached 24 h).
+                PriceState.Loaded(prices.getDetailedPrice(part, refresh = forceRefresh))
             } catch (cancelled: CancellationException) {
                 throw cancelled // user left the screen; just stop
             } catch (error: Exception) {
@@ -713,7 +713,11 @@ class PartsViewModel(
                     GpuIndexedPartsRepository(FallbackPartsRepository(cloud, local), gpuCatalog),
                     DirectPriceRepository(
                         BuildConfig.RAPIDAPI_KEY,
-                        app.getSharedPreferences("prices", Context.MODE_PRIVATE)
+                        app.getSharedPreferences("prices", Context.MODE_PRIVATE),
+                        AmazonPriceRepository(
+                            BuildConfig.RAPIDAPI_KEY,
+                            app.getSharedPreferences("amazon", Context.MODE_PRIVATE)
+                        )
                     ),
                     app.getSharedPreferences("build", Context.MODE_PRIVATE)
                 )

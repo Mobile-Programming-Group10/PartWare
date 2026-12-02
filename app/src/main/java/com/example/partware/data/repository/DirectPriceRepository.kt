@@ -23,6 +23,7 @@ import org.json.JSONArray
 class DirectPriceRepository(
     private val apiKey: String,
     private val cache: SharedPreferences,
+    private val amazon: AmazonPriceRepository? = null,
     private val client: OkHttpClient = OkHttpClient.Builder()
         .callTimeout(15, TimeUnit.SECONDS)
         .build()
@@ -42,7 +43,7 @@ class DirectPriceRepository(
                     PartCategory.RAM,
                     PartCategory.GPU,
                     PartCategory.STORAGE
-            )
+                )
             ) {
                 mpn.ifBlank { part.model }
             } else {
@@ -67,8 +68,8 @@ class DirectPriceRepository(
                 // A store-specific query can still return useful offers from other stores.
                 matches += storeMatches
                 Log.d("PartWarePrices", "Search for $store: ${results.size} results; " +
-                    "returned stores=${results.mapNotNull { PriceMatcher.trustedStore(it.optString("source")) }.groupingBy { it }.eachCount()}; " +
-                    "accepted stores=${storeMatches.groupingBy { it.store }.eachCount()}")
+                        "returned stores=${results.mapNotNull { PriceMatcher.trustedStore(it.optString("source")) }.groupingBy { it }.eachCount()}; " +
+                        "accepted stores=${storeMatches.groupingBy { it.store }.eachCount()}")
             } catch (cancelled: CancellationException) {
                 throw cancelled
             } catch (error: Exception) {
@@ -87,7 +88,7 @@ class DirectPriceRepository(
         val uniqueMatches = matches.distinctBy { Triple(it.store, it.title, it.priceCents) }
         val perStore = PriceMatcher.bestPerStore(uniqueMatches)
         Log.d("PartWarePrices", "Before price checks=${uniqueMatches.groupingBy { it.store }.eachCount()}; " +
-            "displayed stores=${perStore.map { it.store }}")
+                "displayed stores=${perStore.map { it.store }}")
         val best = perStore.firstOrNull()
 
         // 3. Save the answer (also "not found", so we don't search again for 24h).
@@ -114,6 +115,36 @@ class DirectPriceRepository(
     override suspend fun refreshPrice(part: Part): PartPrice {
         cache.edit { remove(cacheKey(part.id)) }
         return getPrice(part)
+    }
+
+    /** Details screen: the Google Shopping prices plus Amazon's (one extra call, cached 24 h). */
+    override suspend fun getDetailedPrice(part: Part, refresh: Boolean): PartPrice {
+        val base = if (refresh) refreshPrice(part) else getPrice(part)
+        val offer = try {
+            amazon?.getOffer(part)
+        } catch (cancelled: CancellationException) {
+            throw cancelled
+        } catch (error: Exception) {
+            null                                   // Amazon failing never breaks the Google prices
+        } ?: return base
+
+        // Ignore an Amazon "price" less than half of what the other stores ask: probably a wrong match.
+        if (base.priceCents != null && offer.priceCents * 2 < base.priceCents) return base
+
+        val offers = (base.offers.filter { it.store != "Amazon" } +
+                StoreOffer("Amazon", offer.priceCents, "Amazon.com", offer.title, offer.url))
+            .sortedBy { it.priceCents }
+        val best = offers.first()
+        return base.copy(
+            found = true,
+            priceCents = best.priceCents,
+            store = best.store,
+            seller = best.seller,
+            title = best.title,
+            listingUrl = best.listingUrl,
+            imageUrl = base.imageUrl ?: offer.photo,
+            offers = offers
+        )
     }
 
     /** Calls the RapidAPI Google Shopping endpoint and returns its list of offers. */
